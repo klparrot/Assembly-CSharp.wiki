@@ -1,5 +1,5 @@
 # class [TextureAnimation](https://github.com/cities-skylines/Assembly-CSharp/wiki/TextureAnimation)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public int Columns
@@ -10,7 +10,7 @@
 
 ###### public bool RunOnce
 
-###### private Material materialCopy
+###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) materialCopy
 
 ## Properties
 ###### public float RunTimeInSeconds { get; }

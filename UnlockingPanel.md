@@ -30,19 +30,19 @@
 
 ###### public float m_ShowHideTime
 
-###### public ParticleSystem m_Fireworks
+###### public [ParticleSystem](http://docs.unity3d.com/ScriptReference/ParticleSystem.html) m_Fireworks
 
 ###### public int m_RenderQueueOffset
 
-###### private Material[] m_FireworkMaterials
+###### private [Material[]](http://docs.unity3d.com/ScriptReference/Material.html) m_FireworkMaterials
 
 ###### protected [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_TSBar
 
 ###### private [UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_Trigger
 
-###### private Vector3 m_StartPosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_StartPosition
 
-###### private Vector2 m_StartSize
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_StartSize
 
 ###### private [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_CurrentMilestone
 
@@ -141,7 +141,7 @@
 
 ###### private void OnMilestoneGroupChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
 
-###### private void OnResolutionChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, Vector2 previousResolution, Vector2 currentResolution)
+###### private void OnResolutionChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) previousResolution, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) currentResolution)
 
 ###### public void Toggle()
 

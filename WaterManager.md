@@ -16,7 +16,7 @@
 
 ###### private [PulseUnit[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.PulseUnit) m_sewagePulseUnits
 
-###### private Texture2D m_waterTexture
+###### private [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_waterTexture
 
 ###### private int m_waterPulseGroupCount
 
@@ -48,7 +48,7 @@
 
 ###### private bool m_waterMapVisible
 
-###### private Camera m_undergroundCamera
+###### private [Camera](http://docs.unity3d.com/ScriptReference/Camera.html) m_undergroundCamera
 
 ###### public [BuildingTypeGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingTypeGuide) m_drainPipeMissingGuide
 
@@ -84,19 +84,19 @@
 
 ###### public int TryDumpWater(ushort node, int rate, int max, byte waterPollution)
 
-###### public int TryDumpSewage(Vector3 pos, int rate, int max)
+###### public int TryDumpSewage([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, int rate, int max)
 
-###### private bool TryDumpSewageImpl(Vector3 pos, int x, int z, int rate, int max, ref int result)
+###### private bool TryDumpSewageImpl([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, int x, int z, int rate, int max, ref int result)
 
-###### public int TryFetchWater(Vector3 pos, int rate, int max, ref byte waterPollution)
+###### public int TryFetchWater([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, int rate, int max, ref byte waterPollution)
 
-###### private bool TryFetchWaterImpl(Vector3 pos, int x, int z, int rate, int max, ref int result, ref byte waterPollution)
+###### private bool TryFetchWaterImpl([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, int x, int z, int rate, int max, ref int result, ref byte waterPollution)
 
 ###### public int TryFetchSewage(ushort node, int rate, int max)
 
-###### public void CheckWater(Vector3 pos, out bool water, out bool sewage, out byte waterPollution)
+###### public void CheckWater([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, out bool water, out bool sewage, out byte waterPollution)
 
-###### private bool CheckWaterImpl(Vector3 pos, int x, int z, out bool water, out bool sewage, out byte waterPollution)
+###### private bool CheckWaterImpl([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, int x, int z, out bool water, out bool sewage, out byte waterPollution)
 
 ###### private ushort GetRootWaterGroup(ushort group)
 

@@ -12,9 +12,9 @@
 
 ###### private [UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_SaveAssetButton
 
-###### public GameObject m_MenuItemPrefab
+###### public [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_MenuItemPrefab
 
-###### public GameObject m_MenuItemSeparatorPrefab
+###### public [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_MenuItemSeparatorPrefab
 
 ###### private const string kPauseMenuButtonTemplate = PauseMenuButtonTemplate
 

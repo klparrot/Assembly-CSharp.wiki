@@ -22,7 +22,7 @@
 
 ###### public bool m_lodHasDifferentShader
 
-###### public GameObject m_lodObject
+###### public [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_lodObject
 
 ###### public [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.DoorType) m_doorType
 
@@ -34,21 +34,21 @@
 
 ###### public [Effect[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.Effect) m_effects
 
-###### public Mesh m_mesh
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_mesh
 
-###### public Material m_material
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_material
 
-###### public Mesh m_lodMesh
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMesh
 
-###### public Material m_lodMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_lodMaterial
 
-###### public Color m_color0
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color0
 
-###### public Color m_color1
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color1
 
-###### public Color m_color2
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color2
 
-###### public Color m_color3
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color3
 
 ###### public bool m_isDecal
 
@@ -64,33 +64,33 @@
 
 ###### public bool m_hasEffects
 
-###### public Mesh m_lodMeshCombined1
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMeshCombined1
 
-###### public Mesh m_lodMeshCombined4
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMeshCombined4
 
-###### public Mesh m_lodMeshCombined8
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMeshCombined8
 
-###### public Mesh m_lodMeshCombined16
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMeshCombined16
 
-###### public Material m_lodMaterialCombined
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_lodMaterialCombined
 
-###### public Vector4[] m_lodLocations
+###### public [Vector4[]](http://docs.unity3d.com/ScriptReference/Vector4.html) m_lodLocations
 
-###### public Vector4[] m_lodObjectIndices
+###### public [Vector4[]](http://docs.unity3d.com/ScriptReference/Vector4.html) m_lodObjectIndices
 
-###### public Color[] m_lodColors
+###### public [Color[]](http://docs.unity3d.com/ScriptReference/Color.html) m_lodColors
 
 ###### public int m_lodCount
 
-###### public Vector3 m_lodMin
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lodMin
 
-###### public Vector3 m_lodMax
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lodMax
 
-###### public Texture m_lodHeightMap
+###### public [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_lodHeightMap
 
-###### public Vector4 m_lodHeightMapping
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_lodHeightMapping
 
-###### public Vector4 m_lodSurfaceMapping
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_lodSurfaceMapping
 
 ###### public const int VariationCount = 8
 
@@ -105,15 +105,15 @@
 
 ###### public [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) GetVariation(ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
 
-###### public Color GetColor(ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetColor(ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
 
 ###### public void CalculateGeneratedInfo()
 
-###### public void CalculateGeneratedInfo(MeshFilter[] filters)
+###### public void CalculateGeneratedInfo([MeshFilter[]](http://docs.unity3d.com/ScriptReference/MeshFilter.html) filters)
 
 ###### private void InitMeshDataDecal()
 
-###### public void InitMeshData(Rect atlasRect, Texture2D rgbAtlas, Texture2D xysAtlas, Texture2D aciAtlas)
+###### public void InitMeshData([Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) rgbAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) xysAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) aciAtlas)
 
 ###### public void RenderMesh([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

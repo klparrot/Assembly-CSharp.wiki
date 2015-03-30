@@ -1,10 +1,10 @@
 # public class [LoadingImage](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingImage)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
-###### public Mesh m_mesh
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_mesh
 
-###### public Material m_material
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_material
 
 ###### public float m_scale
 
@@ -12,7 +12,7 @@
 
 ###### public [UIFont](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIFont) m_font
 
-###### public Color m_textColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_textColor
 
 ###### public float m_textSize
 

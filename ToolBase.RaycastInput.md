@@ -2,9 +2,9 @@
 **Base Class**: ValueType  
 
 ## Fields
-###### public Ray m_ray
+###### public [Ray](http://docs.unity3d.com/ScriptReference/Ray.html) m_ray
 
-###### public Vector3 m_rayRight
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_rayRight
 
 ###### public [RaycastService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.RaycastService) m_netService
 
@@ -47,5 +47,5 @@
 ###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/District.Flags) m_ignoreDistrictFlags
 
 ## Constructors
-###### public RaycastInput(Ray ray, float length)
+###### public RaycastInput([Ray](http://docs.unity3d.com/ScriptReference/Ray.html) ray, float length)
 

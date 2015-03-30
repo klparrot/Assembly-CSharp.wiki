@@ -8,15 +8,15 @@
 
 ###### public [UITextureAtlas](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureAtlas) m_Atlas
 
-###### public Color32 m_NormalImageColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_NormalImageColor
 
-###### public Color32 m_FocusedImageColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_FocusedImageColor
 
-###### public Color32 m_HoveredImageColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_HoveredImageColor
 
-###### public Color32 m_PressedImageColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_PressedImageColor
 
-###### public Color32 m_DisabledImageColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_DisabledImageColor
 
 ###### public string m_NormalImage
 
@@ -28,15 +28,15 @@
 
 ###### public string m_DisabledImage
 
-###### public Color32 m_NormalTextColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_NormalTextColor
 
-###### public Color32 m_FocusedTextColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_FocusedTextColor
 
-###### public Color32 m_HoveredTextColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_HoveredTextColor
 
-###### public Color32 m_PressedTextColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_PressedTextColor
 
-###### public Color32 m_DisabledTextColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_DisabledTextColor
 
 ###### public string m_NormalText
 

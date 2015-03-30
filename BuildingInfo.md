@@ -34,7 +34,7 @@
 
 ###### public bool m_autoRemove
 
-###### public Vector2[] m_pavementAreas
+###### public [Vector2[]](http://docs.unity3d.com/ScriptReference/Vector2.html) m_pavementAreas
 
 ###### public [Surface[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) m_cellSurfaces
 
@@ -48,19 +48,19 @@
 
 ###### public [BuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI) m_buildingAI
 
-###### public Color m_color0
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color0
 
-###### public Color m_color1
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color1
 
-###### public Color m_color2
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color2
 
-###### public Color m_color3
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color3
 
 ###### public [BuildingTypeGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingTypeGuide) m_notUsedGuide
 
 ###### public float m_renderSize
 
-###### public Vector3 m_centerOffset
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_centerOffset
 
 ###### public bool m_lodMissing
 
@@ -78,7 +78,7 @@
 
 ###### public float m_maxHeightOffset
 
-###### public Vector3 m_size
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_size
 
 ###### public bool m_hasPedestrianPaths
 
@@ -86,13 +86,13 @@
 
 ###### public bool m_alreadyUnlocked
 
-###### private Animator m_animator
+###### private [Animator](http://docs.unity3d.com/ScriptReference/Animator.html) m_animator
 
-###### private Renderer[] m_renderers
+###### private [Renderer[]](http://docs.unity3d.com/ScriptReference/Renderer.html) m_renderers
 
 ###### public static bool m_renderFloors
 
-###### private static Material m_propDecalSceneMaterial
+###### private static [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_propDecalSceneMaterial
 
 ###### public const int WidthCount = 4
 
@@ -113,27 +113,27 @@
 
 ###### public void DestroyPrefabInstance()
 
-###### public void SetRenderParameters(Vector3 position, Quaternion rotation, Vector4 buildingState, Vector4 objectIndex, float active, Color color)
+###### public void SetRenderParameters([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation, [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) buildingState, [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) objectIndex, float active, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
 
-###### public void SetRenderParameters(Vector3 position, Quaternion rotation, Vector4 buildingState, Vector4 objectIndex, int state, Color color)
+###### public void SetRenderParameters([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation, [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) buildingState, [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) objectIndex, int state, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
 
 ###### public void CheckReferences()
 
 ###### public void CalculateGeneratedInfo()
 
-###### public void CalculateGeneratedInfo(MeshFilter[] filters, SkinnedMeshRenderer[] renderers2)
+###### public void CalculateGeneratedInfo([MeshFilter[]](http://docs.unity3d.com/ScriptReference/MeshFilter.html) filters, [SkinnedMeshRenderer[]](http://docs.unity3d.com/ScriptReference/SkinnedMeshRenderer.html) renderers2)
 
 ###### private void OnDrawGizmosSelected()
 
 ###### protected void LateUpdate()
 
-###### public void InitMeshData(Rect atlasRect, Texture2D rgbAtlas, Texture2D xysAtlas, Texture2D aciAtlas)
+###### public void InitMeshData([Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) rgbAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) xysAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) aciAtlas)
 
 ###### public void LoadDecorations()
 
 ###### public void SaveDecorations()
 
-###### public void ReadMesh(out Vector3[] vertices, out int[] triangles)
+###### public void ReadMesh(out [Vector3[]](http://docs.unity3d.com/ScriptReference/Vector3.html) vertices, out int[] triangles)
 
 ###### public void RenderMesh([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

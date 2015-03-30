@@ -30,7 +30,7 @@
 
 ###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_InfoLabel
 
-###### private Transform m_LoadingProgress
+###### private [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_LoadingProgress
 
 ###### private [FileSystemReporter[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.FileSystemReporter) m_FileSystemReporter
 

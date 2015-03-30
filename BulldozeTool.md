@@ -16,13 +16,13 @@
 
 ###### public [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) m_lastNetInfo
 
-###### public Vector3 m_lastStartPos
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lastStartPos
 
-###### public Vector3 m_lastEndPos
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lastEndPos
 
-###### public Vector3 m_lastStartDir
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lastStartDir
 
-###### public Vector3 m_lastEndDir
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lastEndDir
 
 ## Methods
 ###### protected void Awake()
@@ -35,7 +35,7 @@
 
 ###### protected void OnToolUpdate()
 
-###### private Vector3 GetSegmentPosition(ushort segment)
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetSegmentPosition(ushort segment)
 
 ###### protected void OnToolLateUpdate()
 

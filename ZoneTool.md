@@ -10,19 +10,19 @@
 
 ###### public [CursorInfo[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_zoneCursors
 
-###### private Vector3 m_startPosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_startPosition
 
-###### private Vector3 m_startDirection
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_startDirection
 
-###### private Vector3 m_mousePosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mousePosition
 
-###### private Vector3 m_mouseDirection
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mouseDirection
 
-###### private Ray m_mouseRay
+###### private [Ray](http://docs.unity3d.com/ScriptReference/Ray.html) m_mouseRay
 
 ###### private float m_mouseRayLength
 
-###### private Vector3 m_cameraDirection
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_cameraDirection
 
 ###### private bool m_zoning
 
@@ -69,17 +69,17 @@
 
 ###### private IEnumerator EndDezoning(bool applyChanges)
 
-###### private void Snap(ref Vector3 point, ref Vector3 direction, ref [Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) zone, ref bool occupied1, ref bool occupied2, ref [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock) block)
+###### private void Snap(ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) point, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction, ref [Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) zone, ref bool occupied1, ref bool occupied2, ref [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock) block)
 
 ###### public void SimulationStep()
 
-###### private bool CalculateFillBuffer(Vector3 position, Vector3 direction, [Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) requiredZone, bool occupied1, bool occupied2)
+###### private bool CalculateFillBuffer([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction, [Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) requiredZone, bool occupied1, bool occupied2)
 
-###### private void CalculateFillBuffer(Vector3 position, Vector3 direction, float angle, ushort blockIndex, ref [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock) block, [Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) requiredZone, bool occupied1, bool occupied2)
+###### private void CalculateFillBuffer([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction, float angle, ushort blockIndex, ref [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock) block, [Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) requiredZone, bool occupied1, bool occupied2)
 
 ###### private void ApplyFill()
 
-###### private bool ApplyFillBuffer(Vector3 position, Vector3 direction, float angle, ushort blockIndex, ref [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock) block)
+###### private bool ApplyFillBuffer([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction, float angle, ushort blockIndex, ref [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock) block)
 
 ###### private void ApplyZoning()
 
@@ -87,7 +87,7 @@
 
 ###### private void UsedZone([Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) zone)
 
-###### private void ApplyBrush(ushort blockIndex, ref [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock) data, Vector3 position, float brushRadius)
+###### private void ApplyBrush(ushort blockIndex, ref [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock) data, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float brushRadius)
 
 ###### private void ApplyBrush()
 

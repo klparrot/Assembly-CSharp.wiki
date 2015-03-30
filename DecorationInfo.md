@@ -1,12 +1,12 @@
 # public class [DecorationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationInfo)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public bool m_initialized
 
-###### public Mesh m_mesh
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_mesh
 
-###### public Material m_renderMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_renderMaterial
 
 ## Methods
 ###### public void Initialize([TerrainProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainProperties) properties)

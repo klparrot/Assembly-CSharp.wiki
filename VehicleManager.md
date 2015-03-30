@@ -25,7 +25,7 @@
 
 ###### public ushort[] m_parkedGrid
 
-###### public MaterialPropertyBlock m_materialBlock
+###### public [MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) m_materialBlock
 
 ###### public int ID_TyreMatrix
 
@@ -49,11 +49,11 @@
 
 ###### public [AudioGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup) m_audioGroup
 
-###### public Texture2D m_lodRgbAtlas
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_lodRgbAtlas
 
-###### public Texture2D m_lodXysAtlas
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_lodXysAtlas
 
-###### public Texture2D m_lodAciAtlas
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_lodAciAtlas
 
 ###### private ushort[] m_transferVehicles
 
@@ -94,7 +94,7 @@
 
 ###### protected void PlayAudioImpl([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo)
 
-###### public bool CreateVehicle(out ushort vehicle, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r, [VehicleInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo) info, Vector3 position, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) type, bool transferToSource, bool transferToTarget)
+###### public bool CreateVehicle(out ushort vehicle, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r, [VehicleInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) type, bool transferToSource, bool transferToTarget)
 
 ###### public void ReleaseVehicle(ushort vehicle)
 
@@ -108,7 +108,7 @@
 
 ###### public void RemoveFromGrid(ushort vehicle, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data, bool large, int gridX, int gridZ)
 
-###### public bool CreateParkedVehicle(out ushort parked, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r, [VehicleInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo) info, Vector3 position, Quaternion rotation, uint ownerCitizen)
+###### public bool CreateParkedVehicle(out ushort parked, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r, [VehicleInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation, uint ownerCitizen)
 
 ###### public void ReleaseParkedVehicle(ushort parked)
 
@@ -122,7 +122,7 @@
 
 ###### public void RemoveFromGrid(ushort parked, ref [VehicleParked](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleParked) data, int gridX, int gridZ)
 
-###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Flags) ignoreFlags, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleParked.Flags) ignoreFlags2, out Vector3 hit, out ushort vehicleIndex, out ushort parkedIndex)
+###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Flags) ignoreFlags, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleParked.Flags) ignoreFlags2, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hit, out ushort vehicleIndex, out ushort parkedIndex)
 
 ###### public void UpdateParkedVehicles(float minX, float minZ, float maxX, float maxZ)
 

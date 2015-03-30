@@ -50,9 +50,9 @@
 
 ###### private void OnGroupClicked([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
-###### private float GetUniformComponent(Material mat, string uniform)
+###### private float GetUniformComponent([Material](http://docs.unity3d.com/ScriptReference/Material.html) mat, string uniform)
 
-###### private void OnConfirmColor([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, Color color)
+###### private void OnConfirmColor([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
 
 ###### private void OnConfirmMaterialChange([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, string text)
 

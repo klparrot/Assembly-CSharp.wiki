@@ -13,9 +13,9 @@
 
 ###### public static int FloatToFixed(float value)
 
-###### public static uint ConvertColor(Color color)
+###### public static uint ConvertColor([Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
 
-###### public static Color ConvertColor(uint color)
+###### public static [Color](http://docs.unity3d.com/ScriptReference/Color.html) ConvertColor(uint color)
 
 ###### public static int Sqrt(long value)
 

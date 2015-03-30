@@ -10,15 +10,15 @@
 
 ###### public int[] m_areaGrid
 
-###### private Mesh m_borderMesh
+###### private [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_borderMesh
 
-###### private Texture2D m_areaTex
+###### private [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_areaTex
 
-###### private Material m_borderMaterial
+###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_borderMaterial
 
-###### private Material m_areaMaterial
+###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_areaMaterial
 
-###### private Material m_decorationMaterial
+###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_decorationMaterial
 
 ###### private int ID_Color
 
@@ -106,7 +106,7 @@
 
 ###### private void GenerateBorderMesh()
 
-###### public Vector3 GetAreaPositionSmooth(int x, int z)
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetAreaPositionSmooth(int x, int z)
 
 ###### protected void SimulationStepImpl(int subStep)
 
@@ -118,13 +118,13 @@
 
 ###### public bool UnlockArea(int index)
 
-###### public bool ClampPoint(ref Vector3 position)
+###### public bool ClampPoint(ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
 ###### public bool QuadOutOfArea([Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad)
 
-###### public bool PointOutOfArea(Vector3 p)
+###### public bool PointOutOfArea([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) p)
 
-###### public int GetAreaIndex(Vector3 p)
+###### public int GetAreaIndex([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) p)
 
 ###### public int GetArea(int x, int z)
 
@@ -148,7 +148,7 @@
 
 ###### public int ScalePopulationTarget(int originalTarget)
 
-###### private Bounds GetFreeBounds()
+###### private [Bounds](http://docs.unity3d.com/ScriptReference/Bounds.html) GetFreeBounds()
 
 ###### string ISimulationManager.GetName()
 

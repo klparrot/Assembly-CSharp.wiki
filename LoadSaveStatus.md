@@ -4,7 +4,7 @@
 ## Fields
 ###### public [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Text
 
-###### public Transform m_Sprite
+###### public [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_Sprite
 
 ###### public float m_RotationSpeed
 

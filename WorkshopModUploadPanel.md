@@ -2,7 +2,7 @@
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields
-###### public Texture m_DefaultModPreviewTexture
+###### public [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_DefaultModPreviewTexture
 
 ###### private [UITextField](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextField) m_Title
 
@@ -54,7 +54,7 @@
 
 ###### private void Update()
 
-###### private void OnResolutionChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, Vector2 previousResolution, Vector2 currentResolution)
+###### private void OnResolutionChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) previousResolution, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) currentResolution)
 
 ###### private void Refresh(object sender, [ReporterEventArgs](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.ReporterEventArgs) e)
 
@@ -78,7 +78,7 @@
 
 ###### private void StopWatchingPath()
 
-###### private void PrepareStagingArea(Texture previewTexture)
+###### private void PrepareStagingArea([Texture](http://docs.unity3d.com/ScriptReference/Texture.html) previewTexture)
 
 ###### public void SetAsset(string folder, [PublishedFileId](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Steamworks.PublishedFileId) id)
 

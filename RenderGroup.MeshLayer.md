@@ -5,19 +5,19 @@
 
 ###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_tempData
 
-###### public Bounds m_tempBounds
+###### public [Bounds](http://docs.unity3d.com/ScriptReference/Bounds.html) m_tempBounds
 
-###### public Mesh m_mesh
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_mesh
 
-###### public Bounds m_bounds
+###### public [Bounds](http://docs.unity3d.com/ScriptReference/Bounds.html) m_bounds
 
 ###### public [VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) m_vertexArrays
 
-###### public Texture m_surfaceTexA
+###### public [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_surfaceTexA
 
-###### public Texture m_surfaceTexB
+###### public [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_surfaceTexB
 
-###### public Vector4 m_surfaceMapping
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_surfaceMapping
 
 ###### public float m_maxRenderDistance
 

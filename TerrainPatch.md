@@ -1,37 +1,37 @@
 # public class [TerrainPatch](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainPatch)
 
 ## Fields
-###### public Texture2D m_heightMap
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_heightMap
 
-###### public Texture2D m_surfaceMapA
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_surfaceMapA
 
-###### public Texture2D m_surfaceMapB
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_surfaceMapB
 
-###### public Texture2D m_zoneLayout
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_zoneLayout
 
-###### public Texture2D[] m_waterHeight
+###### public [Texture2D[]](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_waterHeight
 
-###### public Texture2D[] m_waterSurfaceA
+###### public [Texture2D[]](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_waterSurfaceA
 
-###### public Texture2D[] m_waterSurfaceB
+###### public [Texture2D[]](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_waterSurfaceB
 
-###### public Vector4 m_heightMappingRaw
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_heightMappingRaw
 
-###### public Vector4 m_surfaceMappingRaw
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_surfaceMappingRaw
 
-###### public Vector4 m_heightMappingDetail
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_heightMappingDetail
 
-###### public Vector4 m_surfaceMappingDetail
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_surfaceMappingDetail
 
 ###### public [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) m_surfaceModified
 
 ###### public [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) m_zonesModified
 
-###### public Vector3 m_terrainPosition
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_terrainPosition
 
-###### public Vector3 m_waterPosition
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_waterPosition
 
-###### public Bounds m_bounds
+###### public [Bounds](http://docs.unity3d.com/ScriptReference/Bounds.html) m_bounds
 
 ###### public object m_modifiedLock
 
@@ -65,15 +65,15 @@
 
 ###### public void RenderZones([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### private void RenderSubPatch(int level, [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, Vector3 position, float patchSize, int minX, int maxX, int minZ, int maxZ)
+###### private void RenderSubPatch(int level, [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float patchSize, int minX, int maxX, int minZ, int maxZ)
 
-###### private void RenderSubPatchZones(int level, [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, Vector3 position, float patchSize, int minX, int maxX, int minZ, int maxZ)
+###### private void RenderSubPatchZones(int level, [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float patchSize, int minX, int maxX, int minZ, int maxZ)
 
-###### public void SetTerrainMaterialProperties(MaterialPropertyBlock materialBlock)
+###### public void SetTerrainMaterialProperties([MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) materialBlock)
 
-###### public void SetTerrainMaterialProperties(Material material)
+###### public void SetTerrainMaterialProperties([Material](http://docs.unity3d.com/ScriptReference/Material.html) material)
 
-###### public void SetWaterMaterialProperties(MaterialPropertyBlock materialBlock)
+###### public void SetWaterMaterialProperties([MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) materialBlock)
 
-###### public void SetWaterMaterialProperties(Material material)
+###### public void SetWaterMaterialProperties([Material](http://docs.unity3d.com/ScriptReference/Material.html) material)
 

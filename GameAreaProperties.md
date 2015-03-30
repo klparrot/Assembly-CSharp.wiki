@@ -1,14 +1,14 @@
 # public class [GameAreaProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaProperties)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
-###### public Material m_borderMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_borderMaterial
 
-###### public Material m_areaMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_areaMaterial
 
-###### public Material m_decorationMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_decorationMaterial
 
-###### public Texture2D m_directionArrow
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_directionArrow
 
 ###### public [MessageInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageInfo) m_unlockMessage
 

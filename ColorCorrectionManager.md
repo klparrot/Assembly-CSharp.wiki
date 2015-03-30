@@ -41,7 +41,7 @@
 
 ###### private void Refresh(object sender, [ReporterEventArgs](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.ReporterEventArgs) e)
 
-###### public void SetLUT(Texture3D desired)
+###### public void SetLUT([Texture3D](http://docs.unity3d.com/ScriptReference/Texture3D.html) desired)
 
 ###### private void UpdateItems()
 

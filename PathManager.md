@@ -24,11 +24,11 @@
 
 ###### private void OnDrawGizmosSelected()
 
-###### public static bool FindPathPosition(Vector3 position, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [LaneType](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.LaneType) laneType, [VehicleType](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleType) vehicleType, float maxDistance, out [Position](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position) pathPos)
+###### public static bool FindPathPosition([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [LaneType](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.LaneType) laneType, [VehicleType](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleType) vehicleType, float maxDistance, out [Position](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position) pathPos)
 
-###### public static bool FindPathPosition(Vector3 position, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [LaneType](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.LaneType) laneType, [VehicleType](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleType) vehicleType, float maxDistance, out [Position](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position) pathPosA, out [Position](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position) pathPosB, out float distanceSqrA, out float distanceSqrB)
+###### public static bool FindPathPosition([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [LaneType](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.LaneType) laneType, [VehicleType](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleType) vehicleType, float maxDistance, out [Position](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position) pathPosA, out [Position](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position) pathPosB, out float distanceSqrA, out float distanceSqrB)
 
-###### public static Vector3 CalculatePosition([Position](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position) pathPos)
+###### public static [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) CalculatePosition([Position](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position) pathPos)
 
 ###### public static uint GetLaneID([Position](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position) pathPos)
 

@@ -9,7 +9,7 @@
 
 ###### public int[] ID_Params
 
-###### public Vector4[] m_spriteAtlasRegions
+###### public [Vector4[]](http://docs.unity3d.com/ScriptReference/Vector4.html) m_spriteAtlasRegions
 
 ###### public FastList\<[BufferedItem](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager.BufferedItem)\> m_bufferedItems
 
@@ -21,9 +21,9 @@
 
 ###### private byte[] m_groupDataCount
 
-###### public Mesh m_notificationMesh
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_notificationMesh
 
-###### public Material m_notificationMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_notificationMaterial
 
 ###### public int m_notificationLayer
 
@@ -59,27 +59,27 @@
 
 ###### private void GenerateNotificationMesh()
 
-###### public void AddWaveEvent(Vector3 position, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, float amount, float radius)
+###### public void AddWaveEvent([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, float amount, float radius)
 
-###### public void AddWaveEvent(Vector3 position1, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type1, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource1, float amount1, float radius1, Vector3 position2, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type2, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource2, float amount2, float radius2)
+###### public void AddWaveEvent([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position1, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type1, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource1, float amount1, float radius1, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position2, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type2, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource2, float amount2, float radius2)
 
-###### public void AddWaveEvent(Vector3 position1, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type1, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource1, float amount1, float radius1, Vector3 position2, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type2, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource2, float amount2, float radius2)
+###### public void AddWaveEvent([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position1, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type1, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource1, float amount1, float radius1, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position2, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type2, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource2, float amount2, float radius2)
 
-###### public void AddWaveEvent(Vector3 position, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, float amount, float radius)
+###### public void AddWaveEvent([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, float amount, float radius)
 
-###### private void AddWaveEvent(Vector3 position1, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type1, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resourceA1, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resourceB1, float amount1, float radius1, Vector3 position2, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type2, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resourceA2, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resourceB2, float amount2, float radius2)
+###### private void AddWaveEvent([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position1, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type1, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resourceA1, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resourceB1, float amount1, float radius1, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position2, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type2, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resourceA2, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resourceB2, float amount2, float radius2)
 
-###### private ushort AddWaveEvent(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, Vector3 position1, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type1, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resourceA1, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resourceB1, float amount1, float radius1, Vector3 position2, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type2, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resourceA2, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resourceB2, float amount2, float radius2)
+###### private ushort AddWaveEvent(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position1, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type1, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resourceA1, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resourceB1, float amount1, float radius1, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position2, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type2, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resourceA2, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resourceB2, float amount2, float radius2)
 
-###### public void AddEvent([Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type, Vector3 position, float scale)
+###### public void AddEvent([Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float scale)
 
-###### public void AddEvent([Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type, Vector3 position, float scale, float delay)
+###### public void AddEvent([Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float scale, float delay)
 
-###### public void AddRemovalEvent([Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) notifications, Vector3 position, float scale)
+###### public void AddRemovalEvent([Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) notifications, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float scale)
 
 ###### public bool CalculateGroupData(int groupX, int groupZ, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
 
-###### public void PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, Vector3 groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref Vector3 min, ref Vector3 max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
+###### public void PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
 
 ###### string IRenderableManager.GetName()
 

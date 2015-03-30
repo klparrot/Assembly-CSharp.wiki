@@ -1,5 +1,5 @@
 # public class [VehicleCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleCollection)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public [VehicleInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo) m_prefabs

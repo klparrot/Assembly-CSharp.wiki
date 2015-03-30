@@ -2,9 +2,9 @@
 **Base Class**: ValueType  
 
 ## Fields
-###### public Vector3 m_nameLocation
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_nameLocation
 
-###### public Vector2 m_nameSize
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_nameSize
 
 ###### public ulong m_randomSeed
 

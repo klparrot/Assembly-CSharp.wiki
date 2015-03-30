@@ -4,7 +4,7 @@
 ## Fields
 ###### private [UITextComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextComponent) m_MapName
 
-###### private Transform m_Light
+###### private [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_Light
 
 ###### private [UIHappinessWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIHappinessWrapper) m_HappinessIcon
 
@@ -17,7 +17,7 @@
 ###### private static string[] sDemandIndexes
 
 ## Properties
-###### private Transform mainLight { get; }
+###### private [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) mainLight { get; }
 
 ###### public float lightDirection { get; set; }
 

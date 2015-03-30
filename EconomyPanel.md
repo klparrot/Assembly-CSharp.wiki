@@ -2,21 +2,21 @@
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields
-###### public Color m_BackDividerColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_BackDividerColor
 
-###### public Color m_BackDividerAltColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_BackDividerAltColor
 
-###### public Color m_TakenLoanColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_TakenLoanColor
 
-###### public Color m_AvailableLoanColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_AvailableLoanColor
 
-###### public AudioClip m_SwooshInSound
+###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_SwooshInSound
 
-###### public AudioClip m_SwooshOutSound
+###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_SwooshOutSound
 
-###### public AudioClip m_BudgetSliderSound
+###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_BudgetSliderSound
 
-###### public AudioClip m_TaxesSliderSound
+###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_TaxesSliderSound
 
 ###### public float m_SafeMargin
 
@@ -46,7 +46,7 @@
 
 ###### private [UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_CloseButton
 
-###### private Vector3 m_SavePosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_SavePosition
 
 ###### private [UICurrencyWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UICurrencyWrapper) m_ExpensesLoansTotal
 

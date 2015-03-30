@@ -5,17 +5,17 @@
 
 ###### private Stopwatch m_stopwatch
 
-###### private static Texture2D _staticRectTexture1
+###### private static [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) _staticRectTexture1
 
-###### private static Texture2D _staticRectTexture2
+###### private static [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) _staticRectTexture2
 
-###### private static Texture2D _staticRectTexture3
+###### private static [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) _staticRectTexture3
 
-###### private static GUIStyle _staticRectStyle1
+###### private static [GUIStyle](http://docs.unity3d.com/ScriptReference/GUIStyle.html) _staticRectStyle1
 
-###### private static GUIStyle _staticRectStyle2
+###### private static [GUIStyle](http://docs.unity3d.com/ScriptReference/GUIStyle.html) _staticRectStyle2
 
-###### private static GUIStyle _staticRectStyle3
+###### private static [GUIStyle](http://docs.unity3d.com/ScriptReference/GUIStyle.html) _staticRectStyle3
 
 ## Methods
 ###### public void Reset()
@@ -42,5 +42,5 @@
 
 ###### public long GetMaxTime()
 
-###### public string DrawGUI(Rect rect, long maxTime)
+###### public string DrawGUI([Rect](http://docs.unity3d.com/ScriptReference/Rect.html) rect, long maxTime)
 

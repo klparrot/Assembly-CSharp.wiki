@@ -4,9 +4,9 @@
 ## Fields
 ###### public float m_InterpSpeed
 
-###### public Vector2 m_MinSize
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_MinSize
 
-###### public Vector2 m_MaxSize
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_MaxSize
 
 ###### private [UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_Create
 
@@ -32,7 +32,7 @@
 
 ###### protected void Awake()
 
-###### private void OnResolutionChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, Vector2 previousResolution, Vector2 currentResolution)
+###### private void OnResolutionChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) previousResolution, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) currentResolution)
 
 ###### private void OnVisibilityChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
 

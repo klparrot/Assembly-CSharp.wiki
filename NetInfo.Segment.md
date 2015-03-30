@@ -1,13 +1,13 @@
 # class [Segment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment)
 
 ## Fields
-###### public Mesh m_mesh
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_mesh
 
-###### public Mesh m_lodMesh
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMesh
 
-###### public Material m_material
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_material
 
-###### public Material m_lodMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_lodMaterial
 
 ###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) m_forwardRequired
 
@@ -19,37 +19,37 @@
 
 ###### public bool m_emptyTransparent
 
-###### public Mesh m_segmentMesh
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_segmentMesh
 
-###### public Material m_segmentMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_segmentMaterial
 
 ###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData
 
-###### public Mesh m_combinedMesh
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_combinedMesh
 
-###### public Material m_combinedMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_combinedMaterial
 
-###### public Matrix4x4[] m_leftMatrices
+###### public [Matrix4x4[]](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) m_leftMatrices
 
-###### public Matrix4x4[] m_rightMatrices
+###### public [Matrix4x4[]](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) m_rightMatrices
 
-###### public Vector4[] m_meshScales
+###### public [Vector4[]](http://docs.unity3d.com/ScriptReference/Vector4.html) m_meshScales
 
-###### public Vector4[] m_objectIndices
+###### public [Vector4[]](http://docs.unity3d.com/ScriptReference/Vector4.html) m_objectIndices
 
-###### public Vector4[] m_meshLocations
+###### public [Vector4[]](http://docs.unity3d.com/ScriptReference/Vector4.html) m_meshLocations
 
-###### public Texture m_surfaceTexA
+###### public [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_surfaceTexA
 
-###### public Texture m_surfaceTexB
+###### public [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_surfaceTexB
 
-###### public Vector4 m_surfaceMapping
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_surfaceMapping
 
 ###### public int m_combinedCount
 
-###### public Vector3 m_lodMin
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lodMin
 
-###### public Vector3 m_lodMax
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lodMax
 
 ###### public float m_lodRenderDistance
 

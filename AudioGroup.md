@@ -21,9 +21,9 @@
 ## Methods
 ###### public void Reset()
 
-###### public void AddPlayer([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, int playerID, [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) info, Vector3 position, Vector3 velocity, float distance, float volume, float pitch)
+###### public void AddPlayer([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, int playerID, [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) velocity, float distance, float volume, float pitch)
 
-###### public void AddPlayer(int playerID, AudioClip clip, float volume, bool loop)
+###### public void AddPlayer(int playerID, [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) clip, float volume, bool loop)
 
 ###### public void AddPlayer(int playerID, [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) info, float volume)
 

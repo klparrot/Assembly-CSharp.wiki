@@ -8,13 +8,13 @@
 
 ###### public bool m_IsEmbbeded
 
-###### protected Vector3 m_WorldMousePosition
+###### protected [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_WorldMousePosition
 
 ###### protected bool m_Assigned
 
 ###### protected [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_FullscreenContainer
 
-###### private Transform m_CameraTransform
+###### private [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_CameraTransform
 
 ###### private static IEnumerable\<Type\> m_WorldInfoPanels
 
@@ -53,7 +53,7 @@
 
 ###### public static void ChangeInstanceID([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) oldID, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) newID)
 
-###### public static void Show(Vector3 worldMousePosition, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) instanceID)
+###### public static void Show([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldMousePosition, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) instanceID)
 
 ###### public static void Hide()
 
@@ -67,7 +67,7 @@
 
 ###### internal void SetTarget([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id)
 
-###### internal void SetTarget(Vector3 worldMousePosition, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id)
+###### internal void SetTarget([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldMousePosition, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id)
 
 ###### protected void OnSetTarget()
 

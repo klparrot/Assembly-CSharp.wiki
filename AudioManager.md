@@ -9,13 +9,13 @@
 
 ###### public int m_streamCrossFade
 
-###### public Transform m_sourcePoolRoot
+###### public [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_sourcePoolRoot
 
 ###### public [AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer) m_sourcePool
 
 ###### private [CameraController](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController) m_cameraController
 
-###### private AudioListener m_audioListener
+###### private [AudioListener](http://docs.unity3d.com/ScriptReference/AudioListener.html) m_audioListener
 
 ###### private [AudioGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup) m_defaultGroup
 
@@ -100,21 +100,21 @@
 
 ###### public [AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer) ObtainPlayer([AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) info)
 
-###### public [AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer) ObtainPlayer(AudioClip clip)
+###### public [AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer) ObtainPlayer([AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) clip)
 
 ###### public void ReleasePlayer([AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer) player)
 
-###### public void PlaySound(AudioClip clip)
+###### public void PlaySound([AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) clip)
 
-###### public void PlaySound(AudioClip clip, float volume)
+###### public void PlaySound([AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) clip, float volume)
 
-###### public void PlaySound(AudioClip clip, float volume, bool loop)
+###### public void PlaySound([AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) clip, float volume, bool loop)
 
 ###### public void PlaySound([AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) info)
 
 ###### public void PlaySound([AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) info, float volume)
 
-###### private static Transform GetSourcePoolRoot()
+###### private static [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) GetSourcePoolRoot()
 
 ###### private void LateUpdate()
 
@@ -124,7 +124,7 @@
 
 ###### private void UpdateMusic([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, float listenerHeight)
 
-###### public void AddEvent([AudioGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup) group, [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) info, Vector3 position, Vector3 velocity, float maxDistance, float volume, float pitch)
+###### public void AddEvent([AudioGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup) group, [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) velocity, float maxDistance, float volume, float pitch)
 
 ###### private void FillStreamBuffer()
 

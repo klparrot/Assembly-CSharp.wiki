@@ -2,13 +2,13 @@
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields
-###### public Color32 m_UneducatedColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_UneducatedColor
 
-###### public Color32 m_EducatedColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_EducatedColor
 
-###### public Color32 m_WellEducatedColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_WellEducatedColor
 
-###### public Color32 m_HighlyEducatedColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_HighlyEducatedColor
 
 ###### private [UIRadialChart](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIRadialChart) m_EducationChart
 

@@ -19,7 +19,7 @@
 ## Methods
 ###### protected void Start()
 
-###### private void SetSpriteColor([UISlicedSprite](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UISlicedSprite) sprite, Color col)
+###### private void SetSpriteColor([UISlicedSprite](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UISlicedSprite) sprite, [Color](http://docs.unity3d.com/ScriptReference/Color.html) col)
 
 ###### protected void UpdatePanel()
 

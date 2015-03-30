@@ -7,7 +7,7 @@
 
 ###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_Target
 
-###### private Vector3 m_LastKnowPosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_LastKnowPosition
 
 ###### private const float kEpsilon = 0,001
 
@@ -18,7 +18,7 @@
 
 ###### public [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) target { get; }
 
-###### public Vector3 position { get; }
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position { get; }
 
 ## Methods
 ###### private bool IsEqual(float a, float b)

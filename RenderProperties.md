@@ -1,30 +1,30 @@
 # public class [RenderProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderProperties)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
-###### public Cubemap m_cubemap
+###### public [Cubemap](http://docs.unity3d.com/ScriptReference/Cubemap.html) m_cubemap
 
-###### public Color m_fogColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_fogColor
 
 ###### public float m_fogHeight
 
-###### public Shader[] m_groupLayerShaders
+###### public [Shader[]](http://docs.unity3d.com/ScriptReference/Shader.html) m_groupLayerShaders
 
-###### public Color m_ambientLight
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_ambientLight
 
 ###### public float m_edgeFogDistance
 
 ###### public bool m_useVolumeFog
 
-###### public Color m_volumeFogColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_volumeFogColor
 
-###### public Color m_pollutionFogColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_pollutionFogColor
 
 ###### public float m_pollutionFogIntensity
 
 ###### public float m_pollutionFogIntensityWater
 
-###### public Color m_inscatteringColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_inscatteringColor
 
 ###### public float m_volumeFogDensity
 
@@ -32,7 +32,7 @@
 
 ###### public float m_volumeFogDistance
 
-###### public Transform m_sun
+###### public [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_sun
 
 ###### public float m_inscatteringExponent
 

@@ -2,9 +2,9 @@
 **Base Class**: [PowerPlantAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PowerPlantAI)  
 
 ## Fields
-###### public Vector3 m_inputOffset
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_inputOffset
 
-###### public Vector3 m_outputOffset
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_outputOffset
 
 ## Methods
 ###### public int GetElectricityRate(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)

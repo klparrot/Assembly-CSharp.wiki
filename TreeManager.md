@@ -9,11 +9,11 @@
 
 ###### public int m_infoCount
 
-###### public RenderTexture m_renderDiffuseTexture
+###### public [RenderTexture](http://docs.unity3d.com/ScriptReference/RenderTexture.html) m_renderDiffuseTexture
 
-###### public RenderTexture m_renderXycaTexture
+###### public [RenderTexture](http://docs.unity3d.com/ScriptReference/RenderTexture.html) m_renderXycaTexture
 
-###### public RenderTexture m_renderShadowTexture
+###### public [RenderTexture](http://docs.unity3d.com/ScriptReference/RenderTexture.html) m_renderShadowTexture
 
 ###### public Array32\<[TreeInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInstance)\> m_trees
 
@@ -23,7 +23,7 @@
 
 ###### public uint[] m_treeGrid
 
-###### public MaterialPropertyBlock m_materialBlock
+###### public [MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) m_materialBlock
 
 ###### public int ID_XYCAMap
 
@@ -43,13 +43,13 @@
 
 ###### private int m_renderPass
 
-###### private Camera m_renderCamera
+###### private [Camera](http://docs.unity3d.com/ScriptReference/Camera.html) m_renderCamera
 
 ###### private [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) m_cameraInfo
 
-###### private Quaternion m_lastShadowRotation
+###### private [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) m_lastShadowRotation
 
-###### private Quaternion m_lastCameraRotation
+###### private [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) m_lastCameraRotation
 
 ###### public const float TREEGRID_CELL_SIZE = 32
 
@@ -80,11 +80,11 @@
 
 ###### protected void EndRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public float SampleSmoothHeight(Vector3 worldPos)
+###### public float SampleSmoothHeight([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
 
 ###### public bool CheckLimits()
 
-###### public bool CreateTree(out uint tree, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) info, Vector3 position, bool single)
+###### public bool CreateTree(out uint tree, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, bool single)
 
 ###### public void ReleaseTree(uint tree)
 
@@ -100,7 +100,7 @@
 
 ###### public bool OverlapQuad([Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad, float minY, float maxY, int layer, uint ignoreTree)
 
-###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) itemLayers, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInstance.Flags) ignoreFlags, out Vector3 hit, out uint treeIndex)
+###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) itemLayers, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInstance.Flags) ignoreFlags, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hit, out uint treeIndex)
 
 ###### protected void SimulationStepImpl(int subStep)
 
@@ -112,7 +112,7 @@
 
 ###### public bool CalculateGroupData(int groupX, int groupZ, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
 
-###### public void PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, Vector3 groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref Vector3 min, ref Vector3 max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
+###### public void PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 

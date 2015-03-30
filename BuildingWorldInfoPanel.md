@@ -8,13 +8,13 @@
 
 ###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_AllGood
 
-###### public Color32 m_NoProblemoColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_NoProblemoColor
 
-###### public Color32 m_ProblemoBizarroNormalColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_ProblemoBizarroNormalColor
 
-###### public Color32 m_ProblemoBizarroMajorColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_ProblemoBizarroMajorColor
 
-###### public Color32 m_ProblemoBizarroFatalColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_ProblemoBizarroFatalColor
 
 ###### private float m_Time
 

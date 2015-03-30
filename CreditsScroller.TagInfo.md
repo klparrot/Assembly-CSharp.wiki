@@ -11,17 +11,17 @@
 
 ###### public [UIHorizontalAlignment](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIHorizontalAlignment) m_TextAlign
 
-###### public Color32 m_TextColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_TextColor
 
 ###### public bool m_UseGradient
 
-###### public Color32 m_BottomColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_BottomColor
 
 ###### public bool m_UseShadows
 
-###### public Color32 m_ShadowsColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_ShadowsColor
 
-###### public Vector2 m_ShadowsOffset
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_ShadowsOffset
 
 ###### public bool m_FixedHeight
 

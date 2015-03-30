@@ -24,7 +24,7 @@
 
 ###### private void OnDisable()
 
-###### private void OnResizePanel([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, Vector2 s)
+###### private void OnResizePanel([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) s)
 
 ###### private void Update()
 

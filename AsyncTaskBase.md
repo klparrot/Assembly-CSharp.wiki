@@ -30,7 +30,7 @@
 ## Methods
 ###### private IEnumerator WaitCoroutine()
 
-###### public Coroutine WaitTaskCompleted(MonoBehaviour waitWithin)
+###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) WaitTaskCompleted([MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html) waitWithin)
 
 ###### public void Execute()
 

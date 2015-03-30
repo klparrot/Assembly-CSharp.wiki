@@ -1,8 +1,8 @@
 # public class [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo)
-**Base Class**: ScriptableObject  
+**Base Class**: [ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html)  
 
 ## Fields
-###### public AudioClip m_clip
+###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_clip
 
 ###### public float m_volume
 
@@ -19,7 +19,7 @@
 ###### public [Variation[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo.Variation) m_variations
 
 ## Methods
-###### public AudioClip ObtainClip()
+###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) ObtainClip()
 
 ###### public float GetLength()
 

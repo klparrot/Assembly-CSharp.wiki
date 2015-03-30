@@ -1,5 +1,5 @@
 # public class [DeveloperUI](https://github.com/cities-skylines/Assembly-CSharp/wiki/DeveloperUI)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### private [CameraController](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController) m_cameraController

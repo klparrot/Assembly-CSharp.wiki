@@ -12,12 +12,12 @@
 
 ###### public bool m_Downsample
 
-###### public Shader m_TiltShiftShader
+###### public [Shader](http://docs.unity3d.com/ScriptReference/Shader.html) m_TiltShiftShader
 
-###### private Material m_TiltShiftMaterial
+###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_TiltShiftMaterial
 
 ## Methods
 ###### protected bool CheckResources()
 
-###### private void OnRenderImage(RenderTexture source, RenderTexture destination)
+###### private void OnRenderImage([RenderTexture](http://docs.unity3d.com/ScriptReference/RenderTexture.html) source, [RenderTexture](http://docs.unity3d.com/ScriptReference/RenderTexture.html) destination)
 

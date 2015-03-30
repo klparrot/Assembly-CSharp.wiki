@@ -1,5 +1,5 @@
 # public class [PrefabPool](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabPool)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) m_prefabInfo

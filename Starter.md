@@ -1,5 +1,5 @@
 # public class [Starter](https://github.com/cities-skylines/Assembly-CSharp/wiki/Starter)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public bool m_autoLoad

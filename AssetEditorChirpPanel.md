@@ -2,7 +2,7 @@
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields
-###### public AudioClip m_NotificationSound
+###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_NotificationSound
 
 ###### public float m_MessageTimeout
 
@@ -14,7 +14,7 @@
 
 ###### private [UIPanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_ClipRegion
 
-###### private Vector2 m_DefaultSize
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_DefaultSize
 
 ###### private bool m_Showing
 

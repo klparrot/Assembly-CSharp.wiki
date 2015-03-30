@@ -7,11 +7,11 @@
 
 ###### private [SubInfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.SubInfoMode) m_currentSubMode
 
-###### private Color m_wasLightColor
+###### private [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_wasLightColor
 
 ###### private float m_wasLightIntensity
 
-###### private Light m_mainLight
+###### private [Light](http://docs.unity3d.com/ScriptReference/Light.html) m_mainLight
 
 ###### private [CameraController](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController) m_cameraController
 

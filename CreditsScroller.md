@@ -4,7 +4,7 @@
 ## Fields
 ###### public [MainMenu](https://github.com/cities-skylines/Assembly-CSharp/wiki/MainMenu) m_MainMenu
 
-###### public Color32 m_BackgroundColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_BackgroundColor
 
 ###### public float m_ScrollSpeed
 

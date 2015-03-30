@@ -1,8 +1,8 @@
 # public class [TreeProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeProperties)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
-###### public Shader m_renderShader
+###### public [Shader](http://docs.unity3d.com/ScriptReference/Shader.html) m_renderShader
 
 ###### public [EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo) m_placementEffect
 

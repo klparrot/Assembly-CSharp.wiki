@@ -2,15 +2,15 @@
 **Base Class**: [WorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WorldInfoPanel)  
 
 ## Fields
-###### public Color32 m_ChildColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_ChildColor
 
-###### public Color32 m_TeenColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_TeenColor
 
-###### public Color32 m_YoungColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_YoungColor
 
-###### public Color32 m_AdultColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_AdultColor
 
-###### public Color32 m_SeniorColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_SeniorColor
 
 ###### private [UIRadialChart](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIRadialChart) m_AgeChart
 
@@ -50,9 +50,9 @@
 
 ###### private void OnRename([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, string text)
 
-###### private void OnColorChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, Color color)
+###### private void OnColorChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
 
-###### private IEnumerator ChangeColorCoroutine(ushort id, Color color)
+###### private IEnumerator ChangeColorCoroutine(ushort id, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
 
 ###### private IEnumerator RenameCoroutine(ushort id, string newName)
 

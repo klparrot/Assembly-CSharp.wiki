@@ -34,7 +34,7 @@
 
 ###### public static [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) GetLocation([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id)
 
-###### public static bool GetPosition([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, out Vector3 position, out Quaternion rotation, out Vector3 size)
+###### public static bool GetPosition([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) size)
 
 ###### public static bool IsValid([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id)
 

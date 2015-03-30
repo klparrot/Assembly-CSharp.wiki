@@ -4,15 +4,15 @@
 ## Fields
 ###### public [Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) m_surface
 
-###### private Vector3 m_startPosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_startPosition
 
-###### private Vector3 m_startDirection
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_startDirection
 
-###### private Vector3 m_mousePosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mousePosition
 
-###### private Vector3 m_mouseDirection
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mouseDirection
 
-###### private Ray m_mouseRay
+###### private [Ray](http://docs.unity3d.com/ScriptReference/Ray.html) m_mouseRay
 
 ###### private float m_mouseRayLength
 

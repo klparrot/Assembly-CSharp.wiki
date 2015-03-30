@@ -1,12 +1,12 @@
 # public class [LightSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightSource)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public [LightData](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightData) m_data
 
-###### public Light m_light
+###### public [Light](http://docs.unity3d.com/ScriptReference/Light.html) m_light
 
-###### public Transform m_transform
+###### public [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_transform
 
 ###### public [LightSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightSource) m_nextSource
 

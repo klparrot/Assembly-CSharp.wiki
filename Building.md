@@ -18,7 +18,7 @@
 
 ###### public uint m_citizenUnits
 
-###### public Vector3 m_position
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_position
 
 ###### public float m_angle
 
@@ -151,27 +151,27 @@
 
 ###### public static float CalculateLocalMeshOffset([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, int length)
 
-###### public static Vector3 CalculateMeshPosition([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, Vector3 position, float angle, int length)
+###### public static [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) CalculateMeshPosition([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int length)
 
-###### public static Quaternion CalculateMeshRotation(float angle)
+###### public static [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) CalculateMeshRotation(float angle)
 
-###### public void CalculateMeshPosition(out Vector3 meshPosition, out Quaternion meshRotation)
+###### public void CalculateMeshPosition(out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) meshPosition, out [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) meshRotation)
 
-###### public Vector3 CalculateSidewalkPosition()
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) CalculateSidewalkPosition()
 
-###### public Vector3 CalculateSidewalkPosition(float xOffset, float zOffset)
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) CalculateSidewalkPosition(float xOffset, float zOffset)
 
-###### public static Vector3 CalculateSidewalkPosition(Vector3 position, float angle, int length)
+###### public static [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) CalculateSidewalkPosition([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int length)
 
-###### public static Vector3 CalculateSidewalkPosition(Vector3 position, float angle, int length, float xOffset, float zOffset)
+###### public static [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) CalculateSidewalkPosition([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int length, float xOffset, float zOffset)
 
-###### public Vector3 CalculatePosition(Vector3 offset)
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) CalculatePosition([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) offset)
 
-###### public static Vector3 CalculatePosition(Vector3 position, float angle, Vector3 offset)
+###### public static [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) CalculatePosition([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) offset)
 
-###### private static void SampleHeight([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, Vector3 pos, ref float minY, ref float maxY)
+###### private static void SampleHeight([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, ref float minY, ref float maxY)
 
-###### public static void SampleBuildingHeight(Vector3 worldPos, float angle, int width, int length, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, out float minY, out float maxY, out float buildingY)
+###### public static void SampleBuildingHeight([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, float angle, int width, int length, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, out float minY, out float maxY, out float buildingY)
 
 ###### public void CalculateBuilding(ushort buildingID)
 
@@ -181,7 +181,7 @@
 
 ###### public void AfterTerrainUpdated(ushort buildingID, float minX, float minZ, float maxX, float maxZ)
 
-###### public static void TerrainUpdated([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, ushort buildingID, Vector3 position, float angle, int width, int length, float minX, float minZ, float maxX, float maxZ)
+###### public static void TerrainUpdated([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, ushort buildingID, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int width, int length, float minX, float minZ, float maxX, float maxZ)
 
 ###### public bool OverlapQuad(ushort buildingID, [Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad, float minY, float maxY)
 
@@ -223,9 +223,9 @@
 
 ###### private void CheckZoning([Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) zone, ref uint validCells, ref [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock) block)
 
-###### public float SampleWalkingHeight(Vector3 worldPos, float terrainHeight)
+###### public float SampleWalkingHeight([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, float terrainHeight)
 
 ###### public bool CalculateGroupData(ushort buildingID, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
 
-###### public void PopulateGroupData(ushort buildingID, int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, Vector3 groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref Vector3 min, ref Vector3 max, ref float maxRenderDistance, ref float maxInstanceDistance)
+###### public void PopulateGroupData(ushort buildingID, int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max, ref float maxRenderDistance, ref float maxInstanceDistance)
 

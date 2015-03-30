@@ -4,15 +4,15 @@
 ## Fields
 ###### public [VehicleInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfoGen) m_generatedInfo
 
-###### public GameObject m_lodObject
+###### public [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_lodObject
 
-###### public Mesh m_mesh
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_mesh
 
-###### public Mesh m_lodMesh
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMesh
 
-###### public Material m_material
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_material
 
-###### public Material m_lodMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_lodMaterial
 
 ###### public float m_lodRenderDistance
 
@@ -20,36 +20,36 @@
 
 ###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData
 
-###### public Mesh m_lodMeshCombined1
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMeshCombined1
 
-###### public Mesh m_lodMeshCombined4
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMeshCombined4
 
-###### public Mesh m_lodMeshCombined8
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMeshCombined8
 
-###### public Mesh m_lodMeshCombined16
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMeshCombined16
 
-###### public Material m_lodMaterialCombined
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_lodMaterialCombined
 
-###### public Matrix4x4[] m_lodTransforms
+###### public [Matrix4x4[]](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) m_lodTransforms
 
-###### public Vector4[] m_lodLightStates
+###### public [Vector4[]](http://docs.unity3d.com/ScriptReference/Vector4.html) m_lodLightStates
 
-###### public Color[] m_lodColors
+###### public [Color[]](http://docs.unity3d.com/ScriptReference/Color.html) m_lodColors
 
 ###### public int m_lodCount
 
-###### public Vector3 m_lodMin
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lodMin
 
-###### public Vector3 m_lodMax
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lodMax
 
 ###### public bool m_hasLodData
 
 ## Methods
-###### protected void InitMeshInfo(Vector3 size)
+###### protected void InitMeshInfo([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) size)
 
 ###### protected void DestroyMeshInfo()
 
-###### public void RefreshLevelOfDetail(Vector3 size)
+###### public void RefreshLevelOfDetail([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) size)
 
-###### public void InitMeshData(Rect atlasRect, Texture2D rgbAtlas, Texture2D xysAtlas, Texture2D aciAtlas)
+###### public void InitMeshData([Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) rgbAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) xysAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) aciAtlas)
 

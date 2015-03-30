@@ -2,11 +2,11 @@
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields
-###### public AudioClip m_NotificationSound
+###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_NotificationSound
 
-###### public Transform m_LocationHelperOthers
+###### public [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_LocationHelperOthers
 
-###### public Transform m_LocationHelper169
+###### public [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_LocationHelper169
 
 ###### public float m_ShowHideTime
 
@@ -28,7 +28,7 @@
 
 ###### private [BindPropertyByKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.DataBinding.BindPropertyByKey) m_Bindings
 
-###### private Vector2 m_StartSize
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_StartSize
 
 ###### private [UISprite](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UISprite) m_Sprite
 
@@ -39,9 +39,9 @@
 
 ###### public static [TutorialAdvisorPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialAdvisorPanel) instance { get; }
 
-###### private Vector3 desiredPosition { get; }
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) desiredPosition { get; }
 
-###### private Vector2 desiredSize { get; }
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) desiredSize { get; }
 
 ###### public bool isOpen { get; }
 
@@ -60,7 +60,7 @@
 
 ###### private void Start()
 
-###### private void OnResolutionChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, Vector2 previousResolution, Vector2 currentResolution)
+###### private void OnResolutionChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) previousResolution, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) currentResolution)
 
 ###### public void SetBindings(string info)
 

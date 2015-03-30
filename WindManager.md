@@ -7,7 +7,7 @@
 ## Fields
 ###### public [WindCell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindManager.WindCell) m_windGrid
 
-###### public Texture2D m_windTexture
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_windTexture
 
 ###### public float m_windDirection
 
@@ -23,7 +23,7 @@
 
 ###### private bool m_windMapVisible
 
-###### private Transform m_windZone
+###### private [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_windZone
 
 ###### public const float WINDGRID_CELL_SIZE = 135
 
@@ -49,9 +49,9 @@
 
 ###### public void AreaModified(int minX, int minZ, int maxX, int maxZ)
 
-###### public float SampleWindSpeed(Vector3 pos)
+###### public float SampleWindSpeed([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos)
 
-###### public float GetWindSpeed(Vector3 pos)
+###### public float GetWindSpeed([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos)
 
 ###### protected void SimulationStepImpl(int subStep)
 

@@ -19,7 +19,7 @@
 
 ###### public [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) m_tree
 
-###### public Vector3 m_position
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_position
 
 ###### public float m_angle
 

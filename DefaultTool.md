@@ -4,17 +4,17 @@
 ## Fields
 ###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_cursor
 
-###### protected Vector3 m_mousePosition
+###### protected [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mousePosition
 
 ###### protected [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) m_hoverInstance
 
 ###### protected [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) m_hoverInstance2
 
-###### protected Ray m_mouseRay
+###### protected [Ray](http://docs.unity3d.com/ScriptReference/Ray.html) m_mouseRay
 
 ###### protected float m_mouseRayLength
 
-###### protected Vector3 m_rayRight
+###### protected [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_rayRight
 
 ###### protected bool m_mouseRayValid
 
@@ -93,7 +93,7 @@
 
 ###### public [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) GetErrors()
 
-###### public static void OpenWorldInfoPanel([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, Vector3 position)
+###### public static void OpenWorldInfoPanel([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
 ###### private static bool IsCityService([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
 

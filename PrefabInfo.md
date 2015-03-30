@@ -1,5 +1,5 @@
 # public class [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public int m_prefabDataIndex
@@ -34,7 +34,7 @@
 
 ###### public static string kDefaultCategory
 
-###### private static GameObject m_instancePoolRoot
+###### private static [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_instancePoolRoot
 
 ## Properties
 ###### public string category { get; }
@@ -67,13 +67,13 @@
 
 ###### private void ReleaseInstancePool()
 
-###### private static Transform GetInstancePoolRoot()
+###### private static [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) GetInstancePoolRoot()
 
 ###### public void LoadDecorations()
 
 ###### public void SaveDecorations()
 
-###### public void ReadMesh(out Vector3[] vertices, out int[] triangles)
+###### public void ReadMesh(out [Vector3[]](http://docs.unity3d.com/ScriptReference/Vector3.html) vertices, out int[] triangles)
 
 ###### public void RenderMesh([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

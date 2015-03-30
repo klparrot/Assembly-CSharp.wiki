@@ -4,7 +4,7 @@
 ## Fields
 ###### public float CheckboxSpacing
 
-###### public Color32[] StatisticsColors
+###### public [Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) StatisticsColors
 
 ###### private string[] StatisticsNames
 

@@ -2,11 +2,11 @@
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields
-###### public Texture m_DefaultMapPreviewTexture
+###### public [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_DefaultMapPreviewTexture
 
-###### public Texture m_DefaultAssetPreviewTexture
+###### public [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_DefaultAssetPreviewTexture
 
-###### public Texture m_DefaultColorCorrectionPreviewTexture
+###### public [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_DefaultColorCorrectionPreviewTexture
 
 ###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Caption
 
@@ -60,7 +60,7 @@
 
 ###### private void Update()
 
-###### private void OnResolutionChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, Vector2 previousResolution, Vector2 currentResolution)
+###### private void OnResolutionChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) previousResolution, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) currentResolution)
 
 ###### private void Refresh(object sender, [ReporterEventArgs](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.ReporterEventArgs) e)
 
@@ -84,7 +84,7 @@
 
 ###### private void StopWatchingPath()
 
-###### private void PrepareStagingArea(Texture previewTexture)
+###### private void PrepareStagingArea([Texture](http://docs.unity3d.com/ScriptReference/Texture.html) previewTexture)
 
 ###### public void SetAsset([Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) asset, [PublishedFileId](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Steamworks.PublishedFileId) id)
 

@@ -1,5 +1,5 @@
 # public class [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass)
-**Base Class**: ScriptableObject  
+**Base Class**: [ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html)  
 
 ## Fields
 ###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) m_service

@@ -12,11 +12,11 @@
 
 ###### private [State](https://github.com/cities-skylines/Assembly-CSharp/wiki/ParadoxAccountLogin.State) m_State
 
-###### private Vector2 m_HiddenPosition
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_HiddenPosition
 
-###### private Vector2 m_CollapsedPosition
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_CollapsedPosition
 
-###### private Vector2 m_NormalPosition
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_NormalPosition
 
 ###### private [SavedString](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedString) m_SavedUsername
 

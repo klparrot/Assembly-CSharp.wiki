@@ -1,5 +1,5 @@
 # public class [UnlockController](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockController)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_progressionMilestones

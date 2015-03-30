@@ -2,7 +2,7 @@
 **Base Class**: [AssetImporterPanelBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetImporterPanelBase)  
 
 ## Fields
-###### public AudioClip m_SelectionSound
+###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_SelectionSound
 
 ###### public float m_RotationSpeed
 

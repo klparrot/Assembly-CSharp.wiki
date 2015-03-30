@@ -2,11 +2,11 @@
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields
-###### public Material m_levelMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_levelMaterial
 
-###### public Material m_sourceMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_sourceMaterial
 
-###### public Mesh m_sourceMesh
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_sourceMesh
 
 ###### public [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterTool.Mode) m_mode
 
@@ -22,17 +22,17 @@
 
 ###### private float m_height
 
-###### private Vector3 m_mousePosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mousePosition
 
-###### private Ray m_mouseRay
+###### private [Ray](http://docs.unity3d.com/ScriptReference/Ray.html) m_mouseRay
 
 ###### private float m_mouseRayLength
 
-###### private Material m_levelMaterial2
+###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_levelMaterial2
 
 ###### private [WaterSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSource) m_tempSource
 
-###### private MaterialPropertyBlock m_propertyBlock
+###### private [MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) m_propertyBlock
 
 ###### private int ID_Color
 
@@ -85,15 +85,15 @@
 
 ###### private void RemoveSource()
 
-###### private bool RayCastSource(ref [WaterSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSource) source, out float distance, out bool top, out Vector3 position)
+###### private bool RayCastSource(ref [WaterSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSource) source, out float distance, out bool top, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
-###### private bool RayCastSea(out Vector3 position)
+###### private bool RayCastSea(out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
 ###### private void ModifyHeight(ref [WaterSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSource) source)
 
 ###### private void ModifyHeight()
 
-###### public bool Overlap(int ignoreSource, Vector3 pos, uint rate)
+###### public bool Overlap(int ignoreSource, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, uint rate)
 
 ###### public void SimulationStep()
 

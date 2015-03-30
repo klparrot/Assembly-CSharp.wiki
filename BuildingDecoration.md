@@ -11,9 +11,9 @@
 
 ###### public static void SaveProps([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
 
-###### private static bool FindConnectNode(FastList\<ushort\> buffer, Vector3 pos, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info2, out [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) point)
+###### private static bool FindConnectNode(FastList\<ushort\> buffer, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info2, out [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) point)
 
-###### private static bool RequireFixedHeight([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) buildingInfo, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info2, Vector3 pos)
+###### private static bool RequireFixedHeight([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) buildingInfo, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info2, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos)
 
 ###### public static void LoadPaths([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
 

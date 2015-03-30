@@ -14,11 +14,11 @@
 
 ###### public [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) m_netInfo
 
-###### public Material m_lineMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_lineMaterial
 
-###### public Material m_pathMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_pathMaterial
 
-###### public Material m_connectionMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_connectionMaterial
 
 ###### public [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_pathVisibility
 
@@ -44,11 +44,11 @@
 
 ###### public [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) m_vehicleReason
 
-###### public Material m_lineMaterial2
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_lineMaterial2
 
-###### public Material m_pathMaterial2
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_pathMaterial2
 
-###### public Material m_connectionMaterial2
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_connectionMaterial2
 
 ###### public const int TRANSPORT_TYPE_COUNT = 5
 

@@ -2,9 +2,9 @@
 **Base Class**: ValueType  
 
 ## Fields
-###### public Vector4 m_position
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_position
 
-###### public Vector4 m_params
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_params
 
 ###### public float m_distanceSqr
 

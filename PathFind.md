@@ -1,5 +1,5 @@
 # public class [PathFind](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathFind)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) m_pathfindProfiler

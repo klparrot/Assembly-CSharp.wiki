@@ -42,11 +42,11 @@
 
 ###### private [Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) m_highlightPolicy
 
-###### private Texture2D m_districtTexture1
+###### private [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_districtTexture1
 
-###### private Texture2D m_districtTexture2
+###### private [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_districtTexture2
 
-###### private Color32[] m_colorBuffer
+###### private [Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) m_colorBuffer
 
 ###### private ushort[] m_distanceBuffer
 
@@ -54,15 +54,15 @@
 
 ###### private [TempDistrictData[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.TempDistrictData) m_tempData
 
-###### private Mesh m_nameMesh
+###### private [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_nameMesh
 
-###### private Mesh m_iconMesh
+###### private [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_iconMesh
 
-###### private Material m_nameMaterial
+###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_nameMaterial
 
-###### private Material m_iconMaterial
+###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_iconMaterial
 
-###### private Material m_areaMaterial
+###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_areaMaterial
 
 ###### private int ID_Districts1
 
@@ -109,13 +109,13 @@
 
 ###### public void DestroyProperties([DistrictProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictProperties) properties)
 
-###### private void UpdateNamesCallback(Font font)
+###### private void UpdateNamesCallback([Font](http://docs.unity3d.com/ScriptReference/Font.html) font)
 
 ###### private void UpdateNames()
 
 ###### protected void EndRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public void RenderHighlight([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, byte district, Color color)
+###### public void RenderHighlight([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, byte district, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
 
 ###### public void CheckOverlayAlpha([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, byte district, ref float alpha)
 
@@ -125,9 +125,9 @@
 
 ###### private void UpdateTexture()
 
-###### private void AddDistrictColor1(byte district, byte alpha, ref Color32 color1)
+###### private void AddDistrictColor1(byte district, byte alpha, ref [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) color1)
 
-###### private void AddDistrictColor2(byte district, [Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy, byte alpha, bool inArea, ref Color32 color2)
+###### private void AddDistrictColor2(byte district, [Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy, byte alpha, bool inArea, ref [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) color2)
 
 ###### public bool CheckLimits()
 
@@ -135,7 +135,7 @@
 
 ###### public void AreaModified(int minX, int minZ, int maxX, int maxZ, bool fullUpdate)
 
-###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, Vector3 rayRight, out Vector3 hit, out byte district)
+###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) rayRight, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hit, out byte district)
 
 ###### public void NamesModified()
 
@@ -161,9 +161,9 @@
 
 ###### public byte GetDistrict(int x, int z)
 
-###### public byte GetDistrict(Vector3 worldPos)
+###### public byte GetDistrict([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
 
-###### public byte SampleDistrict(Vector3 worldPos)
+###### public byte SampleDistrict([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
 
 ###### private void SetBitAlphas([Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.Cell) cell, int alpha, ref int b1, ref int b2, ref int b3, ref int b4, ref int b5, ref int b6, ref int b7)
 

@@ -1,5 +1,5 @@
 # public class [PropCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropCollection)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public [PropInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) m_prefabs

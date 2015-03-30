@@ -7,7 +7,7 @@
 
 ###### private ushort[] m_localTempResources
 
-###### private Texture2D m_resourceTexture
+###### private [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_resourceTexture
 
 ###### private int[] m_globalFinalResources
 
@@ -55,7 +55,7 @@
 
 ###### private void AddResource(ref int buffer, int rate)
 
-###### public int AddResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, int rate, Vector3 position, float radius)
+###### public int AddResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, int rate, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius)
 
 ###### public int AddResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, int rate)
 
@@ -65,11 +65,11 @@
 
 ###### private static void CalculateTotalResources(int[] buffer, int[] bufferMul, int[] target)
 
-###### public void CheckResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, Vector3 position, out int local, out int total)
+###### public void CheckResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out int local, out int total)
 
-###### public void CheckLocalResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, Vector3 position, out int local)
+###### public void CheckLocalResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out int local)
 
-###### public void CheckLocalResources(Vector3 position, out ushort[] resources, out int index)
+###### public void CheckLocalResources([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out ushort[] resources, out int index)
 
 ###### public void CheckTotalResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, out int total)
 

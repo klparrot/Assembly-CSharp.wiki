@@ -23,7 +23,7 @@
 ## Methods
 ###### protected void Start()
 
-###### private void SetSpriteColor([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) entry, Color col)
+###### private void SetSpriteColor([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) entry, [Color](http://docs.unity3d.com/ScriptReference/Color.html) col)
 
 ###### protected void UpdatePanel()
 

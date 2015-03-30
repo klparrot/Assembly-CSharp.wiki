@@ -129,7 +129,7 @@
 ## Methods
 ###### private void Awake()
 
-###### protected void OnProcessKeyEvent(EventType eventType, KeyCode keyCode, EventModifiers modifiers)
+###### protected void OnProcessKeyEvent([EventType](http://docs.unity3d.com/ScriptReference/EventType.html) eventType, [KeyCode](http://docs.unity3d.com/ScriptReference/KeyCode.html) keyCode, [EventModifiers](http://docs.unity3d.com/ScriptReference/EventModifiers.html) modifiers)
 
 ###### private void QuickSave()
 

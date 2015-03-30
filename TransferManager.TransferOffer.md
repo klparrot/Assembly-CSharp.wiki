@@ -41,7 +41,7 @@
 
 ###### public int PositionZ { get; set; }
 
-###### public Vector3 Position { get; set; }
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) Position { get; set; }
 
 ###### public ushort Building { get; set; }
 

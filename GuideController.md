@@ -1,5 +1,5 @@
 # public class [GuideController](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideController)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public float m_tutorialHideTimeout

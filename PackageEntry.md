@@ -2,11 +2,11 @@
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields
-###### public Texture m_DefaultMapPreview
+###### public [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_DefaultMapPreview
 
-###### public Texture m_DefaultAssetPreview
+###### public [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_DefaultAssetPreview
 
-###### public Texture m_DefaultColorCorrectionPreview
+###### public [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_DefaultColorCorrectionPreview
 
 ###### private [UITextureSprite](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) m_Image
 

@@ -10,7 +10,7 @@
 
 ###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_DecreaseBrushStrength
 
-###### public Texture2D[] m_BuiltinBrushes
+###### public [Texture2D[]](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_BuiltinBrushes
 
 ###### private [UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) m_BrushesContainer
 
@@ -26,7 +26,7 @@
 
 ###### protected int m_SelectedIndex
 
-###### private Vector2 m_ScrollPosition
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_ScrollPosition
 
 ###### public static int sBrushPreviewSize
 
@@ -53,7 +53,7 @@
 
 ###### private void SelectByIndex(int value)
 
-###### private void ProcessKeyEvent(EventType eventType, KeyCode keyCode, EventModifiers modifiers)
+###### private void ProcessKeyEvent([EventType](http://docs.unity3d.com/ScriptReference/EventType.html) eventType, [KeyCode](http://docs.unity3d.com/ScriptReference/KeyCode.html) keyCode, [EventModifiers](http://docs.unity3d.com/ScriptReference/EventModifiers.html) modifiers)
 
 ###### private void Update()
 
@@ -83,11 +83,11 @@
 
 ###### public void ClearBrushes()
 
-###### public bool AlreadyContains(List\<Texture2D\> list, Texture2D item)
+###### public bool AlreadyContains(List\<[Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html)\> list, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) item)
 
 ###### private void GetSortData(string str, out string name, out int number)
 
-###### private int BrushesSort(Texture2D a, Texture2D b)
+###### private int BrushesSort([Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) a, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) b)
 
 ###### private void Refresh()
 

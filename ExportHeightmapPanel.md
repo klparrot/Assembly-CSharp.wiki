@@ -26,7 +26,7 @@
 
 ###### private [UITextureSprite](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) m_PreviewSprite
 
-###### private Transform m_LoadingProgress
+###### private [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_LoadingProgress
 
 ###### private byte[] m_CurrentHeightmap
 
@@ -74,7 +74,7 @@
 
 ###### private [BufferFileFormat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Importers.Image.BufferFileFormat) GetExtensionFormat()
 
-###### private TextureFormat GetExportFormat()
+###### private [TextureFormat](http://docs.unity3d.com/ScriptReference/TextureFormat.html) GetExportFormat()
 
 ###### private void SaveHeightmap(string filePath)
 

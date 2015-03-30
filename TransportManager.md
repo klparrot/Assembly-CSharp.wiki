@@ -10,7 +10,7 @@
 
 ###### public Array16\<[TransportLine](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLine)\> m_lines
 
-###### public Mesh[] m_lineMeshes
+###### public [Mesh[]](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lineMeshes
 
 ###### public [MeshData[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lineMeshData
 
@@ -24,11 +24,11 @@
 
 ###### public int m_metroLayer
 
-###### public MaterialPropertyBlock m_materialBlock
+###### public [MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) m_materialBlock
 
 ###### public int ID_Color
 
-###### public Material m_patchMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_patchMaterial
 
 ###### public [TransportPassengerData[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportPassengerData) m_passengers
 
@@ -36,7 +36,7 @@
 
 ###### private bool m_linesVisible
 
-###### private Camera m_undergroundCamera
+###### private [Camera](http://docs.unity3d.com/ScriptReference/Camera.html) m_undergroundCamera
 
 ###### private [TransportPatch[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportPatch) m_patches
 
@@ -80,11 +80,11 @@
 
 ###### public void UpdateLine(ushort lineID)
 
-###### public bool RayCast(Ray ray, float rayLength, out Vector3 hit, out ushort lineIndex, out int stopIndex, out int segmentIndex)
+###### public bool RayCast([Ray](http://docs.unity3d.com/ScriptReference/Ray.html) ray, float rayLength, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hit, out ushort lineIndex, out int stopIndex, out int segmentIndex)
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### public IEnumerator\<bool\> SetLineColor(ushort lineID, Color color)
+###### public IEnumerator\<bool\> SetLineColor(ushort lineID, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
 
 ###### public IEnumerator\<bool\> SetLineName(ushort lineID, string name)
 
@@ -96,7 +96,7 @@
 
 ###### public string GetLineName(ushort lineID)
 
-###### public Color GetLineColor(ushort lineID)
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetLineColor(ushort lineID)
 
 ###### private string GenerateName(ushort lineID)
 

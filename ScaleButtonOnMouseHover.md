@@ -8,7 +8,7 @@
 
 ###### private [EasingType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.EasingType) m_EasingType
 
-###### private Vector2 m_Size
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_Size
 
 ## Methods
 ###### private void Awake()

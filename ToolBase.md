@@ -1,5 +1,5 @@
 # public class [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### protected [ToolController](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolController) m_toolController
@@ -41,7 +41,7 @@
 
 ###### protected void ForceInfoMode([InfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.InfoMode) mode, [SubInfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.SubInfoMode) subMode)
 
-###### protected Color GetToolColor(bool warning, bool error)
+###### protected [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetToolColor(bool warning, bool error)
 
 ###### protected void Awake()
 
@@ -57,7 +57,7 @@
 
 ###### public void PlayAudio([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo)
 
-###### protected void ShowToolInfo(bool show, string text, Vector3 worldPos)
+###### protected void ShowToolInfo(bool show, string text, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
 
 ###### public void SimulationStep()
 

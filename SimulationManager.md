@@ -95,7 +95,7 @@
 
 ###### private void ReleaseRelay()
 
-###### public static void RegisterManager(Object manager)
+###### public static void RegisterManager([Object](http://docs.unity3d.com/ScriptReference/Object.html) manager)
 
 ###### public static void RegisterSimulationManager([ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager) manager)
 

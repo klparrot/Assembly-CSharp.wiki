@@ -1,5 +1,5 @@
 # public class [NetCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetCollection)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public [NetInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) m_prefabs

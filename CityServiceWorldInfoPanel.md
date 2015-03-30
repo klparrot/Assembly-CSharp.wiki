@@ -44,7 +44,7 @@
 
 ###### private void TempHide()
 
-###### public void TempShow(Vector3 worldPosition, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) instanceID)
+###### public void TempShow([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPosition, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) instanceID)
 
 ###### private void Update()
 

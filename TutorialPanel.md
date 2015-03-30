@@ -2,7 +2,7 @@
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields
-###### public AudioClip m_NotificationSound
+###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_NotificationSound
 
 ###### public float m_BlinkingTimeScale
 
@@ -42,7 +42,7 @@
 
 ###### private void OnDestroy()
 
-###### private void AdjustPosition(bool locationLess, Vector3 position)
+###### private void AdjustPosition(bool locationLess, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
 ###### public static [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) Show([IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag) tag, string info, float timeout)
 

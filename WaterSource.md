@@ -2,9 +2,9 @@
 **Base Class**: ValueType  
 
 ## Fields
-###### public Vector3 m_inputPosition
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_inputPosition
 
-###### public Vector3 m_outputPosition
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_outputPosition
 
 ###### public ushort m_type
 

@@ -6,7 +6,7 @@
 
 ###### public float m_size
 
-###### public Vector3 m_minPos
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_minPos
 
-###### public Vector3 m_maxPos
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_maxPos
 

@@ -1,5 +1,5 @@
 # public class [TransportCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportCollection)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public [TransportInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) m_prefabs

@@ -18,13 +18,13 @@
 
 ###### public FastList\<[RenderGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup)\> m_renderedGroups
 
-###### public Material[] m_groupLayerMaterials
+###### public [Material[]](http://docs.unity3d.com/ScriptReference/Material.html) m_groupLayerMaterials
 
 ###### public bool m_outOfInstances
 
-###### public Texture2D m_objectColorMap
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_objectColorMap
 
-###### public Transform m_lightPoolRoot
+###### public [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_lightPoolRoot
 
 ###### public [LightSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightSource) m_lightPool
 
@@ -48,9 +48,9 @@
 
 ###### private float m_cameraHeight
 
-###### private Camera m_mainCamera
+###### private [Camera](http://docs.unity3d.com/ScriptReference/Camera.html) m_mainCamera
 
-###### private Camera m_undergroundCamera
+###### private [Camera](http://docs.unity3d.com/ScriptReference/Camera.html) m_undergroundCamera
 
 ###### private [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) m_cameraInfo
 
@@ -62,7 +62,7 @@
 
 ###### public static int OBJECT_COLORMAP_HEIGHT
 
-###### public static Vector4 DefaultColorLocation
+###### public static [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) DefaultColorLocation
 
 ###### private static FastList\<[IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)\> m_renderables
 
@@ -127,7 +127,7 @@
 
 ###### public void ReleaseLightSource([LightSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightSource) source)
 
-###### private static Transform GetLightPoolRoot()
+###### private static [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) GetLightPoolRoot()
 
 ###### private IEnumerator UpdateRenderGroup(int index)
 
@@ -167,9 +167,9 @@
 
 ###### public static bool Managers_CalculateGroupData(int groupX, int groupZ, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
 
-###### public static void Managers_PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, Vector3 groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref Vector3 min, ref Vector3 max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
+###### public static void Managers_PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
 
-###### public static Vector4 GetColorLocation(uint instanceHolder)
+###### public static [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) GetColorLocation(uint instanceHolder)
 
 ###### public static void GetColorLocation(uint instanceHolder, out int x, out int y)
 

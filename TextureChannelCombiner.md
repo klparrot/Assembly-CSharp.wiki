@@ -1,8 +1,8 @@
 # public class [TextureChannelCombiner](https://github.com/cities-skylines/Assembly-CSharp/wiki/TextureChannelCombiner)
-**Base Class**: ScriptableObject  
+**Base Class**: [ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html)  
 
 ## Fields
-###### public Texture2D m_channelTarget
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_channelTarget
 
-###### public Texture2D m_normalTarget
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_normalTarget
 

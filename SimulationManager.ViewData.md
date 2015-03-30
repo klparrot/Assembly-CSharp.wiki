@@ -2,22 +2,22 @@
 **Base Class**: ValueType  
 
 ## Fields
-###### public Vector3 m_position
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_position
 
-###### public Vector3 m_direction
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_direction
 
-###### public Plane m_planeA
+###### public [Plane](http://docs.unity3d.com/ScriptReference/Plane.html) m_planeA
 
-###### public Plane m_planeB
+###### public [Plane](http://docs.unity3d.com/ScriptReference/Plane.html) m_planeB
 
-###### public Plane m_planeC
+###### public [Plane](http://docs.unity3d.com/ScriptReference/Plane.html) m_planeC
 
-###### public Plane m_planeD
+###### public [Plane](http://docs.unity3d.com/ScriptReference/Plane.html) m_planeD
 
-###### public Plane m_planeE
+###### public [Plane](http://docs.unity3d.com/ScriptReference/Plane.html) m_planeE
 
-###### public Plane m_planeF
+###### public [Plane](http://docs.unity3d.com/ScriptReference/Plane.html) m_planeF
 
 ## Methods
-###### public bool Intersect(Vector3 point, float radius)
+###### public bool Intersect([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) point, float radius)
 

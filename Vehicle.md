@@ -12,13 +12,13 @@
 
 ###### public [Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) m_segment
 
-###### public Vector4 m_targetPos0
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_targetPos0
 
-###### public Vector4 m_targetPos1
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_targetPos1
 
-###### public Vector4 m_targetPos2
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_targetPos2
 
-###### public Vector4 m_targetPos3
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_targetPos3
 
 ###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Flags) m_flags
 
@@ -74,9 +74,9 @@
 ## Methods
 ###### public bool RenderInstance([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort vehicleID)
 
-###### public static void RenderInstance([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [VehicleInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo) info, Vector3 position, Quaternion rotation, Vector3 swayPosition, Vector4 lightState, Vector4 tyrePosition, Vector3 velocity, float acceleration, Color color, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Flags) flags, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id)
+###### public static void RenderInstance([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [VehicleInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) swayPosition, [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) lightState, [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) tyrePosition, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) velocity, float acceleration, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Flags) flags, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id)
 
-###### public void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort vehicleID, Color color)
+###### public void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort vehicleID, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
 
 ###### public void CheckOverlayAlpha(ref float alpha)
 
@@ -84,25 +84,25 @@
 
 ###### public void PlayAudio([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, ushort vehicleID)
 
-###### public Vector3 GetSmoothPosition(ushort vehicleID)
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetSmoothPosition(ushort vehicleID)
 
-###### public void GetSmoothPosition(ushort vehicleID, out Vector3 position, out Quaternion rotation)
+###### public void GetSmoothPosition(ushort vehicleID, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation)
 
 ###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Frame) GetLastFrameData()
 
-###### public Vector3 GetLastFramePosition()
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetLastFramePosition()
 
-###### public Vector3 GetLastFrameVelocity()
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetLastFrameVelocity()
 
 ###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Frame) GetFrameData(uint simulationFrame)
 
-###### public Vector3 GetFramePosition(uint simulationFrame)
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetFramePosition(uint simulationFrame)
 
 ###### public void SetFrameData(uint simulationFrame, [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Frame) data)
 
-###### public Vector4 GetTargetPos(int index)
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) GetTargetPos(int index)
 
-###### public void SetTargetPos(int index, Vector4 pos)
+###### public void SetTargetPos(int index, [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) pos)
 
 ###### public bool RayCast(ushort vehicleID, [Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Flags) ignoreFlags, out float t)
 
@@ -116,11 +116,11 @@
 
 ###### public void Unspawn(ushort vehicleID)
 
-###### public static bool GetClosestFreeTrailer(ushort vehicleID, Vector3 position, out ushort trailerID, out uint unitID)
+###### public static bool GetClosestFreeTrailer(ushort vehicleID, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out ushort trailerID, out uint unitID)
 
 ###### public uint GetNotFullCitizenUnit([Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenUnit.Flags) flag)
 
-###### public Vector3 GetClosestDoorPosition(Vector3 position, [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.DoorType) type)
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetClosestDoorPosition([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.DoorType) type)
 
-###### public Vector3 GetRandomDoorPosition(ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r, [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.DoorType) type)
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetRandomDoorPosition(ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r, [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.DoorType) type)
 

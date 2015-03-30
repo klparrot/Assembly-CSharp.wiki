@@ -78,21 +78,21 @@
 
 ###### public void SetSceneProgress(float progress)
 
-###### public Coroutine LoadIntro()
+###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) LoadIntro()
 
-###### public Coroutine LoadLevel([Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) asset, string playerScene, string uiScene)
+###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) LoadLevel([Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) asset, string playerScene, string uiScene)
 
-###### public Coroutine LoadLevel(string filename, string playerScene, string uiScene)
+###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) LoadLevel(string filename, string playerScene, string uiScene)
 
-###### public Coroutine LoadLevel(string filename, string playerScene, string uiScene, [SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData) ngs)
+###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) LoadLevel(string filename, string playerScene, string uiScene, [SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData) ngs)
 
-###### public Coroutine LoadLevel([Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) asset, string playerScene, string uiScene, [SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData) ngs)
+###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) LoadLevel([Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) asset, string playerScene, string uiScene, [SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData) ngs)
 
-###### public Coroutine SaveLevel(string filename)
+###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) SaveLevel(string filename)
 
-###### public Coroutine UnloadLevel()
+###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) UnloadLevel()
 
-###### public Coroutine QuitApplication()
+###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) QuitApplication()
 
 ###### private IEnumerator LoadIntroCoroutine()
 

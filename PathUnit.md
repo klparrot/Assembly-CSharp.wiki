@@ -75,9 +75,9 @@
 
 ###### public bool GetLastPosition(out [Position](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position) position)
 
-###### public bool CalculatePathPositionOffset(int index, Vector3 refPos, out byte offset)
+###### public bool CalculatePathPositionOffset(int index, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) refPos, out byte offset)
 
-###### public static void CalculatePathPositionOffset(uint laneID, Vector3 refPos, out byte offset)
+###### public static void CalculatePathPositionOffset(uint laneID, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) refPos, out byte offset)
 
 ###### public static bool GetNextPosition(ref uint unitID, ref int index, out [Position](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position) position, out bool invalid)
 

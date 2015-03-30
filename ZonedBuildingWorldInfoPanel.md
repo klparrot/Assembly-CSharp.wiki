@@ -2,31 +2,31 @@
 **Base Class**: [BuildingWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingWorldInfoPanel)  
 
 ## Fields
-###### public Color m_LevelProgressColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_LevelProgressColor
 
-###### public Color m_LevelCompleteColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_LevelCompleteColor
 
-###### public Color m_LevelCompleteColorBlink
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_LevelCompleteColorBlink
 
-###### public Color32 m_ChildColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_ChildColor
 
-###### public Color32 m_TeenColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_TeenColor
 
-###### public Color32 m_YoungColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_YoungColor
 
-###### public Color32 m_AdultColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_AdultColor
 
-###### public Color32 m_SeniorColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_SeniorColor
 
-###### public Color32 m_UneducatedColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_UneducatedColor
 
-###### public Color32 m_EducatedColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_EducatedColor
 
-###### public Color32 m_WellEducatedColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_WellEducatedColor
 
-###### public Color32 m_HighlyEducatedColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_HighlyEducatedColor
 
-###### public Color32 m_UnoccupiedWorkplaceColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_UnoccupiedWorkplaceColor
 
 ###### public float m_WorkersColorScalar
 
@@ -97,7 +97,7 @@
 ## Methods
 ###### protected void OnSetTarget()
 
-###### private Color32 MultiplyColor(Color col, float scalar)
+###### private [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) MultiplyColor([Color](http://docs.unity3d.com/ScriptReference/Color.html) col, float scalar)
 
 ###### protected void Start()
 

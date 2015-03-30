@@ -1,32 +1,32 @@
 # public class [ToolController](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolController)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_mode
 
 ###### public [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) m_editPrefabInfo
 
-###### public Material m_brushMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_brushMaterial
 
-###### public Texture2D[] m_brushes
+###### public [Texture2D[]](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_brushes
 
-###### public Color m_validColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_validColor
 
-###### public Color m_warningColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_warningColor
 
-###### public Color m_errorColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_errorColor
 
-###### public Color m_validColorInfo
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_validColorInfo
 
-###### public Color m_warningColorInfo
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_warningColorInfo
 
-###### public Color m_errorColorInfo
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_errorColorInfo
 
 ###### public bool m_enableDevUI
 
 ###### public [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) m_prevPrefabInfo
 
-###### public Vector3[] m_prefabVertices
+###### public [Vector3[]](http://docs.unity3d.com/ScriptReference/Vector3.html) m_prefabVertices
 
 ###### public int[] m_prefabTriangles
 
@@ -36,9 +36,9 @@
 
 ###### private [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase) m_nextTool
 
-###### private Texture2D m_brush
+###### private [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_brush
 
-###### private Vector3 m_brushPosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_brushPosition
 
 ###### private float m_brushSize
 
@@ -46,7 +46,7 @@
 
 ###### private [ToolBase[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase) m_tools
 
-###### private Material m_brushMaterial2
+###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_brushMaterial2
 
 ###### private int ID_BrushTex
 
@@ -96,7 +96,7 @@
 
 ###### private void LateUpdate()
 
-###### public void SetBrush(Texture2D brush, Vector3 brushPosition, float brushSize)
+###### public void SetBrush([Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) brush, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) brushPosition, float brushSize)
 
 ###### public void RenderBrush([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
@@ -104,7 +104,7 @@
 
 ###### public void RenderCollidingNotifications([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort ignoreSegment, ushort ignoreBuilding)
 
-###### public void RenderColliding([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, Color importantSegmentColor, Color nonImportantSegmentColor, Color importantBuildingColor, Color nonImportantBuildingColor, ushort ignoreSegment, ushort ignoreBuilding)
+###### public void RenderColliding([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Color](http://docs.unity3d.com/ScriptReference/Color.html) importantSegmentColor, [Color](http://docs.unity3d.com/ScriptReference/Color.html) nonImportantSegmentColor, [Color](http://docs.unity3d.com/ScriptReference/Color.html) importantBuildingColor, [Color](http://docs.unity3d.com/ScriptReference/Color.html) nonImportantBuildingColor, ushort ignoreSegment, ushort ignoreBuilding)
 
 ###### public void ReadPrefabMesh()
 
@@ -122,5 +122,5 @@
 
 ###### public void ClearColliding()
 
-###### public bool RaycastEditObject([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, out Vector3 hitPos)
+###### public bool RaycastEditObject([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hitPos)
 

@@ -1,14 +1,14 @@
 # public class [InfoProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoProperties)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
-###### public Color m_lightColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_lightColor
 
-###### public Color m_ambientColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_ambientColor
 
 ###### public float m_lightIntensity
 
-###### public Color m_neutralColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_neutralColor
 
 ###### public [ModeProperties[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoProperties.ModeProperties) m_modeProperties
 

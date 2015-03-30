@@ -2,7 +2,7 @@
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields
-###### public AudioClip m_NotificationSound
+###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_NotificationSound
 
 ###### public int m_MessageBufferSize
 
@@ -26,7 +26,7 @@
 
 ###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Counter
 
-###### private Vector2 m_DefaultSize
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_DefaultSize
 
 ###### private bool m_Showing
 
@@ -83,7 +83,7 @@
 
 ###### public static float Integrate(float src, float dst, float speed, float time)
 
-###### public static Vector3 Integrate(Vector3 src, Vector3 dst, float speed, float time)
+###### public static [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) Integrate([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) src, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) dst, float speed, float time)
 
 ###### private void Update()
 

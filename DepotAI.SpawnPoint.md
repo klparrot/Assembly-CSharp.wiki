@@ -2,7 +2,7 @@
 **Base Class**: ValueType  
 
 ## Fields
-###### public Vector3 m_position
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_position
 
-###### public Vector3 m_target
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_target
 

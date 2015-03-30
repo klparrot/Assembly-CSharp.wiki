@@ -2,7 +2,7 @@
 **Base Class**: ValueType  
 
 ## Fields
-###### public Bounds m_bounds
+###### public [Bounds](http://docs.unity3d.com/ScriptReference/Bounds.html) m_bounds
 
 ###### public int m_curveStart
 

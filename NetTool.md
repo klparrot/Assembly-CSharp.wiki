@@ -20,7 +20,7 @@
 
 ###### private int m_cachedControlPointCount
 
-###### private Ray m_mouseRay
+###### private [Ray](http://docs.unity3d.com/ScriptReference/Ray.html) m_mouseRay
 
 ###### private float m_mouseRayLength
 
@@ -82,7 +82,7 @@
 
 ###### public static void RenderBulldozeNotification([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ref [NetSegment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment) segment)
 
-###### public static void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ref [NetSegment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment) segment, Color importantColor, Color nonImportantColor)
+###### public static void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ref [NetSegment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment) segment, [Color](http://docs.unity3d.com/ScriptReference/Color.html) importantColor, [Color](http://docs.unity3d.com/ScriptReference/Color.html) nonImportantColor)
 
 ###### public static void CheckOverlayAlpha(ref [NetSegment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment) segment, ref float alpha)
 
@@ -94,29 +94,29 @@
 
 ###### public void PlayAudio([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo)
 
-###### private static void MoveMiddleNode(ref ushort node, ref Vector3 direction, Vector3 position)
+###### private static void MoveMiddleNode(ref ushort node, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
-###### private static void MoveEndNode(ref ushort node, ref Vector3 direction, Vector3 position)
+###### private static void MoveEndNode(ref ushort node, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
-###### private static bool SplitSegment(ushort segment, out ushort node, Vector3 position)
+###### private static bool SplitSegment(ushort segment, out ushort node, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
-###### private static void TryMoveNode(ref ushort node, ref Vector3 direction, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) segmentInfo, Vector3 endPos)
+###### private static void TryMoveNode(ref ushort node, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) segmentInfo, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endPos)
 
-###### private static Vector3 LerpPosition(Vector3 refPos1, Vector3 refPos2, float t, float snap)
+###### private static [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) LerpPosition([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) refPos1, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) refPos2, float t, float snap)
 
-###### private static bool CanAddSegment(ushort nodeID, Vector3 direction, ulong[] collidingSegmentBuffer, ushort ignoreSegment)
+###### private static bool CanAddSegment(ushort nodeID, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction, ulong[] collidingSegmentBuffer, ushort ignoreSegment)
 
-###### private static bool CanAddNode(ushort segmentID, ushort nodeID, Vector3 position, Vector3 direction)
+###### private static bool CanAddNode(ushort segmentID, ushort nodeID, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction)
 
-###### private static bool CanAddNode(ushort segmentID, Vector3 position, Vector3 direction, bool checkDirection, ulong[] collidingSegmentBuffer)
+###### private static bool CanAddNode(ushort segmentID, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction, bool checkDirection, ulong[] collidingSegmentBuffer)
 
 ###### private static bool CheckStartAndEnd(ushort upgrading, ushort startSegment, ushort startNode, ushort endSegment, ushort endNode, ulong[] collidingSegmentBuffer)
 
-###### private static [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CanCreateSegment([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) segmentInfo, ushort startNode, ushort upgrading, Vector3 endPos, Vector3 startDir, Vector3 endDir, ulong[] collidingSegmentBuffer)
+###### private static [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CanCreateSegment([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) segmentInfo, ushort startNode, ushort upgrading, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endPos, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) startDir, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endDir, ulong[] collidingSegmentBuffer)
 
-###### private static [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CanCreateSegment(ushort segment, ushort endNode, ushort otherNode, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info1, Vector3 startPos, Vector3 endPos, Vector3 startDir, Vector3 endDir, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info2, Vector3 endPos2, Vector3 startDir2, Vector3 endDir2, ulong[] collidingSegmentBuffer)
+###### private static [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CanCreateSegment(ushort segment, ushort endNode, ushort otherNode, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info1, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) startPos, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endPos, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) startDir, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endDir, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info2, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endPos2, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) startDir2, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endDir2, ulong[] collidingSegmentBuffer)
 
-###### private static [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CanCreateSegment([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) segmentInfo, ushort startNode, ushort startSegment, ushort endNode, ushort endSegment, ushort upgrading, Vector3 startPos, Vector3 endPos, Vector3 startDir, Vector3 endDir, ulong[] collidingSegmentBuffer)
+###### private static [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CanCreateSegment([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) segmentInfo, ushort startNode, ushort startSegment, ushort endNode, ushort endSegment, ushort upgrading, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) startPos, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endPos, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) startDir, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endDir, ulong[] collidingSegmentBuffer)
 
 ###### private IEnumerator\<bool\> CreateNode(bool switchDirection)
 
@@ -132,13 +132,13 @@
 
 ###### private float GetElevation([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info)
 
-###### private static [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) TestNodeBuilding([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, Vector3 position, Vector3 direction, ushort ignoreNode, ushort ignoreSegment, ushort ignoreBuilding, bool test, ulong[] collidingSegmentBuffer, ulong[] collidingBuildingBuffer)
+###### private static [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) TestNodeBuilding([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction, ushort ignoreNode, ushort ignoreSegment, ushort ignoreBuilding, bool test, ulong[] collidingSegmentBuffer, ulong[] collidingBuildingBuffer)
 
-###### private static void RenderNodeBuilding([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, Vector3 position, Vector3 direction)
+###### private static void RenderNodeBuilding([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction)
 
-###### private static void RenderSegment([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, Vector3 startPosition, Vector3 endPosition, Vector3 startDirection, Vector3 endDirection, bool smoothStart, bool smoothEnd)
+###### private static void RenderSegment([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) startPosition, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endPosition, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) startDirection, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endDirection, bool smoothStart, bool smoothEnd)
 
-###### private static void RenderNode([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, Vector3 position, Vector3 direction)
+###### private static void RenderNode([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction)
 
 ###### private static ushort GetIgnoredBuilding([ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) point)
 
@@ -154,11 +154,11 @@
 
 ###### private static void CheckCollidingNode(ushort node, ulong[] segmentMask, ulong[] buildingMask)
 
-###### public static void DispatchPlacementEffect(Vector3 startPos, Vector3 middlePos1, Vector3 middlePos2, Vector3 endPos, float halfWidth, bool bulldozing)
+###### public static void DispatchPlacementEffect([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) startPos, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) middlePos1, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) middlePos2, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endPos, float halfWidth, bool bulldozing)
 
-###### private void Snap([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, ref Vector3 point, ref Vector3 direction, Vector3 refPoint, float refAngle)
+###### private void Snap([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) point, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) refPoint, float refAngle)
 
-###### public static bool MakeControlPoint(Ray ray, float rayLength, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, bool ignoreTerrain, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) ignoreNodeFlags, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) ignoreSegmentFlags, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) ignoreBuildingFlags, float elevation, out [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) p)
+###### public static bool MakeControlPoint([Ray](http://docs.unity3d.com/ScriptReference/Ray.html) ray, float rayLength, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, bool ignoreTerrain, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) ignoreNodeFlags, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) ignoreSegmentFlags, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) ignoreBuildingFlags, float elevation, out [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) p)
 
 ###### public void SimulationStep()
 

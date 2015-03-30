@@ -11,9 +11,9 @@
 ## Methods
 ###### public void InitializePrefab()
 
-###### public int GetConstructionCost(Vector3 startPos, Vector3 endPos, float startHeight, float endHeight)
+###### public int GetConstructionCost([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) startPos, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endPos, float startHeight, float endHeight)
 
-###### public int GetMaintenanceCost(Vector3 startPos, Vector3 endPos)
+###### public int GetMaintenanceCost([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) startPos, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endPos)
 
 ###### public void CreateSegment(ushort segmentID, ref [NetSegment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment) data)
 

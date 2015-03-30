@@ -19,5 +19,5 @@
 
 ###### private void OnDestroy()
 
-###### private void ApplicationLog(string message, string stackTrace, LogType type)
+###### private void ApplicationLog(string message, string stackTrace, [LogType](http://docs.unity3d.com/ScriptReference/LogType.html) type)
 

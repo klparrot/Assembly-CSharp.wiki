@@ -124,11 +124,11 @@
 
 ###### public float m_maxPropDistance
 
-###### public Color m_color
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color
 
-###### private static MaterialPropertyBlock m_materialPropertyBlock
+###### private static [MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) m_materialPropertyBlock
 
-###### private static Material m_propDecalSceneMaterial
+###### private static [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_propDecalSceneMaterial
 
 ## Methods
 ###### public static [Direction](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Direction) InvertDirection([Direction](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Direction) direction)
@@ -159,11 +159,11 @@
 
 ###### private static void DestroyNodeInfo([Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) info)
 
-###### public static void InitMeshData([Segment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment) info, Rect atlasRect, Texture2D rgbAtlas, Texture2D xysAtlas, Texture2D aprAtlas)
+###### public static void InitMeshData([Segment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment) info, [Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) rgbAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) xysAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) aprAtlas)
 
-###### public static void InitMeshData([Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) info, Rect atlasRect, Texture2D rgbAtlas, Texture2D xysAtlas, Texture2D aprAtlas)
+###### public static void InitMeshData([Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) info, [Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) rgbAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) xysAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) aprAtlas)
 
-###### private static [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) GenerateCombinedLodMesh(Mesh srcMesh, Mesh destMesh, Rect atlasRect, bool preserveUVs, bool generateTangents)
+###### private static [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) GenerateCombinedLodMesh([Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) srcMesh, [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) destMesh, [Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, bool preserveUVs, bool generateTangents)
 
 ###### public string GetLocalizedTitle()
 

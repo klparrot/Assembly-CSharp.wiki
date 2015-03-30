@@ -20,7 +20,7 @@
 
 ###### public int[] m_tmpXBuffer
 
-###### public Material m_zoneMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_zoneMaterial
 
 ###### public int m_residentialDemand
 
@@ -77,7 +77,7 @@
 
 ###### public bool CheckLimits()
 
-###### public bool CreateBlock(out ushort block, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, Vector3 position, float angle, int rows, uint buildIndex)
+###### public bool CreateBlock(out ushort block, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int rows, uint buildIndex)
 
 ###### private void InitializeBlock(ushort block, ref [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock) data)
 
@@ -89,9 +89,9 @@
 
 ###### public void UpdateBlocks(float minX, float minZ, float maxX, float maxZ)
 
-###### public void CheckSpace(ushort block, Vector3 position, float angle, int width, int length, ref ulong space1, ref ulong space2, ref ulong space3, ref ulong space4)
+###### public void CheckSpace(ushort block, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int width, int length, ref ulong space1, ref ulong space2, ref ulong space3, ref ulong space4)
 
-###### public bool CheckSpace(Vector3 position, float angle, int width, int length, out int offset)
+###### public bool CheckSpace([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int width, int length, out int offset)
 
 ###### public int GetIncomingResidentDemand()
 

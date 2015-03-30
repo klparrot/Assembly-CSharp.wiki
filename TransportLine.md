@@ -4,11 +4,11 @@
 ## Fields
 ###### public [TransportPassengerData](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportPassengerData) m_passengers
 
-###### public Bounds m_bounds
+###### public [Bounds](http://docs.unity3d.com/ScriptReference/Bounds.html) m_bounds
 
 ###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLine.Flags) m_flags
 
-###### public Color32 m_color
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_color
 
 ###### public ushort m_lineNumber
 
@@ -38,13 +38,13 @@
 
 ###### public ushort GetVehicle(int index)
 
-###### public void AddWaveEvent(Vector3 position1, Vector3 position2, int accumulation1, int accumulation2)
+###### public void AddWaveEvent([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position1, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position2, int accumulation1, int accumulation2)
 
-###### public bool AddStop(ushort lineID, int index, Vector3 position, bool fixedPlatform)
+###### public bool AddStop(ushort lineID, int index, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, bool fixedPlatform)
 
-###### public bool CanAddStop(ushort lineID, int addIndex, Vector3 position)
+###### public bool CanAddStop(ushort lineID, int addIndex, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
-###### public bool CanMoveStop(ushort lineID, int index, Vector3 newPos)
+###### public bool CanMoveStop(ushort lineID, int index, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) newPos)
 
 ###### public void CopyMissingPaths(ushort source)
 
@@ -52,17 +52,17 @@
 
 ###### public void SetVehicleTargetStop(ushort lineID, ushort oldStop, ushort newStop)
 
-###### public bool MoveStop(ushort lineID, int index, Vector3 newPos, bool fixedPlatform)
+###### public bool MoveStop(ushort lineID, int index, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) newPos, bool fixedPlatform)
 
-###### public bool MoveStop(ushort lineID, int index, Vector3 newPos, bool fixedPlatform, out Vector3 oldPos)
+###### public bool MoveStop(ushort lineID, int index, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) newPos, bool fixedPlatform, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) oldPos)
 
 ###### public bool RemoveStop(ushort lineID, int index)
 
-###### public bool RemoveStop(ushort lineID, int index, out Vector3 position)
+###### public bool RemoveStop(ushort lineID, int index, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
 ###### public void CloneLine(ushort lineID, ushort source)
 
-###### private bool CreateNode(ushort lineID, out ushort node, Vector3 position, bool fixedPlatform)
+###### private bool CreateNode(ushort lineID, out ushort node, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, bool fixedPlatform)
 
 ###### private bool CreateSegment(out ushort segment, ushort startNode, ushort endNode)
 
@@ -90,15 +90,15 @@
 
 ###### public static bool CalculatePathSegmentCount(uint path, ref int segmentCount, ref int curveCount, ref float totalLength)
 
-###### public static void FillPathSegments(uint path, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, [Bezier3[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) curves, ref int segmentIndex, ref int curveIndex, ref float currentLength, float lengthScale, out Vector3 minPos, out Vector3 maxPos)
+###### public static void FillPathSegments(uint path, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, [Bezier3[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) curves, ref int segmentIndex, ref int curveIndex, ref float currentLength, float lengthScale, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) minPos, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) maxPos)
 
-###### public Color GetColor()
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetColor()
 
-###### private static Color32 CalculateVertexColor(Vector3 vertex, [Bezier3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) bezier)
+###### private static [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) CalculateVertexColor([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) vertex, [Bezier3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) bezier)
 
-###### private static Color32 CalculateVertexColor(Vector3 vertex, Vector3 position)
+###### private static [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) CalculateVertexColor([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) vertex, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
 ###### public static void FillPathSegment([Bezier3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) bezier, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, [Bezier3[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) curves, int segmentIndex, int curveIndex, float startOffset, float endOffset, float halfWidth, float halfHeight)
 
-###### public static void FillPathNode(Vector3 position, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, int segmentIndex)
+###### public static void FillPathNode([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, int segmentIndex)
 

@@ -21,7 +21,7 @@
 
 ###### public ushort[] m_citizenGrid
 
-###### public MaterialPropertyBlock m_materialBlock
+###### public [MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) m_materialBlock
 
 ###### public int ID_Color
 
@@ -116,7 +116,7 @@
 
 ###### private void RefreshGroupCitizens()
 
-###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Flags) ignoreFlags, out Vector3 hit, out ushort instanceIndex)
+###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Flags) ignoreFlags, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hit, out ushort instanceIndex)
 
 ###### protected void SimulationStepImpl(int subStep)
 

@@ -12,7 +12,7 @@
 
 ###### public float m_angle
 
-###### public Texture2D m_brush
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_brush
 
 ###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_buildCursor
 
@@ -20,9 +20,9 @@
 
 ###### private [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) m_propInfo
 
-###### private Vector3 m_mousePosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mousePosition
 
-###### private Ray m_mouseRay
+###### private [Ray](http://docs.unity3d.com/ScriptReference/Ray.html) m_mouseRay
 
 ###### private float m_mouseRayLength
 
@@ -36,7 +36,7 @@
 
 ###### private bool m_fixedHeight
 
-###### private Vector3 m_cachedPosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_cachedPosition
 
 ###### private float m_cachedAngle
 
@@ -57,7 +57,7 @@
 
 ###### public void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public static void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) info, Vector3 position, float scale, float angle, Color color)
+###### public static void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float scale, float angle, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
 
 ###### public static void CheckOverlayAlpha([PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) info, float scale, ref float alpha)
 
@@ -67,7 +67,7 @@
 
 ###### private IEnumerator CreateProp()
 
-###### public static void DispatchPlacementEffect(Vector3 pos, bool bulldozing)
+###### public static void DispatchPlacementEffect([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, bool bulldozing)
 
 ###### private IEnumerator DeltaAngle(float delta)
 

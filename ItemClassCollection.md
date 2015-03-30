@@ -1,5 +1,5 @@
 # public class [ItemClassCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClassCollection)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public [ItemClass[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass) m_classes

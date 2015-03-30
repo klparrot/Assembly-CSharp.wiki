@@ -22,13 +22,13 @@
 
 ###### public [Variation[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo.Variation) m_variations
 
-###### public Mesh m_mesh
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_mesh
 
-###### public Material m_material
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_material
 
-###### public Color m_defaultColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_defaultColor
 
-###### public Material m_renderMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_renderMaterial
 
 ###### public float m_renderScale
 
@@ -36,21 +36,21 @@
 
 ###### public float m_renderClip
 
-###### public Vector2 m_renderUv0
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv0
 
-###### public Vector2 m_renderUv1
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv1
 
-###### public Vector2 m_renderUv2
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv2
 
-###### public Vector2 m_renderUv3
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv3
 
-###### public Vector2 m_renderUv0B
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv0B
 
-###### public Vector2 m_renderUv1B
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv1B
 
-###### public Vector2 m_renderUv2B
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv2B
 
-###### public Vector2 m_renderUv3B
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv3B
 
 ###### public float m_lodRenderDistance
 
@@ -62,25 +62,25 @@
 
 ###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData16
 
-###### public Mesh m_lodMesh1
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMesh1
 
-###### public Mesh m_lodMesh4
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMesh4
 
-###### public Mesh m_lodMesh8
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMesh8
 
-###### public Mesh m_lodMesh16
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMesh16
 
-###### public Material m_lodMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_lodMaterial
 
-###### public Vector4[] m_lodLocations
+###### public [Vector4[]](http://docs.unity3d.com/ScriptReference/Vector4.html) m_lodLocations
 
-###### public Color[] m_lodColors
+###### public [Color[]](http://docs.unity3d.com/ScriptReference/Color.html) m_lodColors
 
 ###### public int m_lodCount
 
-###### public Vector3 m_lodMin
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lodMin
 
-###### public Vector3 m_lodMax
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lodMax
 
 ## Methods
 ###### public void InitializePrefab()
@@ -95,7 +95,7 @@
 
 ###### public void CalculateGeneratedInfo()
 
-###### public void CalculateGeneratedInfo(MeshFilter[] filters)
+###### public void CalculateGeneratedInfo([MeshFilter[]](http://docs.unity3d.com/ScriptReference/MeshFilter.html) filters)
 
 ###### public void RenderMesh([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

@@ -1,26 +1,26 @@
 # public class [OverlayEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/OverlayEffect)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public [ToolController](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolController) m_toolController
 
-###### public Shader m_overlayShader
+###### public [Shader](http://docs.unity3d.com/ScriptReference/Shader.html) m_overlayShader
 
-###### public Shader m_shapeShader
+###### public [Shader](http://docs.unity3d.com/ScriptReference/Shader.html) m_shapeShader
 
-###### public Shader m_shapeShaderBlend
+###### public [Shader](http://docs.unity3d.com/ScriptReference/Shader.html) m_shapeShaderBlend
 
 ###### private [UndergroundView](https://github.com/cities-skylines/Assembly-CSharp/wiki/UndergroundView) m_undergroundView
 
-###### private Material m_overlayMaterial
+###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_overlayMaterial
 
-###### private Material m_shapeMaterial
+###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_shapeMaterial
 
-###### private Material m_shapeMaterialBlend
+###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_shapeMaterialBlend
 
-###### private RenderTexture m_overlayRGBA
+###### private [RenderTexture](http://docs.unity3d.com/ScriptReference/RenderTexture.html) m_overlayRGBA
 
-###### private Mesh m_boxMesh
+###### private [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_boxMesh
 
 ###### private int ID_UndergroundTexture
 
@@ -57,23 +57,23 @@
 
 ###### private void OnPostRender()
 
-###### private void OnRenderImage(RenderTexture source, RenderTexture destination)
+###### private void OnRenderImage([RenderTexture](http://docs.unity3d.com/ScriptReference/RenderTexture.html) source, [RenderTexture](http://docs.unity3d.com/ScriptReference/RenderTexture.html) destination)
 
 ###### private void CreateBoxMesh()
 
 ###### private static void CreateQuad(int[] triangles, ref int index, int a, int b, int c, int d)
 
-###### public void DrawEffect([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, Material material, int pass, Bounds bounds)
+###### public void DrawEffect([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Material](http://docs.unity3d.com/ScriptReference/Material.html) material, int pass, [Bounds](http://docs.unity3d.com/ScriptReference/Bounds.html) bounds)
 
-###### public void DrawQuad([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, Color color, [Quad3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad3) quad, float minY, float maxY, bool renderLimits, bool alphaBlend)
+###### public void DrawQuad([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, [Quad3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad3) quad, float minY, float maxY, bool renderLimits, bool alphaBlend)
 
-###### public void DrawQuad([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, Texture2D texture, Color color, [Quad3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad3) quad, float minY, float maxY, bool renderLimits, bool alphaBlend)
+###### public void DrawQuad([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) texture, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, [Quad3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad3) quad, float minY, float maxY, bool renderLimits, bool alphaBlend)
 
-###### public void DrawCircle([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, Color color, Vector3 center, float size, float minY, float maxY, bool renderLimits, bool alphaBlend)
+###### public void DrawCircle([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) center, float size, float minY, float maxY, bool renderLimits, bool alphaBlend)
 
-###### public void DrawSegment([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, Color color, [Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) segment, float size, float dashLen, float minY, float maxY, bool renderLimits, bool alphaBlend)
+###### public void DrawSegment([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, [Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) segment, float size, float dashLen, float minY, float maxY, bool renderLimits, bool alphaBlend)
 
-###### public void DrawSegment([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, Color color, [Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) segment1, [Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) segment2, float size, float dashLen, float minY, float maxY, bool renderLimits, bool alphaBlend)
+###### public void DrawSegment([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, [Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) segment1, [Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) segment2, float size, float dashLen, float minY, float maxY, bool renderLimits, bool alphaBlend)
 
-###### public void DrawBezier([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, Color color, [Bezier3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) bezier, float size, float cutStart, float cutEnd, float minY, float maxY, bool renderLimits, bool alphaBlend)
+###### public void DrawBezier([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, [Bezier3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) bezier, float size, float cutStart, float cutEnd, float minY, float maxY, bool renderLimits, bool alphaBlend)
 

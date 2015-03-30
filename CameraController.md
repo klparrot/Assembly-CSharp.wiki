@@ -1,10 +1,10 @@
 # public class [CameraController](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
-###### public Vector2 m_GamepadAngleVelocityScalar
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_GamepadAngleVelocityScalar
 
-###### public Vector3 m_GamepadMotionZoomScalar
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_GamepadMotionZoomScalar
 
 ###### public float m_minDistance
 
@@ -26,11 +26,11 @@
 
 ###### public float m_freeCameraInertia
 
-###### public Vector3 m_targetPosition
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_targetPosition
 
-###### public Vector3 m_currentPosition
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_currentPosition
 
-###### private Vector3 m_originalPosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_originalPosition
 
 ###### public float m_targetSize
 
@@ -38,11 +38,11 @@
 
 ###### private float m_originalSize
 
-###### public Vector2 m_targetAngle
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_targetAngle
 
-###### public Vector2 m_currentAngle
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_currentAngle
 
-###### private Vector2 m_originalAngle
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_originalAngle
 
 ###### public float m_targetHeight
 
@@ -52,9 +52,9 @@
 
 ###### public [ColorCorrectionLut](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.ColorCorrectionLut) m_MainLUT
 
-###### public MonoBehaviour[] m_NormalPostChain
+###### public [MonoBehaviour[]](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html) m_NormalPostChain
 
-###### public MonoBehaviour[] m_InfoPostChain
+###### public [MonoBehaviour[]](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html) m_InfoPostChain
 
 ###### public float m_MaxTiltShiftDistance
 
@@ -78,25 +78,25 @@
 
 ###### private [SMAA](https://github.com/cities-skylines/Assembly-CSharp/wiki/SMAA) m_SMAA
 
-###### private Light m_Mainlight
+###### private [Light](http://docs.unity3d.com/ScriptReference/Light.html) m_Mainlight
 
-###### private Vector3 m_velocity
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_velocity
 
-###### private Vector2 m_angleVelocity
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_angleVelocity
 
 ###### private float m_zoomVelocity
 
 ###### private bool m_overrideMode
 
-###### private Vector3 m_overridePos
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_overridePos
 
-###### private Vector2 m_overrideAngle
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_overrideAngle
 
 ###### private float m_overrideZoom
 
 ###### private float m_overrideTimer
 
-###### private Camera m_camera
+###### private [Camera](http://docs.unity3d.com/ScriptReference/Camera.html) m_camera
 
 ###### private bool m_cachedFreeCamera
 
@@ -108,19 +108,19 @@
 
 ###### private [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) m_targetInstance
 
-###### private Quaternion m_previousTargetRotation
+###### private [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) m_previousTargetRotation
 
-###### private Quaternion m_currentTargetRotation
+###### private [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) m_currentTargetRotation
 
-###### private Vector3 m_assignedTargetPosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_assignedTargetPosition
 
-###### private Vector2 m_previousAngleOffset
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_previousAngleOffset
 
 ###### private float m_targetTimer
 
-###### private Vector3 m_cachedPosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_cachedPosition
 
-###### private Vector2 m_cachedAngle
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_cachedAngle
 
 ###### private float m_cachedSize
 
@@ -171,7 +171,7 @@
 
 ###### public bool isFilmGrainDisabled { get; }
 
-###### private Light mainLight { get; }
+###### private [Light](http://docs.unity3d.com/ScriptReference/Light.html) mainLight { get; }
 
 ## Methods
 ###### private void Awake()
@@ -180,15 +180,15 @@
 
 ###### public void SetViewMode([ViewMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController.ViewMode) viewmode)
 
-###### public void SetOverrideModeOn(Vector3 pos, Vector2 angle, float zoom)
+###### public void SetOverrideModeOn([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) angle, float zoom)
 
 ###### public void SetOverrideModeOff()
 
-###### public void Reset(Vector3 startOffset)
+###### public void Reset([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) startOffset)
 
 ###### public void ClearTarget()
 
-###### public void SetTarget([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, Vector3 position, bool zoomIn)
+###### public void SetTarget([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, bool zoomIn)
 
 ###### public void ChangeTarget([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) oldID, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) newID)
 
@@ -214,9 +214,9 @@
 
 ###### private void UpdateTransform()
 
-###### private float CalculateCameraHeightOffset(Vector3 worldPos, float distance)
+###### private float CalculateCameraHeightOffset([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, float distance)
 
-###### private Vector3 ClampCameraPosition(Vector3 position)
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) ClampCameraPosition([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
 ###### public bool DiscardEvents()
 

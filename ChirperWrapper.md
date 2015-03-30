@@ -2,17 +2,17 @@
 **Implements**: [IChirper](https://github.com/cities-skylines/ICities/wiki/ICities.IChirper)  
 
 ## Fields
-###### private MonoBehaviour m_Container
+###### private [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html) m_Container
 
 ###### private List\<[IChirperExtension](https://github.com/cities-skylines/ICities/wiki/ICities.IChirperExtension)\> m_ChirperExtensions
 
 ## Properties
 ###### public [IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
 
-###### public Vector2 builtinChirperPosition { get; set; }
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) builtinChirperPosition { get; set; }
 
 ## Constructors
-###### public ChirperWrapper(MonoBehaviour behaviour)
+###### public ChirperWrapper([MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html) behaviour)
 
 ## Methods
 ###### private void GetImplementations()

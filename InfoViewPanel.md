@@ -6,9 +6,9 @@
 
 ###### protected [UITabstrip](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITabstrip) m_Tabstrip
 
-###### private Vector2 m_DesiredPosition
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_DesiredPosition
 
-###### private Vector2 m_ViewsPanelOffset
+###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_ViewsPanelOffset
 
 ## Methods
 ###### protected void Start()

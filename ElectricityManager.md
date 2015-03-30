@@ -12,7 +12,7 @@
 
 ###### private ushort[] m_nodeGroups
 
-###### private Texture2D m_electricityTexture
+###### private [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_electricityTexture
 
 ###### private int m_pulseGroupCount
 
@@ -62,15 +62,15 @@
 
 ###### public void AreaModified(int minX, int minZ, int maxX, int maxZ)
 
-###### public int TryDumpElectricity(Vector3 pos, int rate, int max)
+###### public int TryDumpElectricity([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, int rate, int max)
 
 ###### private int TryDumpElectricity(int x, int z, int rate, int max)
 
-###### public int TryFetchElectricity(Vector3 pos, int rate, int max)
+###### public int TryFetchElectricity([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, int rate, int max)
 
-###### public void CheckElectricity(Vector3 pos, out bool electricity)
+###### public void CheckElectricity([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, out bool electricity)
 
-###### public bool CheckConductivity(Vector3 pos)
+###### public bool CheckConductivity([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos)
 
 ###### private ushort GetRootGroup(ushort group)
 

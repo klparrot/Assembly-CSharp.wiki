@@ -24,7 +24,7 @@
 
 ###### public ushort[] m_buildingGrid2
 
-###### public MaterialPropertyBlock m_materialBlock
+###### public [MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) m_materialBlock
 
 ###### public int ID_BuildingState
 
@@ -96,11 +96,11 @@
 
 ###### public [LevelUpWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/LevelUpWrapper) m_LevelUpWrapper
 
-###### public Texture2D m_lodRgbAtlas
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_lodRgbAtlas
 
-###### public Texture2D m_lodXysAtlas
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_lodXysAtlas
 
-###### public Texture2D m_lodAciAtlas
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_lodAciAtlas
 
 ###### private ushort[] m_areaBuildings
 
@@ -110,9 +110,9 @@
 
 ###### private FastList\<ushort\> m_outsideConnections
 
-###### private Mesh m_highlightMesh
+###### private [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_highlightMesh
 
-###### private Material m_highlightMaterial
+###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_highlightMaterial
 
 ###### private int m_buildingLayer
 
@@ -151,7 +151,7 @@
 
 ###### private void RefreshUnlocks()
 
-###### public bool UpdateColorMap(Texture2D colorMap)
+###### public bool UpdateColorMap([Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) colorMap)
 
 ###### protected void BeginRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
@@ -167,13 +167,13 @@
 
 ###### protected void PlayAudioImpl([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo)
 
-###### public void CalculateServiceProximity(Vector3 position, float radius, float[] serviceProximity, float[] subServiceProximity)
+###### public void CalculateServiceProximity([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius, float[] serviceProximity, float[] subServiceProximity)
 
-###### public float SampleSmoothHeight(Vector3 worldPos, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) layers)
+###### public float SampleSmoothHeight([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) layers)
 
 ###### public bool CheckLimits()
 
-###### public bool CreateBuilding(out ushort building, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, Vector3 position, float angle, int length, uint buildIndex)
+###### public bool CreateBuilding(out ushort building, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int length, uint buildIndex)
 
 ###### public void ReleaseBuilding(ushort building)
 
@@ -207,9 +207,9 @@
 
 ###### private void ReleaseWaterSource(ushort building, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
 
-###### public void RelocateBuilding(ushort building, Vector3 position, float angle)
+###### public void RelocateBuilding(ushort building, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle)
 
-###### private void RelocateBuildingImpl(ushort building, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, Vector3 position, float angle)
+###### private void RelocateBuildingImpl(ushort building, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle)
 
 ###### public void UpdateBuilding(ushort building)
 
@@ -233,13 +233,13 @@
 
 ###### public bool OverlapQuad([Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad, float minY, float maxY, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) layers, ushort ignoreBuilding, ushort ignoreNode1, ushort ignoreNode2, ulong[] buildingMask)
 
-###### public ushort GetWalkingBuilding(Vector3 worldPos)
+###### public ushort GetWalkingBuilding([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
 
-###### public ushort FindBuilding(Vector3 pos, float maxDistance, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) flagsRequired, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) flagsForbidden)
+###### public ushort FindBuilding([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, float maxDistance, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) flagsRequired, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) flagsForbidden)
 
 ###### private bool IgnoreOverlap(ushort buildingIndex, ushort ignoreBuilding, ushort ignoreNode1, ushort ignoreNode2)
 
-###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) itemLayers, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) ignoreFlags, out Vector3 hit, out ushort buildingIndex)
+###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) itemLayers, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) ignoreFlags, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hit, out ushort buildingIndex)
 
 ###### public void UpdateFlags(ushort building, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) changeMask)
 
@@ -259,7 +259,7 @@
 
 ###### public bool CalculateGroupData(int groupX, int groupZ, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
 
-###### public void PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, Vector3 groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref Vector3 min, ref Vector3 max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
+###### public void PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 

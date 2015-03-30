@@ -33,7 +33,7 @@
 
 ###### public float[] m_angleBuffer
 
-###### public MaterialPropertyBlock m_materialBlock
+###### public [MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) m_materialBlock
 
 ###### public int ID_LeftMatrix
 
@@ -105,11 +105,11 @@
 
 ###### public FastList\<ushort\> m_tempSegmentBuffer
 
-###### public Texture2D m_lodRgbAtlas
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_lodRgbAtlas
 
-###### public Texture2D m_lodXysAtlas
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_lodXysAtlas
 
-###### public Texture2D m_lodAprAtlas
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_lodAprAtlas
 
 ###### private FastList`1[] m_serviceSegments
 
@@ -166,19 +166,19 @@
 
 ###### private IEnumerator InitRenderDataImpl()
 
-###### public bool UpdateColorMap(Texture2D colorMap)
+###### public bool UpdateColorMap([Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) colorMap)
 
-###### public float SampleSmoothHeight(Vector3 worldPos)
+###### public float SampleSmoothHeight([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
 
 ###### private void OnDrawGizmosSelected()
 
 ###### public bool CheckLimits()
 
-###### public bool CreateNode(out ushort node, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, Vector3 position, uint buildIndex)
+###### public bool CreateNode(out ushort node, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, uint buildIndex)
 
-###### public void MoveNode(ushort node, Vector3 position)
+###### public void MoveNode(ushort node, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
-###### private void MoveNode(ushort node, ref [NetNode](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode) data, Vector3 position)
+###### private void MoveNode(ushort node, ref [NetNode](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode) data, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
 ###### private void InitializeNode(ushort node, ref [NetNode](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode) data)
 
@@ -212,7 +212,7 @@
 
 ###### public void UpdateNodeRenderer(ushort node, bool updateGroup)
 
-###### public bool CreateSegment(out ushort segment, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, ushort startNode, ushort endNode, Vector3 startDirection, Vector3 endDirection, uint buildIndex, uint modifiedIndex, bool invert)
+###### public bool CreateSegment(out ushort segment, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, ushort startNode, ushort endNode, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) startDirection, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endDirection, uint buildIndex, uint modifiedIndex, bool invert)
 
 ###### private void InitializeSegment(ushort segment, ref [NetSegment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment) data)
 
@@ -242,17 +242,17 @@
 
 ###### public void AfterTerrainUpdate([TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) heightArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) surfaceArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) zoneArea)
 
-###### public void GetClosestSegments(Vector3 pos, ushort[] segments, out int count)
+###### public void GetClosestSegments([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, ushort[] segments, out int count)
 
 ###### public bool OverlapQuad([Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad, float minY, float maxY, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) layers, ushort ignoreNode1, ushort ignoreNode2, ushort ignoreSegment)
 
 ###### public bool OverlapQuad([Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad, float minY, float maxY, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) layers, ushort ignoreNode1, ushort ignoreNode2, ushort ignoreSegment, ulong[] segmentMask)
 
-###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, float snapElevation, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service2, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService2, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) itemLayers, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) itemLayers2, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) ignoreNodeFlags, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) ignoreSegmentFlags, out Vector3 hit, out ushort nodeIndex, out ushort segmentIndex)
+###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, float snapElevation, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service2, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService2, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) itemLayers, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) itemLayers2, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) ignoreNodeFlags, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) ignoreSegmentFlags, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hit, out ushort nodeIndex, out ushort segmentIndex)
 
 ###### public void UpdateNotifications(ushort node, [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) oldProblems, [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) newProblems)
 
-###### public void AddTileNode(Vector3 position, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService)
+###### public void AddTileNode([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService)
 
 ###### public int GetTileNodeCount(int x, int z, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService)
 
@@ -268,7 +268,7 @@
 
 ###### public bool CalculateGroupData(int groupX, int groupZ, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
 
-###### public void PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, Vector3 groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref Vector3 min, ref Vector3 max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
+###### public void PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 

@@ -1,5 +1,5 @@
 # public class [WaterSimulation](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
 ###### public [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) m_waterProfiler
@@ -38,11 +38,11 @@
 
 ###### private Cell[][] m_waterBuffers
 
-###### public Color32[][] m_heightMaps
+###### public [Color32[][]](http://docs.unity3d.com/ScriptReference/Color32[].html) m_heightMaps
 
-###### public Color32[][] m_surfaceMapsA
+###### public [Color32[][]](http://docs.unity3d.com/ScriptReference/Color32[].html) m_surfaceMapsA
 
-###### public Color32[][] m_surfaceMapsB
+###### public [Color32[][]](http://docs.unity3d.com/ScriptReference/Color32[].html) m_surfaceMapsB
 
 ###### public FastList\<[WaterSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSource)\> m_waterSources
 
@@ -101,7 +101,7 @@
 
 ###### private uint CountWaterExists(int minX, int minZ, int maxX, int maxZ, ulong[] waterExists)
 
-###### private void FillHeightMap(int minX, int minZ, int maxX, int maxZ, Color32[] target, int xOffset, int zOffset, [Cell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation.Cell) buffer, ulong[] waterExists)
+###### private void FillHeightMap(int minX, int minZ, int maxX, int maxZ, [Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) target, int xOffset, int zOffset, [Cell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation.Cell) buffer, ulong[] waterExists)
 
-###### private void FillSurfaceMap(int minX, int minZ, int maxX, int maxZ, Color32[] targetA, Color32[] targetB, int xOffset, int zOffset, [Cell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation.Cell) buffer, ulong[] waterExists)
+###### private void FillSurfaceMap(int minX, int minZ, int maxX, int maxZ, [Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) targetA, [Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) targetB, int xOffset, int zOffset, [Cell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation.Cell) buffer, ulong[] waterExists)
 

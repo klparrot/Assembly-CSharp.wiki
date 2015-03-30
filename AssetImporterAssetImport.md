@@ -20,17 +20,17 @@
 
 ###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_LoadingLabel
 
-###### private Transform m_LoadingProgress
+###### private [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_LoadingProgress
 
 ###### private [UIListBox](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIListBox) m_FileList
 
-###### private GameObject m_CurrentlyImportedAsset
+###### private [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_CurrentlyImportedAsset
 
-###### private GameObject m_LODObject
+###### private [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_LODObject
 
-###### private GameObject m_LastImportedAsset
+###### private [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_LastImportedAsset
 
-###### private GameObject m_LastLODObject
+###### private [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_LastLODObject
 
 ###### private bool m_ImportWasDefault
 
@@ -40,9 +40,9 @@
 
 ###### private [UICheckBox](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICheckBox) m_BottomPivot
 
-###### private Vector3 m_Rotation
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_Rotation
 
-###### private Mesh m_CachedMesh
+###### private [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_CachedMesh
 
 ###### private [Task[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) m_CompressTasks
 
@@ -137,43 +137,43 @@
 
 ###### private void Import(string fileName)
 
-###### private [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) BakeLODTextures(GameObject sourceObject, GameObject targetObject)
+###### private [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) BakeLODTextures([GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) sourceObject, [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) targetObject)
 
-###### private [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) CreateLOD(GameObject sourceObject, GameObject targetObject)
+###### private [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) CreateLOD([GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) sourceObject, [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) targetObject)
 
-###### private Vector3 GetScaleMesh()
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetScaleMesh()
 
-###### private void GenerateAssetData(GameObject instance)
+###### private void GenerateAssetData([GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) instance)
 
-###### private void GenerateAssetData(GameObject instance, bool fromDefaultImport)
+###### private void GenerateAssetData([GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) instance, bool fromDefaultImport)
 
-###### private static void BuildDummyLODTextures(GameObject LODObject)
+###### private static void BuildDummyLODTextures([GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) LODObject)
 
-###### private void Blit(Color32[] src, Color32[] dst, int srcw, int srch, int dstw, int tgtx, int tgty)
+###### private void Blit([Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) src, [Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) dst, int srcw, int srch, int dstw, int tgtx, int tgty)
 
 ###### private void AddInfoToAtlas([UITextureAtlas](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureAtlas) atlas, string name, int xpos, int ypos)
 
-###### private void ApplyFilter(Color32[] src, Color32[] dst, Func\<Color32, Color32\> filter)
+###### private void ApplyFilter([Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) src, [Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) dst, Func\<[Color32](http://docs.unity3d.com/ScriptReference/Color32.html), [Color32](http://docs.unity3d.com/ScriptReference/Color32.html)\> filter)
 
-###### private Color32[] GenerateThumbnail()
+###### private [Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) GenerateThumbnail()
 
-###### private bool LoadThumbnail(string variant, ref Color32[] result)
+###### private bool LoadThumbnail(string variant, ref [Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) result)
 
 ###### private void CreateThumbnails()
 
 ###### private void FinalizeImport()
 
-###### private static T CopyComponent(T component, GameObject target)
+###### private static T CopyComponent(T component, [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) target)
 
 ###### protected void ClearDecorations([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) instance)
 
 ###### private void CreateInfo()
 
-###### private [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) LoadTextures(string fileName, Task\<GameObject\> modelLoad)
+###### private [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) LoadTextures(string fileName, Task\<[GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html)\> modelLoad)
 
-###### private [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) LoadTreeTextures(string fileName, Task\<GameObject\> modelLoad)
+###### private [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) LoadTreeTextures(string fileName, Task\<[GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html)\> modelLoad)
 
-###### private static [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) LoadLODTextures(string fileName, GameObject lodObject)
+###### private static [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) LoadLODTextures(string fileName, [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) lodObject)
 
 ###### private static string[] FilterTextureExtensions(string basePathName, string[] extensions, bool lod, string[] signatures)
 
@@ -183,21 +183,21 @@
 
 ###### private static [Image[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Importers.Image) ExtractImages(Task`1[] tasks)
 
-###### private static void ApplyTexture(GameObject target, string sampler, Texture texture)
+###### private static void ApplyTexture([GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) target, string sampler, [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) texture)
 
-###### private static [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) LoadLODDiffuseTexture(string textureBaseName, GameObject LODmodel, [TaskDistributor](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.TaskDistributor) subDistributor)
+###### private static [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) LoadLODDiffuseTexture(string textureBaseName, [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) LODmodel, [TaskDistributor](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.TaskDistributor) subDistributor)
 
-###### private static [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) LoadDiffuseTexture(string textureBaseName, Task\<GameObject\> modelLoad, [TaskDistributor](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.TaskDistributor) subDistributor)
+###### private static [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) LoadDiffuseTexture(string textureBaseName, Task\<[GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html)\> modelLoad, [TaskDistributor](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.TaskDistributor) subDistributor)
 
-###### private static void LoadLODXYSTexture(string textureBaseName, GameObject LODobject, [TaskDistributor](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.TaskDistributor) subDistributor)
+###### private static void LoadLODXYSTexture(string textureBaseName, [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) LODobject, [TaskDistributor](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.TaskDistributor) subDistributor)
 
-###### private static void LoadXYCATexture(string textureBaseName, Task\<GameObject\> modelLoad, [TaskDistributor](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.TaskDistributor) subDistributor)
+###### private static void LoadXYCATexture(string textureBaseName, Task\<[GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html)\> modelLoad, [TaskDistributor](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.TaskDistributor) subDistributor)
 
-###### private static void LoadXYSTexture(string textureBaseName, Task\<GameObject\> modelLoad, [TaskDistributor](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.TaskDistributor) subDistributor)
+###### private static void LoadXYSTexture(string textureBaseName, Task\<[GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html)\> modelLoad, [TaskDistributor](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.TaskDistributor) subDistributor)
 
-###### private static void LoadLODACITexture(string textureBaseName, GameObject LODobject, [TaskDistributor](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.TaskDistributor) subDistributor)
+###### private static void LoadLODACITexture(string textureBaseName, [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) LODobject, [TaskDistributor](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.TaskDistributor) subDistributor)
 
-###### private static void LoadACITexture(string textureBaseName, Task\<GameObject\> modelLoad, [TaskDistributor](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.TaskDistributor) subDistributor)
+###### private static void LoadACITexture(string textureBaseName, Task\<[GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html)\> modelLoad, [TaskDistributor](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.TaskDistributor) subDistributor)
 
 ###### private [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) CompressTexture(string texName, bool linear)
 

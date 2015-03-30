@@ -12,11 +12,11 @@
 
 ###### private [Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) m_connectionSegment
 
-###### private Vector3 m_mousePosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mousePosition
 
 ###### private float m_mouseAngle
 
-###### private Ray m_mouseRay
+###### private [Ray](http://docs.unity3d.com/ScriptReference/Ray.html) m_mouseRay
 
 ###### private float m_mouseRayLength
 
@@ -24,7 +24,7 @@
 
 ###### private [Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) m_cachedSegment
 
-###### private Vector3 m_cachedPosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_cachedPosition
 
 ###### private float m_cachedAngle
 
@@ -53,17 +53,17 @@
 
 ###### public void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public static void RenderGeometry([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, int length, Vector3 position, float angle, bool radius)
+###### public static void RenderGeometry([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, int length, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, bool radius)
 
 ###### private static [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) GetIcon([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource)
 
 ###### private static [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) GetIcon([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource)
 
-###### public static void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, int length, Vector3 position, float angle, Color color, bool radius)
+###### public static void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, int length, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, bool radius)
 
 ###### public static void RenderBulldozeNotification([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) building)
 
-###### public static void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) building, Color importantColor, Color nonImportantColor)
+###### public static void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) building, [Color](http://docs.unity3d.com/ScriptReference/Color.html) importantColor, [Color](http://docs.unity3d.com/ScriptReference/Color.html) nonImportantColor)
 
 ###### public static void CheckOverlayAlpha(ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) building, ref float alpha)
 
@@ -81,9 +81,9 @@
 
 ###### private IEnumerator ToggleAngle()
 
-###### public static void DispatchPlacementEffect([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, Vector3 pos, float angle, int length, bool bulldozing)
+###### public static void DispatchPlacementEffect([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, float angle, int length, bool bulldozing)
 
-###### private void FindClosestZone([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, ushort block, Vector3 refPos, ref float minD, ref float min2, ref Vector3 minPos, ref float minAngle)
+###### private void FindClosestZone([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, ushort block, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) refPos, ref float minD, ref float min2, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) minPos, ref float minAngle)
 
 ###### private static bool IsImportantBuilding([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, ushort id)
 
@@ -95,7 +95,7 @@
 
 ###### public static void ReleaseNonImportantBuildings(ulong[] buildingMask)
 
-###### private [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CheckSpace([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, int relocating, Vector3 pos, float minY, float maxY, float angle, int width, int length, bool test, ulong[] collidingSegmentBuffer, ulong[] collidingBuildingBuffer)
+###### private [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CheckSpace([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, int relocating, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, float minY, float maxY, float angle, int width, int length, bool test, ulong[] collidingSegmentBuffer, ulong[] collidingBuildingBuffer)
 
 ###### public static void IgnoreRelocateSegments(ushort relocateID, ulong[] collidingSegmentBuffer, ulong[] collidingBuildingBuffer)
 

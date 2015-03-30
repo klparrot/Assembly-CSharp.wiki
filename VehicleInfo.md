@@ -42,13 +42,13 @@
 
 ###### public [VehicleAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleAI) m_vehicleAI
 
-###### public Color m_color0
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color0
 
-###### public Color m_color1
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color1
 
-###### public Color m_color2
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color2
 
-###### public Color m_color3
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color3
 
 ###### public bool m_isLargeVehicle
 
@@ -63,9 +63,9 @@
 
 ###### public void CalculateGeneratedInfo()
 
-###### public void CalculateGeneratedInfo(MeshFilter[] filters)
+###### public void CalculateGeneratedInfo([MeshFilter[]](http://docs.unity3d.com/ScriptReference/MeshFilter.html) filters)
 
-###### private void ColorizeElement(Vector3[] vertices, Color32[] colors, int[] triangles, int vertex, Color32 color, float tolerance, out Bounds bounds)
+###### private void ColorizeElement([Vector3[]](http://docs.unity3d.com/ScriptReference/Vector3.html) vertices, [Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) colors, int[] triangles, int vertex, [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) color, float tolerance, out [Bounds](http://docs.unity3d.com/ScriptReference/Bounds.html) bounds)
 
 ###### private void OnDrawGizmosSelected()
 

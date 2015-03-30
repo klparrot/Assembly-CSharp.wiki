@@ -2,15 +2,15 @@
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields
-###### public Color32 m_ChildColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_ChildColor
 
-###### public Color32 m_TeenColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_TeenColor
 
-###### public Color32 m_YoungColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_YoungColor
 
-###### public Color32 m_AdultColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_AdultColor
 
-###### public Color32 m_SeniorColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_SeniorColor
 
 ###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_BirthLabel
 

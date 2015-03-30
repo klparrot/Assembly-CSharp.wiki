@@ -21,7 +21,7 @@
 
 ###### private void CreateConnectionLines(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, ushort targetID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) target, int gateIndex)
 
-###### private bool CreateConnectionNode(out ushort node, Vector3 position)
+###### private bool CreateConnectionNode(out ushort node, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
 ###### private bool CreateConnectionSegment(out ushort segment, ushort startNode, ushort endNode, int gateIndex)
 

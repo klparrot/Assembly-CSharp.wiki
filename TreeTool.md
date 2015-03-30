@@ -10,7 +10,7 @@
 
 ###### public float m_strength
 
-###### public Texture2D m_brush
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_brush
 
 ###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_buildCursor
 
@@ -18,9 +18,9 @@
 
 ###### private [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) m_treeInfo
 
-###### private Vector3 m_mousePosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mousePosition
 
-###### private Ray m_mouseRay
+###### private [Ray](http://docs.unity3d.com/ScriptReference/Ray.html) m_mouseRay
 
 ###### private float m_mouseRayLength
 
@@ -32,7 +32,7 @@
 
 ###### private bool m_fixedHeight
 
-###### private Vector3 m_cachedPosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_cachedPosition
 
 ###### private bool m_mouseRayValid
 
@@ -51,7 +51,7 @@
 
 ###### public void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public static void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) info, Vector3 position, float scale, Color color)
+###### public static void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float scale, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
 
 ###### public static void CheckOverlayAlpha([TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) info, float scale, ref float alpha)
 
@@ -61,7 +61,7 @@
 
 ###### private IEnumerator CreateTree()
 
-###### public static void DispatchPlacementEffect(Vector3 pos, bool bulldozing)
+###### public static void DispatchPlacementEffect([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, bool bulldozing)
 
 ###### public void SimulationStep()
 

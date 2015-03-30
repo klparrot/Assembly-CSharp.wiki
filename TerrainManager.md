@@ -96,17 +96,17 @@
 
 ###### public int ID_TerrainMapping
 
-###### public MaterialPropertyBlock m_materialBlock1
+###### public [MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) m_materialBlock1
 
-###### public MaterialPropertyBlock m_materialBlock2
+###### public [MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) m_materialBlock2
 
-###### public Material m_terrainMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_terrainMaterial
 
-###### public Material m_decorationMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_decorationMaterial
 
-###### public Material m_waterMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_waterMaterial
 
-###### public Material m_waterTransparentMaterial
+###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_waterTransparentMaterial
 
 ###### public int m_terrainLayer
 
@@ -189,9 +189,9 @@
 
 ###### protected void BeginOverlayImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public void GetSurfaceMapping(Vector3 worldPos, out Texture _SurfaceTexA, out Texture _SurfaceTexB, out Vector4 _SurfaceMapping)
+###### public void GetSurfaceMapping([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, out [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) _SurfaceTexA, out [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) _SurfaceTexB, out [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) _SurfaceMapping)
 
-###### public void GetHeightMapping(Vector3 worldPos, out Texture _HeightMap, out Vector4 _HeightMapping, out Vector4 _SurfaceMapping)
+###### public void GetHeightMapping([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, out [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) _HeightMap, out [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) _HeightMapping, out [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) _SurfaceMapping)
 
 ###### public float GetUnlockableTerrainFlatness()
 
@@ -201,19 +201,19 @@
 
 ###### public [SurfaceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell) GetSurfaceCell(int x, int z)
 
-###### public void SetTerrainMaterialProperties(Vector3 worldPos, MaterialPropertyBlock materialBlock)
+###### public void SetTerrainMaterialProperties([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, [MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) materialBlock)
 
-###### public void SetWaterMaterialProperties(Vector3 worldPos, MaterialPropertyBlock materialBlock)
+###### public void SetWaterMaterialProperties([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, [MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) materialBlock)
 
-###### public void SetWaterMaterialProperties(Vector3 worldPos, Material material)
+###### public void SetWaterMaterialProperties([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, [Material](http://docs.unity3d.com/ScriptReference/Material.html) material)
 
-###### public float CalculateWaterProximity(Vector3 position, float radius, out float velocity)
+###### public float CalculateWaterProximity([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius, out float velocity)
 
 ###### public bool SetDetailedPatch(int x, int z)
 
-###### public bool HasDetailMapping(Vector3 worldPos)
+###### public bool HasDetailMapping([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
 
-###### public void SetHeightMap(Color32[] map, int scale)
+###### public void SetHeightMap([Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) map, int scale)
 
 ###### public void SetHeightMap8(byte[] map, int scale)
 
@@ -223,21 +223,21 @@
 
 ###### public void SetRawHeightMap(byte[] map)
 
-###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, out Vector3 hit)
+###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hit)
 
-###### private bool RayCastEdge([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, out Vector3 hit)
+###### private bool RayCastEdge([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hit)
 
 ###### public void CalculateAreaHeight(float minX, float minZ, float maxX, float maxZ, out int min, out int avg, out int max)
 
-###### public float SampleRawHeightSmooth(Vector3 worldPos)
+###### public float SampleRawHeightSmooth([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
 
-###### public float SampleRawHeightSmoothWithWater(Vector3 worldPos, bool timeLerp, float waterOffset)
+###### public float SampleRawHeightSmoothWithWater([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, bool timeLerp, float waterOffset)
 
-###### public float SampleDetailHeight(Vector3 worldPos)
+###### public float SampleDetailHeight([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
 
-###### public float SampleDetailHeight(Vector3 worldPos, out float slopeX, out float slopeZ)
+###### public float SampleDetailHeight([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, out float slopeX, out float slopeZ)
 
-###### public [SurfaceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell) SampleDetailSurface(Vector3 worldPos)
+###### public [SurfaceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell) SampleDetailSurface([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
 
 ###### public float SampleRawHeight(float x, float z)
 
@@ -253,19 +253,19 @@
 
 ###### public float GetSurfaceHeight(int x, int z, [Cell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation.Cell) cells, float waterOffset)
 
-###### public bool HasWater(Vector2 position)
+###### public bool HasWater([Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) position)
 
-###### public float WaterLevel(Vector2 position)
+###### public float WaterLevel([Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) position)
 
 ###### public bool HasWater([Segment2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment2) segment, float radius)
 
-###### public void CountWaterCoverage(Vector3 position, float maxDistance, out int waterCells, out int water, out int pollution)
+###### public void CountWaterCoverage([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float maxDistance, out int waterCells, out int water, out int pollution)
 
-###### public bool GetClosestWaterPos(ref Vector3 position, float maxDistance)
+###### public bool GetClosestWaterPos(ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float maxDistance)
 
-###### public bool GetShorePos(Vector3 refPos, float maxDistance, out Vector3 position, out Vector3 direction, out float waterHeight)
+###### public bool GetShorePos([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) refPos, float maxDistance, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction, out float waterHeight)
 
-###### public bool CalculateWaterFlow([Segment2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment2) segment, float radius, out Vector3 position, out Vector3 flow)
+###### public bool CalculateWaterFlow([Segment2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment2) segment, float radius, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) flow)
 
 ###### public float SampleDetailHeight(float x, float z, out float slopeX, out float slopeZ)
 

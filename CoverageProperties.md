@@ -1,10 +1,10 @@
 # public class [CoverageProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/CoverageProperties)
-**Base Class**: MonoBehaviour  
+**Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
-###### public Color m_goodCoverage
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_goodCoverage
 
-###### public Color m_badCoverage
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_badCoverage
 
 ## Methods
 ###### private void Awake()

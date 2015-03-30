@@ -7,7 +7,7 @@
 
 ###### public int m_z
 
-###### public Mesh m_mesh
+###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_mesh
 
 ###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_meshData
 
@@ -15,7 +15,7 @@
 
 ###### public bool m_isDirty
 
-###### public Bounds m_bounds
+###### public [Bounds](http://docs.unity3d.com/ScriptReference/Bounds.html) m_bounds
 
 ## Constructors
 ###### public TransportPatch(int x, int z, [TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) info)

@@ -8,9 +8,9 @@
 
 ###### private [UITabstrip](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITabstrip) m_Tabstrip
 
-###### public AudioClip m_SwooshInSound
+###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_SwooshInSound
 
-###### public AudioClip m_SwooshOutSound
+###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_SwooshOutSound
 
 ###### public [DockingPosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/PoliciesPanel.DockingPosition) m_DockingPosition
 
@@ -26,11 +26,11 @@
 
 ###### public float m_DistrictCityChangeTransitionSpeed
 
-###### public Color32 m_DistrictChangeColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_DistrictChangeColor
 
-###### public Color32 m_DistrictColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_DistrictColor
 
-###### public Color32 m_CityColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_CityColor
 
 ###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Caption
 
@@ -38,7 +38,7 @@
 
 ###### private [UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_CloseButton
 
-###### private Vector3 m_SavePosition
+###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_SavePosition
 
 ###### private bool m_EnableAudio
 

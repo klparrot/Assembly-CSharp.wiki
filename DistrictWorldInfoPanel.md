@@ -2,19 +2,19 @@
 **Base Class**: [WorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WorldInfoPanel)  
 
 ## Fields
-###### public Color m_LevelProgressColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_LevelProgressColor
 
-###### public Color m_LevelCompleteColor
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_LevelCompleteColor
 
-###### public Color32 m_ChildColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_ChildColor
 
-###### public Color32 m_TeenColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_TeenColor
 
-###### public Color32 m_YoungColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_YoungColor
 
-###### public Color32 m_AdultColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_AdultColor
 
-###### public Color32 m_SeniorColor
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_SeniorColor
 
 ###### private [UIRadialChart](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIRadialChart) m_AgeChart
 

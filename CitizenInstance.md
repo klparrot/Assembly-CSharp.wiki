@@ -10,9 +10,9 @@
 
 ###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) m_frame3
 
-###### public Vector4 m_targetPos
+###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_targetPos
 
-###### public Vector2 m_targetDir
+###### public [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_targetDir
 
 ###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Flags) m_flags
 
@@ -52,17 +52,17 @@
 
 ###### public static void RenderUndergroundLod([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [CitizenInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInfo) info)
 
-###### public void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort instanceID, Color color)
+###### public void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort instanceID, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
 
 ###### public void CheckOverlayAlpha(ref float alpha)
 
-###### public Vector3 GetSmoothPosition(ushort instanceID)
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetSmoothPosition(ushort instanceID)
 
-###### public void GetSmoothPosition(ushort instanceID, out Vector3 position, out Quaternion rotation)
+###### public void GetSmoothPosition(ushort instanceID, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation)
 
 ###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) GetLastFrameData()
 
-###### public Vector3 GetLastFramePosition()
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetLastFramePosition()
 
 ###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) GetFrameData(uint simulationFrame)
 

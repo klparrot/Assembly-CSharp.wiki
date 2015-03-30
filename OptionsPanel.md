@@ -2,15 +2,15 @@
 **Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields
-###### public AudioClip m_VolumeChangedSound
+###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_VolumeChangedSound
 
-###### public GameObject m_KeyMappingTemplate
+###### public [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_KeyMappingTemplate
 
-###### public GameObject m_SeparatorTemplate
+###### public [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_SeparatorTemplate
 
 ###### private List\<float\> m_SupportedAspectRatios
 
-###### private List\<Resolution\> m_SupportedResolutions
+###### private List\<[Resolution](http://docs.unity3d.com/ScriptReference/Resolution.html)\> m_SupportedResolutions
 
 ###### private List\<string\> m_SupportedResolutionNames
 
@@ -177,13 +177,13 @@
 
 ###### private [InputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.InputKey) GetDefaultEntry(string entryName)
 
-###### private bool IsModifierKey(KeyCode code)
+###### private bool IsModifierKey([KeyCode](http://docs.unity3d.com/ScriptReference/KeyCode.html) code)
 
 ###### private bool IsAlreadyBound([SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) target, [InputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.InputKey) inputKey, string category, out List\<[SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey)\> currentAssigned)
 
 ###### private void OnBindingKeyDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
 
-###### private KeyCode ButtonToKeycode([UIMouseButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseButton) button)
+###### private [KeyCode](http://docs.unity3d.com/ScriptReference/KeyCode.html) ButtonToKeycode([UIMouseButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseButton) button)
 
 ###### private void OnBindingMouseDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 

@@ -10,7 +10,7 @@
 
 ###### public [AreaCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.AreaCell) m_usedResources
 
-###### public Texture2D m_resourceTexture
+###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_resourceTexture
 
 ###### private int[] m_modifiedX1
 
@@ -37,25 +37,25 @@
 
 ###### private void AddResource(int x, int z, int multiplier, ref int ore, ref int oil, ref int sand, ref int fertility, ref int forest, ref int pollution, ref int water)
 
-###### public float CalculateForestProximity(Vector3 position, float radius)
+###### public float CalculateForestProximity([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius)
 
 ###### public void AreaModified(int minX, int minZ, int maxX, int maxZ)
 
-###### public void TreesModified(Vector3 position)
+###### public void TreesModified([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
 ###### private static int CountAndModify(ref byte data, ref int deltaBuffer, ref int resultDelta, int cellDelta)
 
 ###### private static int CountAndKeep(ref byte data, ref int deltaBuffer, ref int resultDelta, int cellDelta)
 
-###### public int CountResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, Vector3 position, float radius)
+###### public int CountResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius)
 
-###### private int CountResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, Vector3 position, float radius, int cellDelta, out int numCells, out int totalCells, out int resultDelta)
+###### private int CountResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius, int cellDelta, out int numCells, out int totalCells, out int resultDelta)
 
-###### public int TryFetchResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, int rate, int max, Vector3 position, float radius)
+###### public int TryFetchResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, int rate, int max, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius)
 
-###### public int TryDumpResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, int rate, int max, Vector3 position, float radius)
+###### public int TryDumpResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, int rate, int max, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius)
 
-###### public void CheckPollution(Vector3 pos, out byte groundPollution)
+###### public void CheckPollution([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, out byte groundPollution)
 
 ###### public void AddPollutionDisposeRate(int delta)
 

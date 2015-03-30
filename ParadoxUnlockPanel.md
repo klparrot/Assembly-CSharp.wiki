@@ -2,9 +2,9 @@
 **Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields
-###### private Material[] m_FireworkMaterials
+###### private [Material[]](http://docs.unity3d.com/ScriptReference/Material.html) m_FireworkMaterials
 
-###### public ParticleSystem m_Fireworks
+###### public [ParticleSystem](http://docs.unity3d.com/ScriptReference/ParticleSystem.html) m_Fireworks
 
 ###### private [UITextureSprite](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) m_ReferenceSprite
 

@@ -1,10 +1,10 @@
 # public class [VehicleInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfoGen)
-**Base Class**: ScriptableObject  
+**Base Class**: [ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html)  
 
 ## Fields
-###### public Vector4[] m_tyres
+###### public [Vector4[]](http://docs.unity3d.com/ScriptReference/Vector4.html) m_tyres
 
-###### public Vector3 m_size
+###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_size
 
 ###### public float m_wheelGauge
 

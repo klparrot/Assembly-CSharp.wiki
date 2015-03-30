@@ -20,7 +20,7 @@
 
 ###### private void PlayEvent([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, ref [SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectManager.SimulationEvent) e)
 
-###### public void DispatchEffect([EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo) effect, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) instance, [SpawnArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo.SpawnArea) spawnArea, Vector3 velocity, float acceleration, float magnitude, [AudioGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup) audioGroup)
+###### public void DispatchEffect([EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo) effect, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) instance, [SpawnArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo.SpawnArea) spawnArea, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) velocity, float acceleration, float magnitude, [AudioGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup) audioGroup)
 
 ###### string ISimulationManager.GetName()
 
