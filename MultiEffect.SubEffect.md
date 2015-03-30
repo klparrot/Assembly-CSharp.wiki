@@ -1,5 +1,5 @@
-# [MultiEffect.SubEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/MultiEffect.SubEffect)
-**Base Class**: System.ValueType  
+# [SubEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/MultiEffect.SubEffect)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public [EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo) m_effect

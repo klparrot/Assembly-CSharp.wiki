@@ -1,14 +1,14 @@
 # [UserAssetType](https://github.com/cities-skylines/Assembly-CSharp/wiki/UserAssetType)
-**Base Class**: [ColossalFramework.Packaging.Package.AssetType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.AssetType)  
+**Base Class**: [AssetType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.AssetType)  
 
 ## Fields
-###### public static [ColossalFramework.Packaging.Package.AssetType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.AssetType) MapMetaData
+###### public static [AssetType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.AssetType) MapMetaData
 
-###### public static [ColossalFramework.Packaging.Package.AssetType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.AssetType) SaveGameMetaData
+###### public static [AssetType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.AssetType) SaveGameMetaData
 
-###### public static [ColossalFramework.Packaging.Package.AssetType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.AssetType) SystemMapMetaData
+###### public static [AssetType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.AssetType) SystemMapMetaData
 
-###### public static [ColossalFramework.Packaging.Package.AssetType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.AssetType) CustomAssetMetaData
+###### public static [AssetType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.AssetType) CustomAssetMetaData
 
-###### public static [ColossalFramework.Packaging.Package.AssetType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.AssetType) ColorCorrection
+###### public static [AssetType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.AssetType) ColorCorrection
 

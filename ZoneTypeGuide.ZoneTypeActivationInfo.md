@@ -1,8 +1,8 @@
-# [ZoneTypeGuide.ZoneTypeActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTypeGuide.ZoneTypeActivationInfo)
-**Base Class**: [GuideTriggerBase.ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
+# [ZoneTypeActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTypeGuide.ZoneTypeActivationInfo)
+**Base Class**: [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
 
 ## Fields
-###### protected [ItemClass.Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) m_zone
+###### protected [Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) m_zone
 
 ## Methods
 ###### public string GetName()

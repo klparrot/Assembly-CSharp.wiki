@@ -2,19 +2,19 @@
 **Base Class**: [WorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WorldInfoPanel)  
 
 ## Fields
-###### private [ColossalFramework.UI.UITextField](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextField) m_NameField
+###### private [UITextField](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextField) m_NameField
 
-###### private [ColossalFramework.UI.UIPanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_IconsContainer
+###### private [UIPanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_IconsContainer
 
-###### private [ColossalFramework.UI.UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_AllGood
+###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_AllGood
 
-###### public [UnityEngine.Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_NoProblemoColor
+###### public Color32 m_NoProblemoColor
 
-###### public [UnityEngine.Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_ProblemoBizarroNormalColor
+###### public Color32 m_ProblemoBizarroNormalColor
 
-###### public [UnityEngine.Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_ProblemoBizarroMajorColor
+###### public Color32 m_ProblemoBizarroMajorColor
 
-###### public [UnityEngine.Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_ProblemoBizarroFatalColor
+###### public Color32 m_ProblemoBizarroFatalColor
 
 ###### private float m_Time
 
@@ -22,13 +22,13 @@
 
 ###### private static string kProblemIconTemplate
 
-###### private static ColossalFramework.PositionData`1[Notification.Problem][] kNotificationsNormal
+###### private static PositionData`1[] kNotificationsNormal
 
-###### private static ColossalFramework.PositionData`1[Notification.Problem][] kNotificationsMajor
+###### private static PositionData`1[] kNotificationsMajor
 
-###### private static ColossalFramework.PositionData`1[Notification.Problem][] kNotificationsFatal
+###### private static PositionData`1[] kNotificationsFatal
 
-###### private static ColossalFramework.PositionData`1[Notification.Problem][] kNotifications
+###### private static PositionData`1[] kNotifications
 
 ## Properties
 ###### public string buildingName { get; }
@@ -40,9 +40,9 @@
 
 ###### protected void OnSetTarget()
 
-###### private void OnRename([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, string text)
+###### private void OnRename([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, string text)
 
-###### private System.Collections.IEnumerator SetName(string newName)
+###### private IEnumerator SetName(string newName)
 
 ###### private string GetName()
 

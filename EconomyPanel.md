@@ -2,81 +2,81 @@
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_BackDividerColor
+###### public Color m_BackDividerColor
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_BackDividerAltColor
+###### public Color m_BackDividerAltColor
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_TakenLoanColor
+###### public Color m_TakenLoanColor
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_AvailableLoanColor
+###### public Color m_AvailableLoanColor
 
-###### public [UnityEngine.AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_SwooshInSound
+###### public AudioClip m_SwooshInSound
 
-###### public [UnityEngine.AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_SwooshOutSound
+###### public AudioClip m_SwooshOutSound
 
-###### public [UnityEngine.AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_BudgetSliderSound
+###### public AudioClip m_BudgetSliderSound
 
-###### public [UnityEngine.AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_TaxesSliderSound
+###### public AudioClip m_TaxesSliderSound
 
 ###### public float m_SafeMargin
 
 ###### public float m_ShowHideTime
 
-###### public [ColossalFramework.EasingType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.EasingType) m_ShowEasingType
+###### public [EasingType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.EasingType) m_ShowEasingType
 
-###### public [ColossalFramework.EasingType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.EasingType) m_HideEasingType
+###### public [EasingType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.EasingType) m_HideEasingType
 
-###### private [ColossalFramework.UI.UITabContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITabContainer) m_MainPanel
+###### private [UITabContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITabContainer) m_MainPanel
 
-###### private [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_LoansTab
+###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_LoansTab
 
 ###### private bool m_EnableAudio
 
-###### private [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_IncomeTooltipIndustrial
+###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_IncomeTooltipIndustrial
 
-###### private [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_IncomeTooltipResidential
+###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_IncomeTooltipResidential
 
-###### private [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_IncomeTooltipCommercial
+###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_IncomeTooltipCommercial
 
-###### private [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_IncomeTooltipPublicTransport
+###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_IncomeTooltipPublicTransport
 
-###### private [ColossalFramework.UI.UITextComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextComponent) m_PoliciesExpenses
+###### private [UITextComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextComponent) m_PoliciesExpenses
 
-###### private [ColossalFramework.UI.UITextComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextComponent) m_LoansExpenses
+###### private [UITextComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextComponent) m_LoansExpenses
 
-###### private [ColossalFramework.UI.UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_CloseButton
+###### private [UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_CloseButton
 
-###### private [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_SavePosition
+###### private Vector3 m_SavePosition
 
 ###### private [UICurrencyWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UICurrencyWrapper) m_ExpensesLoansTotal
 
 ###### private [UICurrencyWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UICurrencyWrapper) m_ExpensesPoliciesTotal
 
-###### private EconomyPanel.IncomeExpensesPoll[] basicExpensesPolls
+###### private IncomeExpensesPoll[] basicExpensesPolls
 
-###### private EconomyPanel.IncomeExpensesPoll[] basicIncomePolls
+###### private IncomeExpensesPoll[] basicIncomePolls
 
-###### private EconomyPanel.IncomeExpensesPoll[] residentialDetailIncomePolls
+###### private IncomeExpensesPoll[] residentialDetailIncomePolls
 
-###### private EconomyPanel.IncomeExpensesPoll[] residentialLowDetailIncomePolls
+###### private IncomeExpensesPoll[] residentialLowDetailIncomePolls
 
-###### private EconomyPanel.IncomeExpensesPoll[] residentialHighDetailIncomePolls
+###### private IncomeExpensesPoll[] residentialHighDetailIncomePolls
 
-###### private EconomyPanel.IncomeExpensesPoll[] publicTransportDetailIncomePolls
+###### private IncomeExpensesPoll[] publicTransportDetailIncomePolls
 
-###### private EconomyPanel.IncomeExpensesPoll[] publicTransportDetailExpensesPolls
+###### private IncomeExpensesPoll[] publicTransportDetailExpensesPolls
 
-###### private EconomyPanel.IncomeExpensesPoll[] commercialDetailIncomePolls
+###### private IncomeExpensesPoll[] commercialDetailIncomePolls
 
-###### private EconomyPanel.IncomeExpensesPoll[] commercialLowDetailIncomePolls
+###### private IncomeExpensesPoll[] commercialLowDetailIncomePolls
 
-###### private EconomyPanel.IncomeExpensesPoll[] commercialHighDetailIncomePolls
+###### private IncomeExpensesPoll[] commercialHighDetailIncomePolls
 
-###### private EconomyPanel.IncomeExpensesPoll[] industrialDetailIncomePolls
+###### private IncomeExpensesPoll[] industrialDetailIncomePolls
 
-###### private EconomyPanel.IncomeExpensesPoll[] officeDetailIncomePolls
+###### private IncomeExpensesPoll[] officeDetailIncomePolls
 
-###### private EconomyPanel.IncomeExpensesPoll[] budgetExpensesPolls
+###### private IncomeExpensesPoll[] budgetExpensesPolls
 
 ###### private static int sDefaultBudget
 
@@ -86,11 +86,11 @@
 
 ###### private static string kTaxesItemTemplate
 
-###### private static ColossalFramework.PositionData`1[ItemClass.Service][] kServices
+###### private static PositionData`1[] kServices
 
-###### private static ColossalFramework.PositionData`1[ItemClass.SubService][] kSubServices
+###### private static PositionData`1[] kSubServices
 
-###### private static ColossalFramework.PositionData`1[ItemClass.Zone][] kZones
+###### private static PositionData`1[] kZones
 
 ## Properties
 ###### public float taxRateResidentialLow { get; set; }
@@ -172,9 +172,9 @@
 ###### public bool isVisible { get; }
 
 ## Methods
-###### private void OnTooltipIndustrialTotal([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### private void OnTooltipIndustrialTotal([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
-###### private void OnTooltipOfficeTotal([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### private void OnTooltipOfficeTotal([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
 ###### private void InitializePolls()
 
@@ -188,17 +188,17 @@
 
 ###### private void RefreshPanel()
 
-###### protected static string GetUnlockText([UnlockManager.Feature](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager.Feature) feature)
+###### protected static string GetUnlockText([Feature](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager.Feature) feature)
 
 ###### private void OnEnable()
 
 ###### private void OnDisable()
 
-###### private void OnLevelLoaded([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### private void OnLevelLoaded([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### private void OnLevelUnloaded()
 
-###### public void SetParentButton([ColossalFramework.UI.UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) button)
+###### public void SetParentButton([UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) button)
 
 ###### void Show(int tabIndex)
 
@@ -214,9 +214,9 @@
 
 ###### private void <Hide>m__76()
 
-###### private System.Collections.IEnumerator TakeLoanSim(int index, int amount, int interest, int length)
+###### private IEnumerator TakeLoanSim(int index, int amount, int interest, int length)
 
-###### private System.Collections.IEnumerator PayLoanNow(int index)
+###### private IEnumerator PayLoanNow(int index)
 
 ###### private void TakeLoan(int id)
 
@@ -236,31 +236,31 @@
 
 ###### private void PopulateTaxesTab()
 
-###### private float GetTaxRate([ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [ItemClass.Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level)
+###### private float GetTaxRate([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level)
 
-###### private void SetTaxRate([ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [ItemClass.Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level, float budget)
+###### private void SetTaxRate([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level, float budget)
 
-###### private [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) AddEntry([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) container, int i, string name, string localizedName, string spriteName, bool isUnlocked)
+###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) AddEntry([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) container, int i, string name, string localizedName, string spriteName, bool isUnlocked)
 
 ###### private void PopulateBudgetTab()
 
-###### private float GetBudget([ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService)
+###### private float GetBudget([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService)
 
-###### private void SetBudget([ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, float budget)
+###### private void SetBudget([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, float budget)
 
-###### private void OnTooltipResidentialTotal([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### private void OnTooltipResidentialTotal([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
-###### private void OnTooltipResidentialLow([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### private void OnTooltipResidentialLow([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
-###### private void OnTooltipResidentialHigh([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### private void OnTooltipResidentialHigh([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
-###### private void OnTooltipPublicTransportIncome([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### private void OnTooltipPublicTransportIncome([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
-###### private void OnTooltipPublicTransportExpenses([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### private void OnTooltipPublicTransportExpenses([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
-###### private void OnTooltipCommercialTotal([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### private void OnTooltipCommercialTotal([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
-###### private void OnTooltipCommercialHigh([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### private void OnTooltipCommercialHigh([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
-###### private void OnTooltipCommercialLow([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### private void OnTooltipCommercialLow([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 

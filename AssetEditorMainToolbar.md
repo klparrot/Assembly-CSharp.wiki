@@ -17,5 +17,5 @@
 
 ###### private void RefreshForPropping()
 
-###### private void AddMainToolbarProps([ColossalFramework.UI.UITabstrip](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITabstrip) strip)
+###### private void AddMainToolbarProps([UITabstrip](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITabstrip) strip)
 

@@ -2,7 +2,7 @@
 **Base Class**: [AsyncTaskBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTaskBase)  
 
 ## Fields
-###### private ColossalFramework.Threading.Task[] m_Tasks
+###### private Task[] m_Tasks
 
 ## Properties
 ###### public bool completedOrFailed { get; }

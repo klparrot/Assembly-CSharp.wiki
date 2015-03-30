@@ -1,5 +1,5 @@
-# [NetTypeGuide.NetTypeActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTypeGuide.NetTypeActivationInfo)
-**Base Class**: [GuideTriggerBase.ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
+# [NetTypeActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTypeGuide.NetTypeActivationInfo)
+**Base Class**: [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
 
 ## Fields
 ###### protected [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) m_netInfo

@@ -4,7 +4,7 @@
 ## Fields
 ###### private string m_Path
 
-###### public [ColossalFramework.CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_cursor
+###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_cursor
 
 ###### private bool[] m_UICache
 
@@ -22,7 +22,7 @@
 
 ###### protected void OnToolGUI()
 
-###### private System.Collections.IEnumerator Snapshot(int width, int height)
+###### private IEnumerator Snapshot(int width, int height)
 
 ###### protected void OnEnable()
 

@@ -1,10 +1,10 @@
-# [NotificationManager.BufferedItem](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager.BufferedItem)
-**Base Class**: System.ValueType  
+# [BufferedItem](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager.BufferedItem)
+**Base Class**: ValueType  
 
 ## Fields
-###### public [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_position
+###### public Vector4 m_position
 
-###### public [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_params
+###### public Vector4 m_params
 
 ###### public float m_distanceSqr
 

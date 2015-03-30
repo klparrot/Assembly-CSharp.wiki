@@ -1,13 +1,13 @@
 # [PackageHelper](https://github.com/cities-skylines/Assembly-CSharp/wiki/PackageHelper)
 
 ## Methods
-###### public static bool CustomSerialize([ColossalFramework.Packaging.Package](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package) p, object o, [ColossalFramework.Packaging.PackageWriter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.PackageWriter) w)
+###### public static bool CustomSerialize([Package](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package) p, object o, [PackageWriter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.PackageWriter) w)
 
-###### public static object CustomDeserialize([ColossalFramework.Packaging.Package](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package) p, System.Type t, [ColossalFramework.Packaging.PackageReader](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.PackageReader) r)
+###### public static object CustomDeserialize([Package](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package) p, Type t, [PackageReader](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.PackageReader) r)
 
 ###### public static int UnknownTypeHandler(string type)
 
-###### public static string ResolveLegacyMemberHandler(System.Type type, string name)
+###### public static string ResolveLegacyMemberHandler(Type type, string name)
 
 ###### public static string ResolveLegacyTypeHandler(string type)
 

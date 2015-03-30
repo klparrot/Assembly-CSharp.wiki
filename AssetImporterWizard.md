@@ -8,9 +8,9 @@
 
 ###### protected [AssetImporterAssetImport](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetImporterAssetImport) m_AssetImportPanel
 
-###### private System.Collections.Generic.List<int> m_LastActiveIndexes
+###### private List\<int\> m_LastActiveIndexes
 
-###### private [ColossalFramework.UI.UITabContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITabContainer) m_WizardContainer
+###### private [UITabContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITabContainer) m_WizardContainer
 
 ## Properties
 ###### public [AssetImporterAssetType](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetImporterAssetType) assetTypePanel { get; }
@@ -34,11 +34,11 @@
 
 ###### private void Start()
 
-###### private void OnVisibilityChanged([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
+###### private void OnVisibilityChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
 
-###### private void OnResolutionChanged([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) previousResolution, [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) currentResolution)
+###### private void OnResolutionChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, Vector2 previousResolution, Vector2 currentResolution)
 
-###### private void OnKeyDown([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
+###### private void OnKeyDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
 
 ###### public void OnClose()
 

@@ -19,21 +19,21 @@
 ###### private uint m_startFrame
 
 ## Methods
-###### public void GetLocalizedProgressImpl(int targetCount, ref [MilestoneInfo.ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) totalProgress, FastList<[MilestoneInfo.ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo)> subProgress)
+###### public void GetLocalizedProgressImpl(int targetCount, ref [ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) totalProgress, FastList\<[ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo)\> subProgress)
 
-###### private void GetPassedProgressInfo(ref [MilestoneInfo.ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) info)
+###### private void GetPassedProgressInfo(ref [ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) info)
 
-###### private void GetCustomProgressInfo(ref [MilestoneInfo.ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) info)
+###### private void GetCustomProgressInfo(ref [ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) info)
 
-###### private void GetTimeProgressInfo(ref [MilestoneInfo.ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) info)
+###### private void GetTimeProgressInfo(ref [ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) info)
 
 ###### public int GetComparisonValue()
 
-###### public [MilestoneInfo.Data](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.Data) GetData()
+###### public [Data](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.Data) GetData()
 
-###### public void SetData([MilestoneInfo.Data](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.Data) data)
+###### public void SetData([Data](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.Data) data)
 
-###### public [MilestoneInfo.Data](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.Data) CheckPassed(bool forceUnlock, bool forceRelock)
+###### public [Data](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.Data) CheckPassed(bool forceUnlock, bool forceRelock)
 
 ###### public void ResetImpl(int maxPassCount, bool directReference, bool onlyUnwritten)
 

@@ -2,17 +2,17 @@
 **Base Class**: [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)  
 
 ## Fields
-###### public [ColossalFramework.CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_placementCursor
+###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_placementCursor
 
-###### public [ColossalFramework.CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_upgradeCursor
+###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_upgradeCursor
 
 ###### public [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass) m_class
 
 ###### public [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_UnlockMilestone
 
-###### public [ItemClass.Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
+###### public [Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
 
-###### public [ItemClass.Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
+###### public [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
 
 ###### public [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass) m_connectionClass
 
@@ -86,13 +86,13 @@
 
 ###### public bool m_canDisable
 
-###### public [Vehicle.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Flags) m_setVehicleFlags
+###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Flags) m_setVehicleFlags
 
-###### public NetInfo.Lane[] m_lanes
+###### public Lane[] m_lanes
 
-###### public NetInfo.Segment[] m_segments
+###### public Segment[] m_segments
 
-###### public NetInfo.Node[] m_nodes
+###### public Node[] m_nodes
 
 ###### public int[] m_sortedLanes
 
@@ -124,14 +124,14 @@
 
 ###### public float m_maxPropDistance
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color
+###### public Color m_color
 
-###### private static [UnityEngine.MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) m_materialPropertyBlock
+###### private static MaterialPropertyBlock m_materialPropertyBlock
 
-###### private static [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_propDecalSceneMaterial
+###### private static Material m_propDecalSceneMaterial
 
 ## Methods
-###### public static [NetInfo.Direction](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Direction) InvertDirection([NetInfo.Direction](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Direction) direction)
+###### public static [Direction](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Direction) InvertDirection([Direction](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Direction) direction)
 
 ###### public float GetMinNodeDistance()
 
@@ -151,19 +151,19 @@
 
 ###### protected void LateUpdate()
 
-###### private bool InitSegmentInfo([NetInfo.Segment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment) info, ref bool requireSurfaceMaps)
+###### private bool InitSegmentInfo([Segment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment) info, ref bool requireSurfaceMaps)
 
-###### private static void DestroySegmentInfo([NetInfo.Segment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment) info)
+###### private static void DestroySegmentInfo([Segment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment) info)
 
-###### private bool InitNodeInfo([NetInfo.Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) info, ref bool requireSurfaceMaps, ref bool requireSegmentRenderers, ref bool requireDirectRenderers)
+###### private bool InitNodeInfo([Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) info, ref bool requireSurfaceMaps, ref bool requireSegmentRenderers, ref bool requireDirectRenderers)
 
-###### private static void DestroyNodeInfo([NetInfo.Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) info)
+###### private static void DestroyNodeInfo([Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) info)
 
-###### public static void InitMeshData([NetInfo.Segment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment) info, [UnityEngine.Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) rgbAtlas, [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) xysAtlas, [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) aprAtlas)
+###### public static void InitMeshData([Segment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment) info, Rect atlasRect, Texture2D rgbAtlas, Texture2D xysAtlas, Texture2D aprAtlas)
 
-###### public static void InitMeshData([NetInfo.Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) info, [UnityEngine.Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) rgbAtlas, [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) xysAtlas, [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) aprAtlas)
+###### public static void InitMeshData([Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) info, Rect atlasRect, Texture2D rgbAtlas, Texture2D xysAtlas, Texture2D aprAtlas)
 
-###### private static [RenderGroup.MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) GenerateCombinedLodMesh([UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) srcMesh, [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) destMesh, [UnityEngine.Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, bool preserveUVs, bool generateTangents)
+###### private static [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) GenerateCombinedLodMesh(Mesh srcMesh, Mesh destMesh, Rect atlasRect, bool preserveUVs, bool generateTangents)
 
 ###### public string GetLocalizedTitle()
 
@@ -175,9 +175,9 @@
 
 ###### public [PrefabAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabAI) GetAI()
 
-###### public [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
+###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
 
-###### public [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
+###### public [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
 
 ###### public [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) GetUnlockMilestone()
 

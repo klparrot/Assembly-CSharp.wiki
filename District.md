@@ -1,36 +1,36 @@
 # [District](https://github.com/cities-skylines/Assembly-CSharp/wiki/District)
-**Base Class**: System.ValueType  
+**Base Class**: ValueType  
 
 ## Fields
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_nameLocation
+###### public Vector3 m_nameLocation
 
-###### public [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_nameSize
+###### public Vector2 m_nameSize
 
 ###### public ulong m_randomSeed
 
 ###### public uint m_totalAlpha
 
-###### public [District.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/District.Flags) m_flags
+###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/District.Flags) m_flags
 
-###### public [DistrictPolicies.Industry](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Industry) m_industryPolicies
+###### public [Industry](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Industry) m_industryPolicies
 
-###### public [DistrictPolicies.Industry](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Industry) m_industryPoliciesEffect
+###### public [Industry](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Industry) m_industryPoliciesEffect
 
-###### public [DistrictPolicies.Services](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Services) m_servicePolicies
+###### public [Services](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Services) m_servicePolicies
 
-###### public [DistrictPolicies.Services](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Services) m_servicePoliciesEffect
+###### public [Services](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Services) m_servicePoliciesEffect
 
-###### public [DistrictPolicies.Taxation](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Taxation) m_taxationPolicies
+###### public [Taxation](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Taxation) m_taxationPolicies
 
-###### public [DistrictPolicies.Taxation](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Taxation) m_taxationPoliciesEffect
+###### public [Taxation](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Taxation) m_taxationPoliciesEffect
 
-###### public [DistrictPolicies.CityPlanning](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.CityPlanning) m_cityPlanningPolicies
+###### public [CityPlanning](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.CityPlanning) m_cityPlanningPolicies
 
-###### public [DistrictPolicies.CityPlanning](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.CityPlanning) m_cityPlanningPoliciesEffect
+###### public [CityPlanning](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.CityPlanning) m_cityPlanningPoliciesEffect
 
-###### public [DistrictPolicies.Special](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Special) m_specialPolicies
+###### public [Special](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Special) m_specialPolicies
 
-###### public [DistrictPolicies.Special](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Special) m_specialPoliciesEffect
+###### public [Special](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Special) m_specialPoliciesEffect
 
 ###### public [DistrictPopulationData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPopulationData) m_populationData
 
@@ -109,27 +109,27 @@
 ###### public byte m_finalCrimeRate
 
 ## Methods
-###### public bool IsPolicySet([DistrictPolicies.Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
+###### public bool IsPolicySet([Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
 
-###### public void SetPolicy([DistrictPolicies.Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
+###### public void SetPolicy([Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
 
-###### public void UnsetPolicy([DistrictPolicies.Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
+###### public void UnsetPolicy([Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
 
 ###### public void SimulationStep(byte districtID)
 
 ###### private void AddDistrictData(ref [District](https://github.com/cities-skylines/Assembly-CSharp/wiki/District) source, bool lastFrame)
 
-###### public void AddPlayerData(ref [Citizen.BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int visitCount, int aliveVisitCount, int emptyVisitCount, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution)
+###### public void AddPlayerData(ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int visitCount, int aliveVisitCount, int emptyVisitCount, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution)
 
 ###### public void AddGroundData(int landvalue, int pollution, int coverage)
 
-###### public void AddResidentialData(ref [Citizen.BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int citizenCount, int health, int happiness, int crimeRate, int homeCount, int aliveHomeCount, int emptyHomeCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution)
+###### public void AddResidentialData(ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int citizenCount, int health, int happiness, int crimeRate, int homeCount, int aliveHomeCount, int emptyHomeCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution)
 
-###### public void AddCommercialData(ref [Citizen.BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int health, int happiness, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int visitCount, int aliveVisitCount, int emptyVisitCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution, int import, int export)
+###### public void AddCommercialData(ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int health, int happiness, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int visitCount, int aliveVisitCount, int emptyVisitCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution, int import, int export)
 
-###### public void AddIndustrialData(ref [Citizen.BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int health, int happiness, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution, int import, int export)
+###### public void AddIndustrialData(ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int health, int happiness, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution, int import, int export)
 
-###### public void AddOfficeData(ref [Citizen.BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int health, int happiness, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution)
+###### public void AddOfficeData(ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int health, int happiness, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution)
 
 ###### public int GetElectricityCapacity()
 
@@ -219,5 +219,5 @@
 
 ###### public int CalculateOfficeDemandOffset()
 
-###### private void AddTaxEffect([ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [ItemClass.Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level, int limit, byte count, ref int result, ref int divider)
+###### private void AddTaxEffect([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level, int limit, byte count, ref int result, ref int divider)
 

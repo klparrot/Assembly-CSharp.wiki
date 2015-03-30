@@ -1,18 +1,18 @@
 # [ElectricityManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager)
-**Base Class**: SimulationManagerBase<[ElectricityManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager), [ElectricityProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityProperties)>  
+**Base Class**: SimulationManagerBase\<[ElectricityManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager), [ElectricityProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
-###### private ElectricityManager.Cell[] m_electricityGrid
+###### private Cell[] m_electricityGrid
 
-###### private ElectricityManager.PulseGroup[] m_pulseGroups
+###### private PulseGroup[] m_pulseGroups
 
-###### private ElectricityManager.PulseUnit[] m_pulseUnits
+###### private PulseUnit[] m_pulseUnits
 
 ###### private ushort[] m_nodeGroups
 
-###### private [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_electricityTexture
+###### private Texture2D m_electricityTexture
 
 ###### private int m_pulseGroupCount
 
@@ -56,27 +56,27 @@
 
 ###### private void UpdateElectricityMapping()
 
-###### protected void EndRenderingImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void EndRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### private void UpdateTexture()
 
 ###### public void AreaModified(int minX, int minZ, int maxX, int maxZ)
 
-###### public int TryDumpElectricity([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, int rate, int max)
+###### public int TryDumpElectricity(Vector3 pos, int rate, int max)
 
 ###### private int TryDumpElectricity(int x, int z, int rate, int max)
 
-###### public int TryFetchElectricity([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, int rate, int max)
+###### public int TryFetchElectricity(Vector3 pos, int rate, int max)
 
-###### public void CheckElectricity([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, out bool electricity)
+###### public void CheckElectricity(Vector3 pos, out bool electricity)
 
-###### public bool CheckConductivity([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos)
+###### public bool CheckConductivity(Vector3 pos)
 
 ###### private ushort GetRootGroup(ushort group)
 
 ###### private void MergeGroups(ushort root, ushort merged)
 
-###### private void ConductToCell(ref [ElectricityManager.Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.Cell) cell, ushort group, int x, int z, int limit)
+###### private void ConductToCell(ref [Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.Cell) cell, ushort group, int x, int z, int limit)
 
 ###### private void ConductToCells(ushort group, float worldX, float worldZ)
 
@@ -90,9 +90,9 @@
 
 ###### public void UpdateGrid(float minX, float minZ, float maxX, float maxZ)
 
-###### public void GetData(FastList<[ColossalFramework.IO.IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)> data)
+###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
-###### public void UpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### string ISimulationManager.GetName()
 
@@ -104,13 +104,13 @@
 
 ###### [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
 
-###### void IRenderableManager.BeginRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.BeginOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.UndergroundOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

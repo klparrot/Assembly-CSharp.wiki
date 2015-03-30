@@ -1,5 +1,5 @@
 # [RenderManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager)
-**Base Class**: SimulationManagerBase<[RenderManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager), [RenderProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderProperties)>  
+**Base Class**: SimulationManagerBase\<[RenderManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager), [RenderProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
@@ -8,7 +8,7 @@
 
 ###### public bool m_groupsUpdated1
 
-###### public RenderManager.Instance[] m_instances
+###### public Instance[] m_instances
 
 ###### public ushort[] m_indices
 
@@ -16,19 +16,19 @@
 
 ###### public MegaRenderGroup[] m_megaGroups
 
-###### public FastList<[RenderGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup)> m_renderedGroups
+###### public FastList\<[RenderGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup)\> m_renderedGroups
 
-###### public [UnityEngine.Material[]](http://docs.unity3d.com/ScriptReference/Material.html) m_groupLayerMaterials
+###### public Material[] m_groupLayerMaterials
 
 ###### public bool m_outOfInstances
 
-###### public [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_objectColorMap
+###### public Texture2D m_objectColorMap
 
-###### public [UnityEngine.Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_lightPoolRoot
+###### public Transform m_lightPoolRoot
 
 ###### public [LightSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightSource) m_lightPool
 
-###### public System.Collections.Generic.Dictionary<[InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID), [LightSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightSource)> m_tempLights
+###### public Dictionary\<[InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID), [LightSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightSource)\> m_tempLights
 
 ###### public int m_lightSourcesCreated
 
@@ -48,13 +48,13 @@
 
 ###### private float m_cameraHeight
 
-###### private [UnityEngine.Camera](http://docs.unity3d.com/ScriptReference/Camera.html) m_mainCamera
+###### private Camera m_mainCamera
 
-###### private [UnityEngine.Camera](http://docs.unity3d.com/ScriptReference/Camera.html) m_undergroundCamera
+###### private Camera m_undergroundCamera
 
-###### private [RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) m_cameraInfo
+###### private [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) m_cameraInfo
 
-###### private FastList<[LightData](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightData)> m_lightEvents
+###### private FastList\<[LightData](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightData)\> m_lightEvents
 
 ###### private [OverlayEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/OverlayEffect) m_overlay
 
@@ -62,9 +62,9 @@
 
 ###### public static int OBJECT_COLORMAP_HEIGHT
 
-###### public static [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) DefaultColorLocation
+###### public static Vector4 DefaultColorLocation
 
-###### private static FastList<[IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)> m_renderables
+###### private static FastList\<[IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)\> m_renderables
 
 ###### private static int m_levelOfDetail
 
@@ -87,7 +87,7 @@
 ## Properties
 ###### public [OverlayEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/OverlayEffect) OverlayEffect { get; }
 
-###### public [RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) CurrentCameraInfo { get; }
+###### public [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) CurrentCameraInfo { get; }
 
 ###### public float RequiredAspect { get; set; }
 
@@ -124,19 +124,19 @@
 
 ###### public void ReleaseLightSource([LightSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightSource) source)
 
-###### private static [UnityEngine.Transform](http://docs.unity3d.com/ScriptReference/Transform.html) GetLightPoolRoot()
+###### private static Transform GetLightPoolRoot()
 
-###### private System.Collections.IEnumerator UpdateRenderGroup(int index)
+###### private IEnumerator UpdateRenderGroup(int index)
 
 ###### private void LateUpdate()
 
 ###### public void UpdateCameraInfo()
 
-###### protected void EndRenderingImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void EndRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public static void Managers_RenderOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public static void Managers_RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public static void Managers_UndergroundOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public static void Managers_UndergroundOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### public static void Managers_InitRenderData()
 
@@ -158,15 +158,15 @@
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### public void UpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void LateUpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void LateUpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public static bool Managers_CalculateGroupData(int groupX, int groupZ, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [RenderGroup.VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
+###### public static bool Managers_CalculateGroupData(int groupX, int groupZ, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
 
-###### public static void Managers_PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) groupPosition, [RenderGroup.MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
+###### public static void Managers_PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, Vector3 groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref Vector3 min, ref Vector3 max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
 
-###### public static [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) GetColorLocation(uint instanceHolder)
+###### public static Vector4 GetColorLocation(uint instanceHolder)
 
 ###### public static void GetColorLocation(uint instanceHolder, out int x, out int y)
 
@@ -180,13 +180,13 @@
 
 ###### [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
 
-###### void IRenderableManager.BeginRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.BeginOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.UndergroundOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

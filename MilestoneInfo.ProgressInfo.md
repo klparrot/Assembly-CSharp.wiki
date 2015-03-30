@@ -1,5 +1,5 @@
-# [MilestoneInfo.ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo)
-**Base Class**: System.ValueType  
+# [ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public bool m_passed
@@ -14,5 +14,5 @@
 
 ###### public string m_progress
 
-###### public FastList<[PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)> m_prefabs
+###### public FastList\<[PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)\> m_prefabs
 

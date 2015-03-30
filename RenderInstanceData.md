@@ -1,12 +1,12 @@
 # [RenderInstanceData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderInstanceData)
-**Base Class**: System.ValueType  
+**Base Class**: ValueType  
 
 ## Fields
-###### public [UnityEngine.Matrix4x4](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) m_dataMatrix2
+###### public Matrix4x4 m_dataMatrix2
 
-###### public [UnityEngine.Matrix4x4](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) m_dataMatrix3
+###### public Matrix4x4 m_dataMatrix3
 
-###### public [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_dataVector4
+###### public Vector4 m_dataVector4
 
 ###### public ushort m_dataUShort0
 

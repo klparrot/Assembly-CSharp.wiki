@@ -1,12 +1,12 @@
 # [PrefabPool](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabPool)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
 ###### public [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) m_prefabInfo
 
-###### public System.Collections.Generic.Dictionary<[InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID), [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)> m_buffer
+###### public Dictionary\<[InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID), [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)\> m_buffer
 
-###### public FastList<[PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)> m_freeInstances
+###### public FastList\<[PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)\> m_freeInstances
 
 ###### public int m_targetCount
 

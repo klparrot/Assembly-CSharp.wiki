@@ -29,9 +29,9 @@
 ###### private static string[] m_buildingTypeStrings
 
 ## Methods
-###### public void GetLocalizedProgressImpl(int targetCount, ref [MilestoneInfo.ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) totalProgress, FastList<[MilestoneInfo.ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo)> subProgress)
+###### public void GetLocalizedProgressImpl(int targetCount, ref [ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) totalProgress, FastList\<[ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo)\> subProgress)
 
-###### private void GetProgressInfo(ref [MilestoneInfo.ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) info)
+###### private void GetProgressInfo(ref [ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) info)
 
 ###### private void ModifyValueName(ref string name, [StatisticType](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticType) type, int arrayIndex)
 
@@ -39,7 +39,7 @@
 
 ###### private void ModifyValue(ref float value)
 
-###### public [MilestoneInfo.Data](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.Data) CheckPassed(bool forceUnlock, bool forceRelock)
+###### public [Data](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.Data) CheckPassed(bool forceUnlock, bool forceRelock)
 
 ###### public float GetProgress()
 

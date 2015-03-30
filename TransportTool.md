@@ -4,15 +4,15 @@
 ## Fields
 ###### public [TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) m_prefab
 
-###### private [TransportTool.Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportTool.Mode) m_mode
+###### private [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportTool.Mode) m_mode
 
 ###### private ushort m_line
 
-###### private [UnityEngine.Ray](http://docs.unity3d.com/ScriptReference/Ray.html) m_mouseRay
+###### private Ray m_mouseRay
 
 ###### private float m_mouseRayLength
 
-###### private [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_hitPosition
+###### private Vector3 m_hitPosition
 
 ###### private bool m_fixedPlatform
 
@@ -24,15 +24,15 @@
 
 ###### private int m_lastAddIndex
 
-###### private [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lastMovePos
+###### private Vector3 m_lastMovePos
 
-###### private [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lastAddPos
+###### private Vector3 m_lastAddPos
 
 ###### private int m_hoverStopIndex
 
 ###### private int m_hoverSegmentIndex
 
-###### private [ToolBase.ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) m_errors
+###### private [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) m_errors
 
 ## Methods
 ###### protected void Awake()
@@ -45,39 +45,39 @@
 
 ###### protected void OnDisable()
 
-###### public void RenderOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### private static void RenderOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort line, int stopIndex, int segmentIndex, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
+###### private static void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort line, int stopIndex, int segmentIndex, Vector3 position)
 
 ###### protected void OnToolUpdate()
 
 ###### protected void OnToolLateUpdate()
 
-###### private System.Collections.IEnumerator NewLine()
+###### private IEnumerator NewLine()
 
-###### private System.Collections.IEnumerator RemoveStop()
+###### private IEnumerator RemoveStop()
 
-###### private System.Collections.IEnumerator AddStop()
+###### private IEnumerator AddStop()
 
-###### private System.Collections.Generic.IEnumerator<bool> MoveStop(bool applyChanges)
+###### private IEnumerator\<bool\> MoveStop(bool applyChanges)
 
-###### private System.Collections.IEnumerator CancelPrevStop()
+###### private IEnumerator CancelPrevStop()
 
-###### private System.Collections.IEnumerator CancelMoveStop()
+###### private IEnumerator CancelMoveStop()
 
-###### private System.Collections.IEnumerator DisableTool()
+###### private IEnumerator DisableTool()
 
 ###### public void SimulationStep()
 
-###### private bool CanMoveStop([TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) info, ushort sourceLine, int moveIndex, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) movePos)
+###### private bool CanMoveStop([TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) info, ushort sourceLine, int moveIndex, Vector3 movePos)
 
-###### private bool CanAddStop([TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) info, ushort sourceLine, int addIndex, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) addPos)
+###### private bool CanAddStop([TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) info, ushort sourceLine, int addIndex, Vector3 addPos)
 
-###### private bool EnsureTempLine([TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) info, ushort sourceLine, int moveIndex, int addIndex, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) addPos, bool fixedPlatform)
+###### private bool EnsureTempLine([TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) info, ushort sourceLine, int moveIndex, int addIndex, Vector3 addPos, bool fixedPlatform)
 
 ###### private void SetEditLine(ushort line, bool forceRefresh)
 
-###### private bool GetStopPosition([TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) info, ushort segment, ushort building, ushort firstStop, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hitPos, out bool fixedPlatform)
+###### private bool GetStopPosition([TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) info, ushort segment, ushort building, ushort firstStop, ref Vector3 hitPos, out bool fixedPlatform)
 
-###### public [ToolBase.ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) GetErrors()
+###### public [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) GetErrors()
 

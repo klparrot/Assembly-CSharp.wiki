@@ -1,33 +1,33 @@
 # [ZoneProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneProperties)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
-###### public [UnityEngine.Shader](http://docs.unity3d.com/ScriptReference/Shader.html) m_zoneShader
+###### public Shader m_zoneShader
 
-###### public [UnityEngine.Color[]](http://docs.unity3d.com/ScriptReference/Color.html) m_zoneColors
+###### public Color[] m_zoneColors
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_fillColor
+###### public Color m_fillColor
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_edgeColor
+###### public Color m_edgeColor
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_edgeColorOccupied
+###### public Color m_edgeColorOccupied
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_fillColorInfo
+###### public Color m_fillColorInfo
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_edgeColorInfo
+###### public Color m_edgeColorInfo
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_edgeColorOccupiedInfo
+###### public Color m_edgeColorOccupiedInfo
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_unzoneColor
+###### public Color m_unzoneColor
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_activeColor
+###### public Color m_activeColor
 
 ###### public [EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo) m_fillEffect
 
 ## Methods
 ###### private void Awake()
 
-###### private System.Collections.IEnumerator InitializeProperties()
+###### private IEnumerator InitializeProperties()
 
 ###### private void InitializeShaderProperties()
 

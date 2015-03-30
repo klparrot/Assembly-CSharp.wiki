@@ -1,5 +1,5 @@
 # [TransportManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportManager)
-**Base Class**: SimulationManagerBase<[TransportManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportManager), [TransportProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportProperties)>  
+**Base Class**: SimulationManagerBase\<[TransportManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportManager), [TransportProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
@@ -8,15 +8,15 @@
 
 ###### public int m_infoCount
 
-###### public Array16<[TransportLine](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLine)> m_lines
+###### public Array16\<[TransportLine](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLine)\> m_lines
 
-###### public [UnityEngine.Mesh[]](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lineMeshes
+###### public Mesh[] m_lineMeshes
 
-###### public RenderGroup.MeshData[] m_lineMeshData
+###### public MeshData[] m_lineMeshData
 
-###### public TransportManager.LineSegment[][] m_lineSegments
+###### public LineSegment[][] m_lineSegments
 
-###### public ColossalFramework.Math.Bezier3[][] m_lineCurves
+###### public Bezier3[][] m_lineCurves
 
 ###### public ulong[] m_updatedLines
 
@@ -24,11 +24,11 @@
 
 ###### public int m_metroLayer
 
-###### public [UnityEngine.MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) m_materialBlock
+###### public MaterialPropertyBlock m_materialBlock
 
 ###### public int ID_Color
 
-###### public [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_patchMaterial
+###### public Material m_patchMaterial
 
 ###### public TransportPassengerData[] m_passengers
 
@@ -36,15 +36,15 @@
 
 ###### private bool m_linesVisible
 
-###### private [UnityEngine.Camera](http://docs.unity3d.com/ScriptReference/Camera.html) m_undergroundCamera
+###### private Camera m_undergroundCamera
 
 ###### private TransportPatch[] m_patches
 
 ###### private bool m_patchesDirty
 
-###### private static System.Action <>f__am$cache13
+###### private static Action <>f__am$cache13
 
-###### private static System.Action <>f__am$cache14
+###### private static Action <>f__am$cache14
 
 ###### public const int MAX_LINE_COUNT = 256
 
@@ -62,17 +62,17 @@
 
 ###### private void UpdateVisibility()
 
-###### protected void BeginOverlayImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void BeginOverlayImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### protected void UndergroundOverlayImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void UndergroundOverlayImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### private void RenderLines([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, int layerMask)
+###### private void RenderLines([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, int layerMask)
 
 ###### private void UpdateMesh(ushort lineID)
 
 ###### public bool CheckLimits()
 
-###### public bool CreateLine(out ushort lineID, ref [ColossalFramework.Math.Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) info, bool newNumber)
+###### public bool CreateLine(out ushort lineID, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) info, bool newNumber)
 
 ###### public void ReleaseLine(ushort lineID)
 
@@ -84,23 +84,23 @@
 
 ###### public void UpdateLine(ushort lineID)
 
-###### public bool RayCast([UnityEngine.Ray](http://docs.unity3d.com/ScriptReference/Ray.html) ray, float rayLength, out [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hit, out ushort lineIndex, out int stopIndex, out int segmentIndex)
+###### public bool RayCast(Ray ray, float rayLength, out Vector3 hit, out ushort lineIndex, out int stopIndex, out int segmentIndex)
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### public System.Collections.Generic.IEnumerator<bool> SetLineColor(ushort lineID, [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
+###### public IEnumerator\<bool\> SetLineColor(ushort lineID, Color color)
 
-###### public System.Collections.Generic.IEnumerator<bool> SetLineName(ushort lineID, string name)
+###### public IEnumerator\<bool\> SetLineName(ushort lineID, string name)
 
 ###### public void CheckAllMilestones()
 
-###### public void UpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void GetData(FastList<[ColossalFramework.IO.IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)> data)
+###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public string GetLineName(ushort lineID)
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) GetLineColor(ushort lineID)
+###### public Color GetLineColor(ushort lineID)
 
 ###### private string GenerateName(ushort lineID)
 
@@ -118,13 +118,13 @@
 
 ###### [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
 
-###### void IRenderableManager.BeginRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.BeginOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.UndergroundOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

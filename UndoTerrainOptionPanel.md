@@ -4,7 +4,7 @@
 ## Fields
 ###### private [TerrainTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool) m_TerrainTool
 
-###### private [ColossalFramework.UI.UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_ApplyButton
+###### private [UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_ApplyButton
 
 ## Methods
 ###### private void Awake()

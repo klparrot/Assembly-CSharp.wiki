@@ -2,9 +2,9 @@
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Properties
-###### public [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service { get; }
+###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service { get; }
 
-###### public [ColossalFramework.UI.UIVerticalAlignment](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIVerticalAlignment) buttonsAlignment { get; }
+###### public [UIVerticalAlignment](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIVerticalAlignment) buttonsAlignment { get; }
 
 ## Methods
 ###### protected void Start()
@@ -15,7 +15,7 @@
 
 ###### public void RefreshPanel()
 
-###### protected void OnButtonClicked([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp)
+###### protected void OnButtonClicked([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp)
 
-###### private void <Start>m__8B([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) sender, bool visible)
+###### private void <Start>m__8B([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) sender, bool visible)
 

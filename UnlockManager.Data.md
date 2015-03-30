@@ -1,39 +1,39 @@
-# [UnlockManager.Data](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager.Data)
-**Implements**: [ColossalFramework.IO.IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)  
+# [Data](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager.Data)
+**Implements**: [IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)  
 
 ## Fields
-###### private MilestoneInfo.Data[] m_progressionMilestones
+###### private Data[] m_progressionMilestones
 
-###### private MilestoneInfo.Data[] m_FeatureMilestones
+###### private Data[] m_FeatureMilestones
 
-###### private MilestoneInfo.Data[] m_AreaMilestones
+###### private Data[] m_AreaMilestones
 
-###### private MilestoneInfo.Data[] m_ZoneMilestones
+###### private Data[] m_ZoneMilestones
 
-###### private MilestoneInfo.Data[] m_ServiceMilestones
+###### private Data[] m_ServiceMilestones
 
-###### private MilestoneInfo.Data[] m_SubServiceMilestones
+###### private Data[] m_SubServiceMilestones
 
-###### private MilestoneInfo.Data[] m_PolicyTypeMilestones
+###### private Data[] m_PolicyTypeMilestones
 
-###### private MilestoneInfo.Data[] m_IndustryPolicyMilestones
+###### private Data[] m_IndustryPolicyMilestones
 
-###### private MilestoneInfo.Data[] m_ServicePolicyMilestones
+###### private Data[] m_ServicePolicyMilestones
 
-###### private MilestoneInfo.Data[] m_TaxationPolicyMilestones
+###### private Data[] m_TaxationPolicyMilestones
 
-###### private MilestoneInfo.Data[] m_CityPlanningPolicyMilestones
+###### private Data[] m_CityPlanningPolicyMilestones
 
-###### private MilestoneInfo.Data[] m_SpecialPolicyMilestones
+###### private Data[] m_SpecialPolicyMilestones
 
-###### private MilestoneInfo.Data[] m_InfoModeMilestones
+###### private Data[] m_InfoModeMilestones
 
-###### private MilestoneInfo.Data[] m_AchievementMilestones
+###### private Data[] m_AchievementMilestones
 
 ## Methods
-###### public void Serialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Serialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public void Deserialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Deserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public void AfterDeserialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void AfterDeserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 

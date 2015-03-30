@@ -1,10 +1,10 @@
 # [Bindings](https://github.com/cities-skylines/Assembly-CSharp/wiki/Bindings)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
-###### public [UnityEngine.Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_PausedColor
+###### public Color32 m_PausedColor
 
-###### public [UnityEngine.Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_PlayingColor
+###### public Color32 m_PlayingColor
 
 ###### private [UIPopulationWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIPopulationWrapper) m_Population
 
@@ -35,7 +35,7 @@
 
 ###### public bool isTimePaused { get; }
 
-###### public [UnityEngine.Color32](http://docs.unity3d.com/ScriptReference/Color32.html) timeColor { get; }
+###### public Color32 timeColor { get; }
 
 ###### public float timeOfDay { get; }
 

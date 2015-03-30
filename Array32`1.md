@@ -1,4 +1,4 @@
-# [Array32<T>](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array32`1)
+# [Array32\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array32`1)
 
 ## Fields
 ###### public uint m_size
@@ -12,11 +12,11 @@
 ## Methods
 ###### public bool CreateItem(out uint item)
 
-###### public bool CreateItem(out uint item, ref [ColossalFramework.Math.Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
+###### public bool CreateItem(out uint item, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
 
 ###### public uint NextFreeItem()
 
-###### public uint NextFreeItem(ref [ColossalFramework.Math.Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
+###### public uint NextFreeItem(ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
 
 ###### public void ReleaseItem(uint item)
 

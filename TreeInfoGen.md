@@ -1,10 +1,10 @@
 # [TreeInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfoGen)
-**Base Class**: [UnityEngine.ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html)  
+**Base Class**: ScriptableObject  
 
 ## Fields
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_center
+###### public Vector3 m_center
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_size
+###### public Vector3 m_size
 
 ###### public float m_triangleArea
 

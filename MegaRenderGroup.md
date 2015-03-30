@@ -13,11 +13,11 @@
 
 ###### public int m_groupMask
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_position
+###### public Vector3 m_position
 
-###### public [UnityEngine.Matrix4x4](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) m_matrix
+###### public Matrix4x4 m_matrix
 
-###### public [MegaRenderGroup.MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer) m_layers
+###### public [MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer) m_layers
 
 ## Methods
 ###### public void ReleaseGroup()
@@ -30,7 +30,7 @@
 
 ###### public void SetLayerDirty(int layerIndex)
 
-###### private void UpdateMesh([MegaRenderGroup.MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer) layer)
+###### private void UpdateMesh([MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer) layer)
 
-###### private void RenderMesh([MegaRenderGroup.MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer) layer)
+###### private void RenderMesh([MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer) layer)
 

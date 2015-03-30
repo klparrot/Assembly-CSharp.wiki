@@ -1,5 +1,5 @@
 # [LightRays01_anim](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightRays01_anim)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
 ###### public int lengthOfLineRenderer

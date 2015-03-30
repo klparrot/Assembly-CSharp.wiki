@@ -1,5 +1,5 @@
-# [WaterManager.Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.Node)
-**Base Class**: System.ValueType  
+# [Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.Node)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public ushort m_waterPulseGroup

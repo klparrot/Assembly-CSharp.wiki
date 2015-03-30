@@ -1,6 +1,6 @@
 # [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID)
-**Base Class**: System.ValueType  
-**Implements**: System.IEquatable<[InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID)>  
+**Base Class**: ValueType  
+**Implements**: IEquatable\<[InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID)\>  
 
 ## Fields
 ###### private uint m_id
@@ -73,9 +73,9 @@
 
 ###### public string ToString()
 
-###### public void Serialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Serialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public void Deserialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Deserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
 ###### public static bool op_Equality([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) x, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) y)
 

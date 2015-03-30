@@ -1,11 +1,11 @@
-# [EconomyPanel.IncomeExpensesPoll](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll)
+# [IncomeExpensesPoll](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll)
 
 ## Fields
-###### private [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) m_Service
+###### private [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) m_Service
 
-###### private [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) m_SubService
+###### private [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) m_SubService
 
-###### private [ItemClass.Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) m_Level
+###### private [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) m_Level
 
 ###### private long m_Income
 
@@ -21,9 +21,9 @@
 
 ###### private string m_ExpensesFieldName
 
-###### private [ColossalFramework.UI.UITextComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextComponent) m_IncomeField
+###### private [UITextComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextComponent) m_IncomeField
 
-###### private [ColossalFramework.UI.UITextComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextComponent) m_ExpensesField
+###### private [UITextComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextComponent) m_ExpensesField
 
 ## Properties
 ###### public string incomeString { get; }
@@ -35,7 +35,7 @@
 ###### public double expenses { get; }
 
 ## Methods
-###### public void Poll(string moneyFormat, System.Globalization.CultureInfo moneyLocale)
+###### public void Poll(string moneyFormat, CultureInfo moneyLocale)
 
-###### public void Update([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) root)
+###### public void Update([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) root)
 

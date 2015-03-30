@@ -1,5 +1,5 @@
 # [TerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager)
-**Base Class**: SimulationManagerBase<[TerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager), [TerrainProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainProperties)>  
+**Base Class**: SimulationManagerBase\<[TerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager), [TerrainProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
@@ -16,7 +16,7 @@
 
 ###### private ushort[] m_blockHeights2
 
-###### private TerrainManager.SurfaceCell[] m_rawSurface
+###### private SurfaceCell[] m_rawSurface
 
 ###### public int m_detailPatchCount
 
@@ -52,17 +52,17 @@
 
 ###### public TerrainPatch[] m_patches
 
-###### public TerrainModify.HeightModification[] m_tempHeights
+###### public HeightModification[] m_tempHeights
 
-###### public TerrainManager.SurfaceCell[] m_tempSurface
+###### public SurfaceCell[] m_tempSurface
 
-###### public TerrainModify.ZoneModification[] m_tempZones
+###### public ZoneModification[] m_tempZones
 
 ###### public ushort[] m_detailHeights
 
-###### public TerrainManager.SurfaceCell[] m_detailSurface
+###### public SurfaceCell[] m_detailSurface
 
-###### public TerrainManager.ZoneCell[] m_detailZones
+###### public ZoneCell[] m_detailZones
 
 ###### public short[] m_modifiedBlockMinX
 
@@ -96,17 +96,17 @@
 
 ###### public int ID_TerrainMapping
 
-###### public [UnityEngine.MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) m_materialBlock1
+###### public MaterialPropertyBlock m_materialBlock1
 
-###### public [UnityEngine.MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) m_materialBlock2
+###### public MaterialPropertyBlock m_materialBlock2
 
-###### public [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_terrainMaterial
+###### public Material m_terrainMaterial
 
-###### public [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_decorationMaterial
+###### public Material m_decorationMaterial
 
-###### public [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_waterMaterial
+###### public Material m_waterMaterial
 
-###### public [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_waterTransparentMaterial
+###### public Material m_waterTransparentMaterial
 
 ###### public int m_terrainLayer
 
@@ -116,7 +116,7 @@
 
 ###### public [TerrainWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainWrapper) m_TerrainWrapper
 
-###### private static FastList<[ITerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ITerrainManager)> m_managers
+###### private static FastList\<[ITerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ITerrainManager)\> m_managers
 
 ###### public const float RAW_CELL_SIZE = 16
 
@@ -155,7 +155,7 @@
 
 ###### public ushort[] BlockHeightTargets { get; }
 
-###### public TerrainManager.SurfaceCell[] RawSurface { get; }
+###### public SurfaceCell[] RawSurface { get; }
 
 ###### public [WaterSimulation](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation) WaterSimulation { get; }
 
@@ -178,39 +178,39 @@
 
 ###### public void DestroyProperties([TerrainProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainProperties) properties)
 
-###### private System.Collections.IEnumerator UpdateTerrainPatch(int index)
+###### private IEnumerator UpdateTerrainPatch(int index)
 
-###### protected void EndRenderingImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void EndRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### protected void BeginRenderingImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void BeginRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### protected void BeginOverlayImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void BeginOverlayImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public void GetSurfaceMapping([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, out [UnityEngine.Texture](http://docs.unity3d.com/ScriptReference/Texture.html) _SurfaceTexA, out [UnityEngine.Texture](http://docs.unity3d.com/ScriptReference/Texture.html) _SurfaceTexB, out [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) _SurfaceMapping)
+###### public void GetSurfaceMapping(Vector3 worldPos, out Texture _SurfaceTexA, out Texture _SurfaceTexB, out Vector4 _SurfaceMapping)
 
-###### public void GetHeightMapping([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, out [UnityEngine.Texture](http://docs.unity3d.com/ScriptReference/Texture.html) _HeightMap, out [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) _HeightMapping, out [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) _SurfaceMapping)
+###### public void GetHeightMapping(Vector3 worldPos, out Texture _HeightMap, out Vector4 _HeightMapping, out Vector4 _SurfaceMapping)
 
 ###### public float GetUnlockableTerrainFlatness()
 
 ###### public float GetTileFlatness(int x, int z)
 
-###### public [TerrainManager.ZoneCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.ZoneCell) GetZoneCell(int x, int z)
+###### public [ZoneCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.ZoneCell) GetZoneCell(int x, int z)
 
-###### public [TerrainManager.SurfaceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell) GetSurfaceCell(int x, int z)
+###### public [SurfaceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell) GetSurfaceCell(int x, int z)
 
-###### public void SetTerrainMaterialProperties([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, [UnityEngine.MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) materialBlock)
+###### public void SetTerrainMaterialProperties(Vector3 worldPos, MaterialPropertyBlock materialBlock)
 
-###### public void SetWaterMaterialProperties([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, [UnityEngine.MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) materialBlock)
+###### public void SetWaterMaterialProperties(Vector3 worldPos, MaterialPropertyBlock materialBlock)
 
-###### public void SetWaterMaterialProperties([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) material)
+###### public void SetWaterMaterialProperties(Vector3 worldPos, Material material)
 
-###### public float CalculateWaterProximity([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius, out float velocity)
+###### public float CalculateWaterProximity(Vector3 position, float radius, out float velocity)
 
 ###### public bool SetDetailedPatch(int x, int z)
 
-###### public bool HasDetailMapping([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
+###### public bool HasDetailMapping(Vector3 worldPos)
 
-###### public void SetHeightMap([UnityEngine.Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) map, int scale)
+###### public void SetHeightMap(Color32[] map, int scale)
 
 ###### public void SetHeightMap8(byte[] map, int scale)
 
@@ -220,27 +220,27 @@
 
 ###### public void SetRawHeightMap(byte[] map)
 
-###### public bool RayCast([ColossalFramework.Math.Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, out [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hit)
+###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, out Vector3 hit)
 
-###### private bool RayCastEdge([ColossalFramework.Math.Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, out [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hit)
+###### private bool RayCastEdge([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, out Vector3 hit)
 
 ###### public void CalculateAreaHeight(float minX, float minZ, float maxX, float maxZ, out int min, out int avg, out int max)
 
-###### public float SampleRawHeightSmooth([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
+###### public float SampleRawHeightSmooth(Vector3 worldPos)
 
-###### public float SampleRawHeightSmoothWithWater([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, bool timeLerp, float waterOffset)
+###### public float SampleRawHeightSmoothWithWater(Vector3 worldPos, bool timeLerp, float waterOffset)
 
-###### public float SampleDetailHeight([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
+###### public float SampleDetailHeight(Vector3 worldPos)
 
-###### public float SampleDetailHeight([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, out float slopeX, out float slopeZ)
+###### public float SampleDetailHeight(Vector3 worldPos, out float slopeX, out float slopeZ)
 
-###### public [TerrainManager.SurfaceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell) SampleDetailSurface([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
+###### public [SurfaceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell) SampleDetailSurface(Vector3 worldPos)
 
 ###### public float SampleRawHeight(float x, float z)
 
 ###### public float SampleFinalHeight(float x, float z)
 
-###### public [TerrainManager.SurfaceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell) SampleRawSurface(float x, float z)
+###### public [SurfaceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell) SampleRawSurface(float x, float z)
 
 ###### public float SampleRawHeightSmooth(float x, float z)
 
@@ -248,21 +248,21 @@
 
 ###### public float GetSurfaceHeight(int x, int z, uint heightFrame, float time, float waterOffset)
 
-###### public float GetSurfaceHeight(int x, int z, WaterSimulation.Cell[] cells, float waterOffset)
+###### public float GetSurfaceHeight(int x, int z, Cell[] cells, float waterOffset)
 
-###### public bool HasWater([UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) position)
+###### public bool HasWater(Vector2 position)
 
-###### public float WaterLevel([UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) position)
+###### public float WaterLevel(Vector2 position)
 
-###### public bool HasWater([ColossalFramework.Math.Segment2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment2) segment, float radius)
+###### public bool HasWater([Segment2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment2) segment, float radius)
 
-###### public void CountWaterCoverage([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float maxDistance, out int waterCells, out int water, out int pollution)
+###### public void CountWaterCoverage(Vector3 position, float maxDistance, out int waterCells, out int water, out int pollution)
 
-###### public bool GetClosestWaterPos(ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float maxDistance)
+###### public bool GetClosestWaterPos(ref Vector3 position, float maxDistance)
 
-###### public bool GetShorePos([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) refPos, float maxDistance, out [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction, out float waterHeight)
+###### public bool GetShorePos(Vector3 refPos, float maxDistance, out Vector3 position, out Vector3 direction, out float waterHeight)
 
-###### public bool CalculateWaterFlow([ColossalFramework.Math.Segment2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment2) segment, float radius, out [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) flow)
+###### public bool CalculateWaterFlow([Segment2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment2) segment, float radius, out Vector3 position, out Vector3 flow)
 
 ###### public float SampleDetailHeight(float x, float z, out float slopeX, out float slopeZ)
 
@@ -272,7 +272,7 @@
 
 ###### public static float SmoothSample(float h1, float h2, float h3, float h4, float t)
 
-###### public [TerrainManager.SurfaceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell) SampleDetailSurface(float x, float z)
+###### public [SurfaceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell) SampleDetailSurface(float x, float z)
 
 ###### public static void Managers_TerrainUpdated([TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) heightArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) surfaceArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) zoneArea)
 
@@ -282,11 +282,11 @@
 
 ###### private void RefreshPatchFlatness()
 
-###### public void UpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void LateUpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void LateUpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void GetData(FastList<[ColossalFramework.IO.IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)> data)
+###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### string ISimulationManager.GetName()
 
@@ -298,13 +298,13 @@
 
 ###### [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
 
-###### void IRenderableManager.BeginRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.BeginOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.UndergroundOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

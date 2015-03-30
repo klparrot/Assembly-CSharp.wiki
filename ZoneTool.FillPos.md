@@ -1,5 +1,5 @@
-# [ZoneTool.FillPos](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTool.FillPos)
-**Base Class**: System.ValueType  
+# [FillPos](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTool.FillPos)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public byte m_x

@@ -10,5 +10,5 @@
 
 ###### public bool locationLess { get; }
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position { get; }
+###### public Vector3 position { get; }
 

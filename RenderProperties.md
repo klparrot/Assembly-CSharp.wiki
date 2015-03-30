@@ -1,30 +1,30 @@
 # [RenderProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderProperties)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
-###### public [UnityEngine.Cubemap](http://docs.unity3d.com/ScriptReference/Cubemap.html) m_cubemap
+###### public Cubemap m_cubemap
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_fogColor
+###### public Color m_fogColor
 
 ###### public float m_fogHeight
 
-###### public [UnityEngine.Shader[]](http://docs.unity3d.com/ScriptReference/Shader.html) m_groupLayerShaders
+###### public Shader[] m_groupLayerShaders
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_ambientLight
+###### public Color m_ambientLight
 
 ###### public float m_edgeFogDistance
 
 ###### public bool m_useVolumeFog
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_volumeFogColor
+###### public Color m_volumeFogColor
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_pollutionFogColor
+###### public Color m_pollutionFogColor
 
 ###### public float m_pollutionFogIntensity
 
 ###### public float m_pollutionFogIntensityWater
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_inscatteringColor
+###### public Color m_inscatteringColor
 
 ###### public float m_volumeFogDensity
 
@@ -32,7 +32,7 @@
 
 ###### public float m_volumeFogDistance
 
-###### public [UnityEngine.Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_sun
+###### public Transform m_sun
 
 ###### public float m_inscatteringExponent
 
@@ -42,12 +42,12 @@
 
 ###### public float m_inscatteringTransitionSoftness
 
-###### public [ColossalFramework.Texture3DWrapper](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Texture3DWrapper) m_ColorCorrectionLUT
+###### public [Texture3DWrapper](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Texture3DWrapper) m_ColorCorrectionLUT
 
 ## Methods
 ###### private void Awake()
 
-###### private System.Collections.IEnumerator InitializeProperties()
+###### private IEnumerator InitializeProperties()
 
 ###### private void InitializeShaderProperties()
 

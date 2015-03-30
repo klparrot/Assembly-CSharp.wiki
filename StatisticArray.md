@@ -1,6 +1,6 @@
 # [StatisticArray](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticArray)
 **Base Class**: [StatisticBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticBase)  
-**Implements**: [ColossalFramework.IO.IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)  
+**Implements**: [IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)  
 
 ## Fields
 ###### private StatisticBase[] m_array
@@ -24,11 +24,11 @@
 
 ###### public void Tick()
 
-###### public void Serialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Serialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public void Deserialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Deserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public void AfterDeserialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void AfterDeserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
 ###### public [StatisticBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticBase) Get(int index)
 
@@ -44,7 +44,7 @@
 
 ###### public float GetTotalFloat()
 
-###### public void GetValues(double[] buffer, out int count, out System.DateTime startTime, out System.DateTime endTime)
+###### public void GetValues(double[] buffer, out int count, out DateTime startTime, out DateTime endTime)
 
-###### public void AddValues(double[] buffer, ref int count, ref System.DateTime startTime, ref System.DateTime endTime)
+###### public void AddValues(double[] buffer, ref int count, ref DateTime startTime, ref DateTime endTime)
 

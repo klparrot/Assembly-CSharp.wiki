@@ -1,5 +1,5 @@
-# [DistrictManager.Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.Cell)
-**Base Class**: System.ValueType  
+# [Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.Cell)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public byte m_district1

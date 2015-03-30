@@ -1,5 +1,5 @@
-# [GenericGuide.GenericActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericGuide.GenericActivationInfo)
-**Base Class**: [GuideTriggerBase.ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
+# [GenericActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericGuide.GenericActivationInfo)
+**Base Class**: [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
 
 ## Methods
 ###### public string GetName()

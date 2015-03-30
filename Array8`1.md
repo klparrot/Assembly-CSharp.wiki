@@ -1,4 +1,4 @@
-# [Array8<T>](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array8`1)
+# [Array8\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array8`1)
 
 ## Fields
 ###### public uint m_size
@@ -12,7 +12,7 @@
 ## Methods
 ###### public bool CreateItem(out byte item)
 
-###### public bool CreateItem(out byte item, ref [ColossalFramework.Math.Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
+###### public bool CreateItem(out byte item, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
 
 ###### public byte NextFreeItem()
 

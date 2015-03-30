@@ -1,5 +1,5 @@
-# [TerrainManager.SurfaceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell)
-**Base Class**: System.ValueType  
+# [SurfaceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public byte m_clipped

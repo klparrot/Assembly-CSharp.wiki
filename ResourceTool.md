@@ -2,19 +2,19 @@
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields
-###### public [NaturalResourceManager.Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) m_resource
+###### public [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) m_resource
 
 ###### public float m_brushSize
 
 ###### public float m_strength
 
-###### public [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_brush
+###### public Texture2D m_brush
 
-###### public ColossalFramework.CursorInfo[] m_resourceCursors
+###### public CursorInfo[] m_resourceCursors
 
-###### private [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mousePosition
+###### private Vector3 m_mousePosition
 
-###### private [UnityEngine.Ray](http://docs.unity3d.com/ScriptReference/Ray.html) m_mouseRay
+###### private Ray m_mouseRay
 
 ###### private float m_mouseRayLength
 

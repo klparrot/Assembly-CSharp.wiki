@@ -2,61 +2,61 @@
 **Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields
-###### public [UnityEngine.AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_VolumeChangedSound
+###### public AudioClip m_VolumeChangedSound
 
-###### public [UnityEngine.GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_KeyMappingTemplate
+###### public GameObject m_KeyMappingTemplate
 
-###### public [UnityEngine.GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_SeparatorTemplate
+###### public GameObject m_SeparatorTemplate
 
-###### private System.Collections.Generic.List<float> m_SupportedAspectRatios
+###### private List\<float\> m_SupportedAspectRatios
 
-###### private System.Collections.Generic.List<[UnityEngine.Resolution](http://docs.unity3d.com/ScriptReference/Resolution.html)> m_SupportedResolutions
+###### private List\<Resolution\> m_SupportedResolutions
 
-###### private System.Collections.Generic.List<string> m_SupportedResolutionNames
+###### private List\<string\> m_SupportedResolutionNames
 
-###### private [ColossalFramework.UI.UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_ResolutionDropdown
+###### private [UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_ResolutionDropdown
 
-###### private [ColossalFramework.UI.UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_AspectRatioDropdown
+###### private [UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_AspectRatioDropdown
 
-###### private [ColossalFramework.UI.UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_FullscreenDropdown
+###### private [UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_FullscreenDropdown
 
-###### private [ColossalFramework.UI.UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_LanguagesDropdown
+###### private [UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_LanguagesDropdown
 
-###### private [ColossalFramework.UI.UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_ColorCorrectionDropdown
+###### private [UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_ColorCorrectionDropdown
 
 ###### private bool m_EnableAudio
 
-###### private [ColossalFramework.SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_ScreenWidth
+###### private [SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_ScreenWidth
 
-###### private [ColossalFramework.SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_ScreenHeight
+###### private [SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_ScreenHeight
 
-###### private [ColossalFramework.SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_Fullscreen
+###### private [SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_Fullscreen
 
-###### private [ColossalFramework.SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_EdgeScrolling
+###### private [SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_EdgeScrolling
 
-###### private [ColossalFramework.SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_TutorialMessages
+###### private [SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_TutorialMessages
 
-###### private [ColossalFramework.SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_AutoExpandChirper
+###### private [SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_AutoExpandChirper
 
-###### private [ColossalFramework.SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_EdgeScrollSensitivity
+###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_EdgeScrollSensitivity
 
-###### private [ColossalFramework.SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_MouseSensitivity
+###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_MouseSensitivity
 
-###### private [ColossalFramework.SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_MainAudioVolume
+###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_MainAudioVolume
 
-###### private [ColossalFramework.SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_MusicAudioVolume
+###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_MusicAudioVolume
 
-###### private [ColossalFramework.SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_AmbientAudioVolume
+###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_AmbientAudioVolume
 
-###### private [ColossalFramework.SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_EffectAudioVolume
+###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_EffectAudioVolume
 
-###### private [ColossalFramework.SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_UiAudioVolume
+###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_UiAudioVolume
 
-###### private [ColossalFramework.SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_ChirperAudioVolume
+###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_ChirperAudioVolume
 
-###### private [ColossalFramework.SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_TiltShiftAmount
+###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_TiltShiftAmount
 
-###### private [ColossalFramework.SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_FilmGrainAmount
+###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_FilmGrainAmount
 
 ###### private int m_CachedScreenWidth
 
@@ -64,41 +64,41 @@
 
 ###### private bool m_CachedFullscreen
 
-###### private [ColossalFramework.UI.UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) m_SharedInputContainer
+###### private [UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) m_SharedInputContainer
 
-###### private [ColossalFramework.UI.UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) m_GameInputContainer
+###### private [UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) m_GameInputContainer
 
-###### private [ColossalFramework.UI.UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) m_MapEditorInputContainer
+###### private [UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) m_MapEditorInputContainer
 
-###### private [ColossalFramework.UI.UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) m_DecorationInputContainer
+###### private [UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) m_DecorationInputContainer
 
-###### private [ColossalFramework.SavedString](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedString) m_LocaleID
+###### private [SavedString](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedString) m_LocaleID
 
-###### private [ColossalFramework.SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_ShadowsQuality
+###### private [SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_ShadowsQuality
 
-###### private [ColossalFramework.SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_ShadowsDistance
+###### private [SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_ShadowsDistance
 
-###### private [ColossalFramework.SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_TexturesQuality
+###### private [SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_TexturesQuality
 
-###### private [ColossalFramework.SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_Antialiasing
+###### private [SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_Antialiasing
 
-###### private [ColossalFramework.SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_AnisotropicFiltering
+###### private [SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_AnisotropicFiltering
 
-###### private [ColossalFramework.SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_LevelOfDetail
+###### private [SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_LevelOfDetail
 
-###### private [ColossalFramework.UI.UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_ShadowsQualityDropdown
+###### private [UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_ShadowsQualityDropdown
 
-###### private [ColossalFramework.UI.UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_TexturesQualityDropdown
+###### private [UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_TexturesQualityDropdown
 
-###### private [ColossalFramework.UI.UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_TexturesAnisotropicDropdown
+###### private [UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_TexturesAnisotropicDropdown
 
-###### private [ColossalFramework.UI.UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_AntialiasingDropdown
+###### private [UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_AntialiasingDropdown
 
-###### private [ColossalFramework.UI.UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_ShadowsDistanceDropdown
+###### private [UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_ShadowsDistanceDropdown
 
-###### private [ColossalFramework.UI.UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_LevelOfDetailDropdown
+###### private [UIDropDown](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIDropDown) m_LevelOfDetailDropdown
 
-###### private [ColossalFramework.SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_EditingBinding
+###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_EditingBinding
 
 ###### private string m_EditingBindingCategory
 
@@ -118,7 +118,7 @@
 
 ###### private static float RESOLUTION_TRESHOLD
 
-###### private static [ColossalFramework.UI.UIView.ModalPoppedReturnCallback](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIView.ModalPoppedReturnCallback) <>f__am$cache3A
+###### private static [ModalPoppedReturnCallback](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIView.ModalPoppedReturnCallback) <>f__am$cache3A
 
 ## Properties
 ###### public bool edgeScrolling { get; set; }
@@ -158,7 +158,7 @@
 
 ###### private void OnDisable()
 
-###### private void OnLevelLoaded([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### private void OnLevelLoaded([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### private void OnLevelUnloaded()
 
@@ -174,29 +174,29 @@
 
 ###### private void RefreshQualityOptions()
 
-###### private [ColossalFramework.InputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.InputKey) GetDefaultEntry(string entryName)
+###### private [InputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.InputKey) GetDefaultEntry(string entryName)
 
-###### private bool IsModifierKey([UnityEngine.KeyCode](http://docs.unity3d.com/ScriptReference/KeyCode.html) code)
+###### private bool IsModifierKey(KeyCode code)
 
-###### private bool IsAlreadyBound([ColossalFramework.SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) target, [ColossalFramework.InputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.InputKey) inputKey, string category, out System.Collections.Generic.List<[ColossalFramework.SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey)> currentAssigned)
+###### private bool IsAlreadyBound([SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) target, [InputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.InputKey) inputKey, string category, out List\<[SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey)\> currentAssigned)
 
-###### private void OnBindingKeyDown([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
+###### private void OnBindingKeyDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
 
-###### private [UnityEngine.KeyCode](http://docs.unity3d.com/ScriptReference/KeyCode.html) ButtonToKeycode([ColossalFramework.UI.UIMouseButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseButton) button)
+###### private KeyCode ButtonToKeycode([UIMouseButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseButton) button)
 
-###### private void OnBindingMouseDown([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### private void OnBindingMouseDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
-###### private void CreateBindableInputs([ColossalFramework.UI.UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) panel, string category)
+###### private void CreateBindableInputs([UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) panel, string category)
 
-###### private void RefreshBindableInputs([ColossalFramework.UI.UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) panel)
+###### private void RefreshBindableInputs([UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) panel)
 
 ###### private void CacheScreenResolution()
 
-###### private void OnVisibilityChanged([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
+###### private void OnVisibilityChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
 
 ###### private void Update()
 
-###### private void RefreshKeyMapping([ColossalFramework.UI.UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) panel)
+###### private void RefreshKeyMapping([UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) panel)
 
 ###### private void OnScreenResolutionChanged()
 
@@ -212,11 +212,11 @@
 
 ###### private void InitDisplayModes()
 
-###### private void OnChangedLanguage([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int sel)
+###### private void OnChangedLanguage([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int sel)
 
-###### private void OnChangedColorCorrection([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int sel)
+###### private void OnChangedColorCorrection([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int sel)
 
-###### private void OnChangeAspectRatio([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int sel)
+###### private void OnChangeAspectRatio([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int sel)
 
 ###### public void OnClearMonumentUnlock()
 
@@ -228,23 +228,23 @@
 
 ###### private void SetSavedResolutionSettings(int width, int height, bool fullscreen)
 
-###### public void OnKeyDown([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
+###### public void OnKeyDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
 
 ###### protected void Initialize()
 
 ###### private void RefreshColorCorrectionLUTs()
 
-###### private void <InitializeQualityOptions>m__BE([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
+###### private void <InitializeQualityOptions>m__BE([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
 
-###### private void <InitializeQualityOptions>m__BF([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
+###### private void <InitializeQualityOptions>m__BF([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
 
-###### private void <InitializeQualityOptions>m__C0([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
+###### private void <InitializeQualityOptions>m__C0([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
 
-###### private void <InitializeQualityOptions>m__C1([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
+###### private void <InitializeQualityOptions>m__C1([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
 
-###### private void <InitializeQualityOptions>m__C2([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
+###### private void <InitializeQualityOptions>m__C2([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
 
-###### private void <InitializeQualityOptions>m__C3([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
+###### private void <InitializeQualityOptions>m__C3([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
 
-###### private static void <OnClearConfiguration>m__C6([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
+###### private static void <OnClearConfiguration>m__C6([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
 

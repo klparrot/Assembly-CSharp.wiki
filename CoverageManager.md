@@ -1,5 +1,5 @@
 # [CoverageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/CoverageManager)
-**Base Class**: SimulationManagerBase<[CoverageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/CoverageManager), [CoverageProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/CoverageProperties)>  
+**Base Class**: SimulationManagerBase\<[CoverageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/CoverageManager), [CoverageProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/CoverageProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
@@ -19,11 +19,11 @@
 
 ###### private bool m_pending
 
-###### private [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) m_service
+###### private [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) m_service
 
-###### private [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) m_subService
+###### private [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) m_subService
 
-###### private [ItemClass.Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) m_level
+###### private [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) m_level
 
 ###### private float m_fadeLength
 
@@ -31,7 +31,7 @@
 
 ###### private [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) m_buildingInfo
 
-###### private [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_buildingPosition
+###### private Vector3 m_buildingPosition
 
 ###### private float m_buildingAngle
 
@@ -44,11 +44,11 @@
 
 ###### public bool WaitingForIt()
 
-###### public void SetMode([ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [ItemClass.Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level, float fadeLength, bool invertDirection)
+###### public void SetMode([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level, float fadeLength, bool invertDirection)
 
-###### public void SetBuilding([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, ushort ignoreBuilding)
+###### public void SetBuilding([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, Vector3 position, float angle, ushort ignoreBuilding)
 
-###### public byte FindFireCoverage([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
+###### public byte FindFireCoverage(Vector3 position)
 
 ###### protected void SimulationStepImpl(int subStep)
 
@@ -56,7 +56,7 @@
 
 ###### private void AddNode(ushort nodeID, float distance)
 
-###### public void CoverageUpdated([ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [ItemClass.Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level)
+###### public void CoverageUpdated([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level)
 
 ###### string ISimulationManager.GetName()
 

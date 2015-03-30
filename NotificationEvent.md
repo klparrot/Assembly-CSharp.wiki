@@ -1,12 +1,12 @@
 # [NotificationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent)
-**Base Class**: System.ValueType  
+**Base Class**: ValueType  
 
 ## Fields
-###### private [NotificationEvent.Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) m_type
+###### private [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) m_type
 
-###### private [Notification.Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) m_problems
+###### private [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) m_problems
 
-###### private [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_position
+###### private Vector3 m_position
 
 ###### private float m_scale
 
@@ -17,7 +17,7 @@
 ## Methods
 ###### public bool UpdateEvent(float deltaTime)
 
-###### public void RenderInstance([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderInstance([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public static void RenderInstance([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [NotificationEvent.Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float scale, float alpha)
+###### public static void RenderInstance([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type, Vector3 position, float scale, float alpha)
 

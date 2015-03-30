@@ -4,11 +4,11 @@
 ## Fields
 ###### public [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass) m_class
 
-###### public [ItemClass.Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
+###### public [Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
 
-###### public [ItemClass.Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
+###### public [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
 
-###### public [VehicleInfo.VehicleType](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleType) m_vehicleType
+###### public [VehicleType](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleType) m_vehicleType
 
 ###### public float m_acceleration
 
@@ -32,23 +32,23 @@
 
 ###### public bool m_useColorVariations
 
-###### public VehicleInfo.VehicleDoor[] m_doors
+###### public VehicleDoor[] m_doors
 
-###### public VehicleInfo.VehicleTrailer[] m_trailers
+###### public VehicleTrailer[] m_trailers
 
-###### public VehicleInfo.MeshInfo[] m_subMeshes
+###### public MeshInfo[] m_subMeshes
 
-###### public VehicleInfo.Effect[] m_effects
+###### public Effect[] m_effects
 
 ###### public [VehicleAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleAI) m_vehicleAI
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color0
+###### public Color m_color0
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color1
+###### public Color m_color1
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color2
+###### public Color m_color2
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color3
+###### public Color m_color3
 
 ###### public bool m_isLargeVehicle
 
@@ -63,17 +63,17 @@
 
 ###### public void CalculateGeneratedInfo()
 
-###### public void CalculateGeneratedInfo([UnityEngine.MeshFilter[]](http://docs.unity3d.com/ScriptReference/MeshFilter.html) filters)
+###### public void CalculateGeneratedInfo(MeshFilter[] filters)
 
-###### private void ColorizeElement([UnityEngine.Vector3[]](http://docs.unity3d.com/ScriptReference/Vector3.html) vertices, [UnityEngine.Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) colors, int[] triangles, int vertex, [UnityEngine.Color32](http://docs.unity3d.com/ScriptReference/Color32.html) color, float tolerance, out [UnityEngine.Bounds](http://docs.unity3d.com/ScriptReference/Bounds.html) bounds)
+###### private void ColorizeElement(Vector3[] vertices, Color32[] colors, int[] triangles, int vertex, Color32 color, float tolerance, out Bounds bounds)
 
 ###### private void OnDrawGizmosSelected()
 
 ###### public [PrefabAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabAI) GetAI()
 
-###### public void RenderMesh([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderMesh([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
+###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
 
-###### public [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
+###### public [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
 

@@ -1,14 +1,14 @@
 # [NetNode](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode)
-**Base Class**: System.ValueType  
+**Base Class**: ValueType  
 
 ## Fields
-###### public [UnityEngine.Bounds](http://docs.unity3d.com/ScriptReference/Bounds.html) m_bounds
+###### public Bounds m_bounds
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_position
+###### public Vector3 m_position
 
-###### public [NetNode.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) m_flags
+###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) m_flags
 
-###### public [Notification.Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) m_problems
+###### public [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) m_problems
 
 ###### public uint m_buildIndex
 
@@ -62,23 +62,23 @@
 ###### public [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) Info { get; set; }
 
 ## Methods
-###### public void RenderInstance([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort nodeID, int layerMask)
+###### public void RenderInstance([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort nodeID, int layerMask)
 
 ###### private int CalculateRendererCount([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info)
 
-###### private void RenderInstance([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort nodeID, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, int iter, [NetNode.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) flags, ref uint instanceIndex, ref [RenderManager.Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance) data)
+###### private void RenderInstance([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort nodeID, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, int iter, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) flags, ref uint instanceIndex, ref [Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance) data)
 
-###### public static void RenderLod([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, [NetInfo.Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) nodeData)
+###### public static void RenderLod([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, [Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) nodeData)
 
-###### private void RefreshEndData(ushort nodeID, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, uint instanceIndex, ref [RenderManager.Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance) data)
+###### private void RefreshEndData(ushort nodeID, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, uint instanceIndex, ref [Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance) data)
 
-###### private void RefreshBendData(ushort nodeID, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, uint instanceIndex, ref [RenderManager.Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance) data)
+###### private void RefreshBendData(ushort nodeID, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, uint instanceIndex, ref [Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance) data)
 
 ###### private void RefreshJunctionData(ushort nodeID, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, uint instanceIndex)
 
-###### private void RefreshJunctionData(ushort nodeID, int segmentIndex, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, ushort nodeSegment, ushort nodeSegment2, ref uint instanceIndex, ref [RenderManager.Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance) data)
+###### private void RefreshJunctionData(ushort nodeID, int segmentIndex, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, ushort nodeSegment, ushort nodeSegment2, ref uint instanceIndex, ref [Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance) data)
 
-###### private void RefreshJunctionData(ushort nodeID, int segmentIndex, ushort nodeSegment, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) centerPos, ref uint instanceIndex, ref [RenderManager.Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance) data)
+###### private void RefreshJunctionData(ushort nodeID, int segmentIndex, ushort nodeSegment, Vector3 centerPos, ref uint instanceIndex, ref [Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance) data)
 
 ###### public bool AddSegment(ushort segment)
 
@@ -92,11 +92,11 @@
 
 ###### public void UpdateBuilding(ushort nodeID, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) newBuilding, float heightOffset)
 
-###### private bool TestNodeBuilding(ushort nodeID, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle)
+###### private bool TestNodeBuilding(ushort nodeID, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, Vector3 position, float angle)
 
-###### public void CountLanes(ushort nodeID, ushort ignoreSegment, [NetInfo.LaneType](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.LaneType) laneTypes, [VehicleInfo.VehicleType](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleType) vehicleTypes, bool onePerSegment, ref int forward, ref int backward)
+###### public void CountLanes(ushort nodeID, ushort ignoreSegment, [LaneType](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.LaneType) laneTypes, [VehicleType](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleType) vehicleTypes, bool onePerSegment, ref int forward, ref int backward)
 
-###### public void CountLanes(ushort nodeID, ushort ignoreSegment, [NetInfo.Direction](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Direction) directions, [NetInfo.LaneType](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.LaneType) laneTypes, [VehicleInfo.VehicleType](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleType) vehicleTypes, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction, ref int left, ref int forward, ref int right, ref int left2, ref int forward2, ref int right2)
+###### public void CountLanes(ushort nodeID, ushort ignoreSegment, [Direction](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Direction) directions, [LaneType](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.LaneType) laneTypes, [VehicleType](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleType) vehicleTypes, Vector3 direction, ref int left, ref int forward, ref int right, ref int left2, ref int forward2, ref int right2)
 
 ###### public void UpdateLaneConnection(ushort nodeID)
 
@@ -110,17 +110,17 @@
 
 ###### public void AfterTerrainUpdate(ushort nodeID, float minX, float minZ, float maxX, float maxZ)
 
-###### public bool RayCast([ColossalFramework.Math.Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, float snapElevation, out float t, out float targetSqr)
+###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, float snapElevation, out float t, out float targetSqr)
 
 ###### public static ushort FindOwnerBuilding(ushort nodeID, float maxDistance)
 
-###### public bool CalculateGroupData(ushort nodeID, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [RenderGroup.VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
+###### public bool CalculateGroupData(ushort nodeID, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
 
-###### public static void CalculateGroupData([NetInfo.Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) nodeInfo, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [RenderGroup.VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
+###### public static void CalculateGroupData([Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) nodeInfo, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
 
-###### public void PopulateGroupData(ushort nodeID, int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) groupPosition, [RenderGroup.MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
+###### public void PopulateGroupData(ushort nodeID, int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, Vector3 groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref Vector3 min, ref Vector3 max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
 
-###### public static void PopulateGroupData([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, [NetInfo.Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) nodeInfo, [UnityEngine.Matrix4x4](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) leftMatrix, [UnityEngine.Matrix4x4](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) rightMatrix, [UnityEngine.Matrix4x4](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) leftMatrixB, [UnityEngine.Matrix4x4](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) rightMatrixB, [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) meshScale, [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) centerPos, [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) sideScale, [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) objectIndex, ref int vertexIndex, ref int triangleIndex, [RenderGroup.MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref bool requireSurfaceMaps)
+###### public static void PopulateGroupData([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, [Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) nodeInfo, Matrix4x4 leftMatrix, Matrix4x4 rightMatrix, Matrix4x4 leftMatrixB, Matrix4x4 rightMatrixB, Vector4 meshScale, Vector4 centerPos, Vector4 sideScale, Vector4 objectIndex, ref int vertexIndex, ref int triangleIndex, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref bool requireSurfaceMaps)
 
-###### public static void PopulateGroupData([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, [NetInfo.Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) nodeInfo, [UnityEngine.Matrix4x4](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) leftMatrix, [UnityEngine.Matrix4x4](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) rightMatrix, [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) meshScale, [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) objectIndex, ref int vertexIndex, ref int triangleIndex, [RenderGroup.MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref bool requireSurfaceMaps)
+###### public static void PopulateGroupData([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, [Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) nodeInfo, Matrix4x4 leftMatrix, Matrix4x4 rightMatrix, Vector4 meshScale, Vector4 objectIndex, ref int vertexIndex, ref int triangleIndex, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref bool requireSurfaceMaps)
 

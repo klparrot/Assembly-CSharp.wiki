@@ -1,5 +1,5 @@
 # [BuildingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingManager)
-**Base Class**: SimulationManagerBase<[BuildingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingManager), [BuildingProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingProperties)>  
+**Base Class**: SimulationManagerBase\<[BuildingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingManager), [BuildingProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingProperties)\>  
 **Implements**: [IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
@@ -14,7 +14,7 @@
 
 ###### public bool m_firesDisabled
 
-###### public Array16<[Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building)> m_buildings
+###### public Array16\<[Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building)\> m_buildings
 
 ###### public ulong[] m_updatedBuildings
 
@@ -24,7 +24,7 @@
 
 ###### public ushort[] m_buildingGrid2
 
-###### public [UnityEngine.MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) m_materialBlock
+###### public MaterialPropertyBlock m_materialBlock
 
 ###### public int ID_BuildingState
 
@@ -88,31 +88,31 @@
 
 ###### public [GenericGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericGuide) m_harborPlacement
 
-###### public [Notification.Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) m_lastBuildingProblems
+###### public [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) m_lastBuildingProblems
 
-###### public [Notification.Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) m_currentBuildingProblems
+###### public [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) m_currentBuildingProblems
 
-###### public [CityNameGroups.Environment](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityNameGroups.Environment) m_cityNameGroups
+###### public [Environment](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityNameGroups.Environment) m_cityNameGroups
 
 ###### public [LevelUpWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/LevelUpWrapper) m_LevelUpWrapper
 
-###### public [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_lodRgbAtlas
+###### public Texture2D m_lodRgbAtlas
 
-###### public [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_lodXysAtlas
+###### public Texture2D m_lodXysAtlas
 
-###### public [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_lodAciAtlas
+###### public Texture2D m_lodAciAtlas
 
 ###### private ushort[] m_areaBuildings
 
 ###### private bool m_areaBuildingsDirty
 
-###### private FastList`1[System.UInt16][] m_serviceBuildings
+###### private FastList`1[] m_serviceBuildings
 
-###### private FastList<ushort> m_outsideConnections
+###### private FastList\<ushort\> m_outsideConnections
 
-###### private [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_highlightMesh
+###### private Mesh m_highlightMesh
 
-###### private [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_highlightMaterial
+###### private Material m_highlightMaterial
 
 ###### private int m_buildingLayer
 
@@ -135,7 +135,7 @@
 ###### public const int MAX_ASSET_BUILDINGS = 64
 
 ## Methods
-###### private static int GetAreaIndex([ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [ItemClass.Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level, int width, int length)
+###### private static int GetAreaIndex([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level, int width, int length)
 
 ###### protected void Awake()
 
@@ -151,45 +151,45 @@
 
 ###### private void RefreshUnlocks()
 
-###### public bool UpdateColorMap([UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) colorMap)
+###### public bool UpdateColorMap(Texture2D colorMap)
 
-###### protected void BeginRenderingImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void BeginRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### protected void EndRenderingImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void EndRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### protected void BeginOverlayImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void BeginOverlayImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### public void InitRenderData()
 
-###### private System.Collections.IEnumerator InitRenderDataImpl()
+###### private IEnumerator InitRenderDataImpl()
 
 ###### private void CreateHighlightMesh()
 
-###### protected void PlayAudioImpl([AudioManager.ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo)
+###### protected void PlayAudioImpl([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo)
 
-###### public void CalculateServiceProximity([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius, float[] serviceProximity, float[] subServiceProximity)
+###### public void CalculateServiceProximity(Vector3 position, float radius, float[] serviceProximity, float[] subServiceProximity)
 
-###### public float SampleSmoothHeight([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, [ItemClass.Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) layers)
+###### public float SampleSmoothHeight(Vector3 worldPos, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) layers)
 
 ###### public bool CheckLimits()
 
-###### public bool CreateBuilding(out ushort building, ref [ColossalFramework.Math.Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int length, uint buildIndex)
+###### public bool CreateBuilding(out ushort building, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, Vector3 position, float angle, int length, uint buildIndex)
 
 ###### public void ReleaseBuilding(ushort building)
 
-###### public [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) GetRandomBuildingInfo(ref [ColossalFramework.Math.Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r, [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [ItemClass.Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level, int width, int length)
+###### public [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) GetRandomBuildingInfo(ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level, int width, int length)
 
-###### public void AddServiceBuilding(ushort building, [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
+###### public void AddServiceBuilding(ushort building, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
 
-###### public void RemoveServiceBuilding(ushort building, [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
+###### public void RemoveServiceBuilding(ushort building, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
 
-###### public FastList<ushort> GetServiceBuildings([ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
+###### public FastList\<ushort\> GetServiceBuildings([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
 
 ###### public void AddOutsideConnection(ushort buildingID)
 
 ###### public void RemoveOutsideConnection(ushort buildingID)
 
-###### public FastList<ushort> GetOutsideConnections()
+###### public FastList\<ushort\> GetOutsideConnections()
 
 ###### private void InitializeBuilding(ushort building, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
 
@@ -207,9 +207,9 @@
 
 ###### private void ReleaseWaterSource(ushort building, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
 
-###### public void RelocateBuilding(ushort building, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle)
+###### public void RelocateBuilding(ushort building, Vector3 position, float angle)
 
-###### private void RelocateBuildingImpl(ushort building, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle)
+###### private void RelocateBuildingImpl(ushort building, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, Vector3 position, float angle)
 
 ###### public void UpdateBuilding(ushort building)
 
@@ -225,23 +225,23 @@
 
 ###### private int GetLayers([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, ushort building)
 
-###### public void UpdateNotifications(ushort building, [Notification.Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) oldProblems, [Notification.Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) newProblems)
+###### public void UpdateNotifications(ushort building, [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) oldProblems, [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) newProblems)
 
 ###### private void UpdateBuilding(ushort building, float minX, float minZ, float maxX, float maxZ)
 
-###### public bool OverlapQuad([ColossalFramework.Math.Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad, float minY, float maxY, [ItemClass.Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) layers, ushort ignoreBuilding, ushort ignoreNode1, ushort ignoreNode2)
+###### public bool OverlapQuad([Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad, float minY, float maxY, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) layers, ushort ignoreBuilding, ushort ignoreNode1, ushort ignoreNode2)
 
-###### public bool OverlapQuad([ColossalFramework.Math.Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad, float minY, float maxY, [ItemClass.Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) layers, ushort ignoreBuilding, ushort ignoreNode1, ushort ignoreNode2, ulong[] buildingMask)
+###### public bool OverlapQuad([Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad, float minY, float maxY, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) layers, ushort ignoreBuilding, ushort ignoreNode1, ushort ignoreNode2, ulong[] buildingMask)
 
-###### public ushort GetWalkingBuilding([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
+###### public ushort GetWalkingBuilding(Vector3 worldPos)
 
-###### public ushort FindBuilding([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, float maxDistance, [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Building.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) flagsRequired, [Building.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) flagsForbidden)
+###### public ushort FindBuilding(Vector3 pos, float maxDistance, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) flagsRequired, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) flagsForbidden)
 
 ###### private bool IgnoreOverlap(ushort buildingIndex, ushort ignoreBuilding, ushort ignoreNode1, ushort ignoreNode2)
 
-###### public bool RayCast([ColossalFramework.Math.Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [ItemClass.Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) itemLayers, [Building.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) ignoreFlags, out [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hit, out ushort buildingIndex)
+###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) itemLayers, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) ignoreFlags, out Vector3 hit, out ushort buildingIndex)
 
-###### public void UpdateFlags(ushort building, [Building.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) changeMask)
+###### public void UpdateFlags(ushort building, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) changeMask)
 
 ###### protected void SimulationStepImpl(int subStep)
 
@@ -255,15 +255,15 @@
 
 ###### private void RefreshAreaBuildings()
 
-###### public System.Collections.Generic.IEnumerator<bool> SetBuildingName(ushort building, string name)
+###### public IEnumerator\<bool\> SetBuildingName(ushort building, string name)
 
-###### public bool CalculateGroupData(int groupX, int groupZ, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [RenderGroup.VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
+###### public bool CalculateGroupData(int groupX, int groupZ, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
 
-###### public void PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) groupPosition, [RenderGroup.MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
+###### public void PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, Vector3 groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref Vector3 min, ref Vector3 max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
 
-###### public void UpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void GetData(FastList<[ColossalFramework.IO.IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)> data)
+###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public void UpdateBuildingColors(ushort building)
 
@@ -271,7 +271,7 @@
 
 ###### public void UpdateBuildingColors()
 
-###### public void CalculateOutsideConnectionCount([ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, out int incoming, out int outgoing)
+###### public void CalculateOutsideConnectionCount([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, out int incoming, out int outgoing)
 
 ###### public string GetDefaultBuildingName(ushort building, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) caller)
 
@@ -289,15 +289,15 @@
 
 ###### [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
 
-###### void IRenderableManager.BeginRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.BeginOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.UndergroundOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IAudibleManager.PlayAudio([AudioManager.ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo)
+###### void IAudibleManager.PlayAudio([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo)
 

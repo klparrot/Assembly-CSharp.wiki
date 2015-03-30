@@ -1,16 +1,16 @@
 # [TelemetryManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TelemetryManager)
-**Base Class**: ColossalFramework.Singleton<[TelemetryManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TelemetryManager)>  
+**Base Class**: Singleton\<[TelemetryManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TelemetryManager)\>  
 
 ## Methods
 ###### private void Awake()
 
-###### public void OnExceptionForwarded(System.Exception ex)
+###### public void OnExceptionForwarded(Exception ex)
 
 ###### public void SessionLoaded(long mainTime, long scenesTime, long simulationTime)
 
-###### public void StartSession(string mapName, string playerMap, [SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, [SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData) ngs)
+###### public void StartSession(string mapName, string playerMap, [UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, [SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData) ngs)
 
-###### public void EndSession([ItemClass.Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) availability)
+###### public void EndSession([Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) availability)
 
 ###### public void CustomContentInfo(int buildingsCount, int propsCount, int treeCount)
 

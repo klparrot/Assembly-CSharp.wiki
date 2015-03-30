@@ -1,11 +1,11 @@
-# [BuildingInfo.Prop](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.Prop)
+# [Prop](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.Prop)
 
 ## Fields
 ###### public [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) m_prop
 
 ###### public [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) m_tree
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_position
+###### public Vector3 m_position
 
 ###### public float m_angle
 

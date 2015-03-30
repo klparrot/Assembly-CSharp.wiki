@@ -1,5 +1,5 @@
 # [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
 ###### public int m_prefabDataIndex
@@ -16,11 +16,11 @@
 
 ###### public [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) m_instanceID
 
-###### public [ColossalFramework.UI.UITextureAtlas](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureAtlas) m_Atlas
+###### public [UITextureAtlas](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureAtlas) m_Atlas
 
 ###### public string m_Thumbnail
 
-###### public [ColossalFramework.UI.UITextureAtlas](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureAtlas) m_InfoTooltipAtlas
+###### public [UITextureAtlas](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureAtlas) m_InfoTooltipAtlas
 
 ###### public string m_InfoTooltipThumbnail
 
@@ -34,7 +34,7 @@
 
 ###### public static string kDefaultCategory
 
-###### private static [UnityEngine.GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_instancePoolRoot
+###### private static GameObject m_instancePoolRoot
 
 ## Properties
 ###### public string category { get; }
@@ -64,15 +64,15 @@
 
 ###### private void ReleaseInstancePool()
 
-###### private static [UnityEngine.Transform](http://docs.unity3d.com/ScriptReference/Transform.html) GetInstancePoolRoot()
+###### private static Transform GetInstancePoolRoot()
 
 ###### public void LoadDecorations()
 
 ###### public void SaveDecorations()
 
-###### public void ReadMesh(out [UnityEngine.Vector3[]](http://docs.unity3d.com/ScriptReference/Vector3.html) vertices, out int[] triangles)
+###### public void ReadMesh(out Vector3[] vertices, out int[] triangles)
 
-###### public void RenderMesh([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderMesh([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### public string GetLocalizedTitle()
 
@@ -92,7 +92,7 @@
 
 ###### public void EnsureCellSurface()
 
-###### public void SetCellSurface(int index, [TerrainModify.Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) surface)
+###### public void SetCellSurface(int index, [Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) surface)
 
 ###### public int GetWidth()
 
@@ -112,9 +112,9 @@
 
 ###### public [PrefabAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabAI) GetAI()
 
-###### public [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
+###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
 
-###### public [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
+###### public [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
 
 ###### public [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) GetUnlockMilestone()
 

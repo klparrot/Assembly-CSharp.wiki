@@ -1,5 +1,5 @@
-# [BuildingInstanceGuide.BuildingInstanceActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInstanceGuide.BuildingInstanceActivationInfo)
-**Base Class**: [GuideTriggerBase.ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
+# [BuildingInstanceActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInstanceGuide.BuildingInstanceActivationInfo)
+**Base Class**: [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
 
 ## Fields
 ###### protected ushort m_buildingID

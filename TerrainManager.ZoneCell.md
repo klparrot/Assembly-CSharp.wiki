@@ -1,5 +1,5 @@
-# [TerrainManager.ZoneCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.ZoneCell)
-**Base Class**: System.ValueType  
+# [ZoneCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.ZoneCell)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public byte m_angle

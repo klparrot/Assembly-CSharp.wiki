@@ -21,13 +21,13 @@
 
 ###### private void CreateConnectionLines(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, ushort targetID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) target, int gateIndex)
 
-###### private bool CreateConnectionNode(out ushort node, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
+###### private bool CreateConnectionNode(out ushort node, Vector3 position)
 
 ###### private bool CreateConnectionSegment(out ushort segment, ushort startNode, ushort endNode, int gateIndex)
 
 ###### public void BuildingDeactivated(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
 
-###### protected void ProduceGoods(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [Building.Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) frameData, int productionRate, ref [Citizen.BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int aliveWorkerCount, int totalWorkerCount, int workPlaceCount, int aliveVisitorCount, int totalVisitorCount, int visitPlaceCount)
+###### protected void ProduceGoods(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) frameData, int productionRate, ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int aliveWorkerCount, int totalWorkerCount, int workPlaceCount, int aliveVisitorCount, int totalVisitorCount, int visitPlaceCount)
 
 ###### private static void CalculateLanePassengers(uint firstLane, ref int passengerCount)
 

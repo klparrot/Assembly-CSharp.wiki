@@ -1,14 +1,14 @@
 # [DistrictManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager)
-**Base Class**: SimulationManagerBase<[DistrictManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager), [DistrictProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictProperties)>  
+**Base Class**: SimulationManagerBase\<[DistrictManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager), [DistrictProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
 ###### public int m_districtCount
 
-###### public Array8<[District](https://github.com/cities-skylines/Assembly-CSharp/wiki/District)> m_districts
+###### public Array8\<[District](https://github.com/cities-skylines/Assembly-CSharp/wiki/District)\> m_districts
 
-###### public DistrictManager.Cell[] m_districtGrid
+###### public Cell[] m_districtGrid
 
 ###### public uint m_nextPolicyMessageFrame1
 
@@ -40,29 +40,29 @@
 
 ###### private object m_modifyLock
 
-###### private [DistrictPolicies.Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) m_highlightPolicy
+###### private [Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) m_highlightPolicy
 
-###### private [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_districtTexture1
+###### private Texture2D m_districtTexture1
 
-###### private [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_districtTexture2
+###### private Texture2D m_districtTexture2
 
-###### private [UnityEngine.Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) m_colorBuffer
+###### private Color32[] m_colorBuffer
 
 ###### private ushort[] m_distanceBuffer
 
 ###### private ushort[] m_indexBuffer
 
-###### private DistrictManager.TempDistrictData[] m_tempData
+###### private TempDistrictData[] m_tempData
 
-###### private [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_nameMesh
+###### private Mesh m_nameMesh
 
-###### private [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_iconMesh
+###### private Mesh m_iconMesh
 
-###### private [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_nameMaterial
+###### private Material m_nameMaterial
 
-###### private [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_iconMaterial
+###### private Material m_iconMaterial
 
-###### private [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_areaMaterial
+###### private Material m_areaMaterial
 
 ###### private int ID_Districts1
 
@@ -78,11 +78,11 @@
 
 ###### private static string[] kCategories
 
-###### private static System.Action <>f__am$cache25
+###### private static Action <>f__am$cache25
 
-###### private static System.Action <>f__am$cache26
+###### private static Action <>f__am$cache26
 
-###### private static System.Action <>f__am$cache27
+###### private static Action <>f__am$cache27
 
 ###### public const float DISTRICTGRID_CELL_SIZE = 19,2
 
@@ -99,7 +99,7 @@
 
 ###### public int HighlightDistrict { get; set; }
 
-###### public [DistrictPolicies.Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) HighlightPolicy { get; set; }
+###### public [Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) HighlightPolicy { get; set; }
 
 ## Methods
 ###### private void RequestCharacterInfo()
@@ -112,47 +112,47 @@
 
 ###### public void DestroyProperties([DistrictProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictProperties) properties)
 
-###### private void UpdateNamesCallback([UnityEngine.Font](http://docs.unity3d.com/ScriptReference/Font.html) font)
+###### private void UpdateNamesCallback(Font font)
 
 ###### private void UpdateNames()
 
-###### protected void EndRenderingImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void EndRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public void RenderHighlight([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, byte district, [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
+###### public void RenderHighlight([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, byte district, Color color)
 
-###### public void CheckOverlayAlpha([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, byte district, ref float alpha)
+###### public void CheckOverlayAlpha([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, byte district, ref float alpha)
 
-###### protected void BeginOverlayImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void BeginOverlayImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### protected void EndOverlayImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void EndOverlayImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### private void UpdateTexture()
 
-###### private void AddDistrictColor1(byte district, byte alpha, ref [UnityEngine.Color32](http://docs.unity3d.com/ScriptReference/Color32.html) color1)
+###### private void AddDistrictColor1(byte district, byte alpha, ref Color32 color1)
 
-###### private void AddDistrictColor2(byte district, [DistrictPolicies.Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy, byte alpha, bool inArea, ref [UnityEngine.Color32](http://docs.unity3d.com/ScriptReference/Color32.html) color2)
+###### private void AddDistrictColor2(byte district, [Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy, byte alpha, bool inArea, ref Color32 color2)
 
 ###### public bool CheckLimits()
 
-###### public System.Collections.Generic.IEnumerator<bool> SetDistrictName(int district, string name)
+###### public IEnumerator\<bool\> SetDistrictName(int district, string name)
 
 ###### public void AreaModified(int minX, int minZ, int maxX, int maxZ, bool fullUpdate)
 
-###### public bool RayCast([ColossalFramework.Math.Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) rayRight, out [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hit, out byte district)
+###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, Vector3 rayRight, out Vector3 hit, out byte district)
 
 ###### public void NamesModified()
 
-###### public bool IsCityPolicySet([DistrictPolicies.Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
+###### public bool IsCityPolicySet([Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
 
-###### public void SetCityPolicy([DistrictPolicies.Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
+###### public void SetCityPolicy([Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
 
-###### public void UnsetCityPolicy([DistrictPolicies.Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
+###### public void UnsetCityPolicy([Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
 
-###### public bool IsDistrictPolicySet([DistrictPolicies.Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy, byte district)
+###### public bool IsDistrictPolicySet([Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy, byte district)
 
-###### public void SetDistrictPolicy([DistrictPolicies.Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy, byte district)
+###### public void SetDistrictPolicy([Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy, byte district)
 
-###### public void UnsetDistrictPolicy([DistrictPolicies.Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy, byte district)
+###### public void UnsetDistrictPolicy([Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy, byte district)
 
 ###### public void GetDistrictArea(byte district, out int minX, out int minZ, out int maxX, out int maxZ)
 
@@ -164,15 +164,15 @@
 
 ###### public byte GetDistrict(int x, int z)
 
-###### public byte GetDistrict([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
+###### public byte GetDistrict(Vector3 worldPos)
 
-###### public byte SampleDistrict([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos)
+###### public byte SampleDistrict(Vector3 worldPos)
 
-###### private void SetBitAlphas([DistrictManager.Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.Cell) cell, int alpha, ref int b1, ref int b2, ref int b3, ref int b4, ref int b5, ref int b6, ref int b7)
+###### private void SetBitAlphas([Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.Cell) cell, int alpha, ref int b1, ref int b2, ref int b3, ref int b4, ref int b5, ref int b6, ref int b7)
 
 ###### private void SetBitAlphas(int district, int alpha, ref int b1, ref int b2, ref int b3, ref int b4, ref int b5, ref int b6, ref int b7)
 
-###### public void ModifyCell(int x, int z, [DistrictManager.Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.Cell) cell)
+###### public void ModifyCell(int x, int z, [Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.Cell) cell)
 
 ###### private void Exchange(ref byte alpha1, ref byte alpha2, ref byte district1, ref byte district2)
 
@@ -182,9 +182,9 @@
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### public void UpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void GetData(FastList<[ColossalFramework.IO.IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)> data)
+###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public string GetDistrictName(int district)
 
@@ -206,13 +206,13 @@
 
 ###### [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
 
-###### void IRenderableManager.BeginRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.BeginOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.UndergroundOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

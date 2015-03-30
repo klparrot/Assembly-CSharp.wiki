@@ -6,9 +6,9 @@
 
 ###### public [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass) m_class
 
-###### public [ItemClass.Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
+###### public [Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
 
-###### public [ItemClass.Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
+###### public [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
 
 ###### public float m_minScale
 
@@ -20,15 +20,15 @@
 
 ###### public bool m_createRuining
 
-###### public TreeInfo.Variation[] m_variations
+###### public Variation[] m_variations
 
-###### public [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_mesh
+###### public Mesh m_mesh
 
-###### public [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_material
+###### public Material m_material
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_defaultColor
+###### public Color m_defaultColor
 
-###### public [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_renderMaterial
+###### public Material m_renderMaterial
 
 ###### public float m_renderScale
 
@@ -36,51 +36,51 @@
 
 ###### public float m_renderClip
 
-###### public [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv0
+###### public Vector2 m_renderUv0
 
-###### public [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv1
+###### public Vector2 m_renderUv1
 
-###### public [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv2
+###### public Vector2 m_renderUv2
 
-###### public [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv3
+###### public Vector2 m_renderUv3
 
-###### public [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv0B
+###### public Vector2 m_renderUv0B
 
-###### public [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv1B
+###### public Vector2 m_renderUv1B
 
-###### public [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv2B
+###### public Vector2 m_renderUv2B
 
-###### public [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_renderUv3B
+###### public Vector2 m_renderUv3B
 
 ###### public float m_lodRenderDistance
 
-###### public [RenderGroup.MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData1
+###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData1
 
-###### public [RenderGroup.MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData4
+###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData4
 
-###### public [RenderGroup.MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData8
+###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData8
 
-###### public [RenderGroup.MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData16
+###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData16
 
-###### public [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMesh1
+###### public Mesh m_lodMesh1
 
-###### public [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMesh4
+###### public Mesh m_lodMesh4
 
-###### public [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMesh8
+###### public Mesh m_lodMesh8
 
-###### public [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMesh16
+###### public Mesh m_lodMesh16
 
-###### public [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_lodMaterial
+###### public Material m_lodMaterial
 
-###### public [UnityEngine.Vector4[]](http://docs.unity3d.com/ScriptReference/Vector4.html) m_lodLocations
+###### public Vector4[] m_lodLocations
 
-###### public [UnityEngine.Color[]](http://docs.unity3d.com/ScriptReference/Color.html) m_lodColors
+###### public Color[] m_lodColors
 
 ###### public int m_lodCount
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lodMin
+###### public Vector3 m_lodMin
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lodMax
+###### public Vector3 m_lodMax
 
 ## Methods
 ###### public void InitializePrefab()
@@ -91,13 +91,13 @@
 
 ###### public void CheckReferences()
 
-###### public [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) GetVariation(ref [ColossalFramework.Math.Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
+###### public [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) GetVariation(ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
 
 ###### public void CalculateGeneratedInfo()
 
-###### public void CalculateGeneratedInfo([UnityEngine.MeshFilter[]](http://docs.unity3d.com/ScriptReference/MeshFilter.html) filters)
+###### public void CalculateGeneratedInfo(MeshFilter[] filters)
 
-###### public void RenderMesh([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderMesh([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### public string GetLocalizedTitle()
 
@@ -113,9 +113,9 @@
 
 ###### private void GenerateLodMesh()
 
-###### public [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
+###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
 
-###### public [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
+###### public [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
 
 ###### public int GetConstructionCost()
 

@@ -1,8 +1,8 @@
 # [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)
-**Base Class**: [ColossalFramework.UI.UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
+**Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields
-###### private [ColossalFramework.UI.UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_CloseToolbarButton
+###### private [UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_CloseToolbarButton
 
 ###### private static [CameraController](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController) m_CameraController
 
@@ -18,22 +18,22 @@
 
 ###### private static [MainToolbar](https://github.com/cities-skylines/Assembly-CSharp/wiki/MainToolbar) m_MainToolbar
 
-###### private static [ColossalFramework.UI.UIMultiStateButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMultiStateButton) m_BulldozerButton
+###### private static [UIMultiStateButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMultiStateButton) m_BulldozerButton
 
 ###### private static [ToolController](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolController) m_ToolController
 
-###### private static System.Collections.Generic.Dictionary<System.Type, [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)> m_Tools
+###### private static Dictionary\<Type, [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)\> m_Tools
 
 ###### private static string[] sHappinessLevels
 
 ###### private static bool <keepThisWorldInfoPanel>k__BackingField
 
 ## Properties
-###### public [ColossalFramework.UI.UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) closeToolbarButton { get; }
+###### public [UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) closeToolbarButton { get; }
 
 ###### public static [MainToolbar](https://github.com/cities-skylines/Assembly-CSharp/wiki/MainToolbar) mainToolbar { get; }
 
-###### public static [ColossalFramework.UI.UIMultiStateButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMultiStateButton) bulldozerButton { get; }
+###### public static [UIMultiStateButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMultiStateButton) bulldozerButton { get; }
 
 ###### public static [ToolController](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolController) toolController { get; }
 
@@ -58,7 +58,7 @@
 ###### public static bool keepThisWorldInfoPanel { get; set; }
 
 ## Methods
-###### static string GetHappinessString([Citizen.Happiness](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Happiness) happinessLevel)
+###### static string GetHappinessString([Happiness](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Happiness) happinessLevel)
 
 ###### public void CloseEverything()
 
@@ -78,19 +78,19 @@
 
 ###### public static bool IsUnlocked([MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) milestone)
 
-###### public static bool IsUnlocked([DistrictPolicies.Types](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Types) policyType)
+###### public static bool IsUnlocked([Types](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Types) policyType)
 
-###### public static bool IsUnlocked([DistrictPolicies.Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
+###### public static bool IsUnlocked([Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
 
 ###### public static bool GetUnlockingInfo([MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) milestone, out string unlockDesc, out string currentValue, out string targetValue, out string progress, out string locked)
 
-###### public static bool IsUnlocked([UnlockManager.Feature](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager.Feature) feature)
+###### public static bool IsUnlocked([Feature](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager.Feature) feature)
 
-###### public static bool IsUnlocked([ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
+###### public static bool IsUnlocked([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
 
-###### public static bool IsUnlocked([ItemClass.Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) zone)
+###### public static bool IsUnlocked([Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) zone)
 
-###### public static bool IsUnlocked([ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService)
+###### public static bool IsUnlocked([SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService)
 
-###### public static bool IsUnlocked([InfoManager.InfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.InfoMode) mode)
+###### public static bool IsUnlocked([InfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.InfoMode) mode)
 

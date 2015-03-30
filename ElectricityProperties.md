@@ -1,5 +1,5 @@
 # [ElectricityProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityProperties)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Methods
 ###### private void Awake()

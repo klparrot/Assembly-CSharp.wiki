@@ -1,5 +1,5 @@
-# [WaterManager.Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.Cell)
-**Base Class**: System.ValueType  
+# [Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.Cell)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public short m_currentWaterPressure

@@ -1,9 +1,9 @@
 # [AreaTexture](https://github.com/cities-skylines/Assembly-CSharp/wiki/AreaTexture)
 
 ## Fields
-###### public [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) alphaTex
+###### public Texture2D alphaTex
 
-###### public [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) luminTex
+###### public Texture2D luminTex
 
 ###### private static byte[] areaTexBytes
 

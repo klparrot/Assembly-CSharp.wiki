@@ -1,10 +1,10 @@
 # [NetProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetProperties)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
-###### public [UnityEngine.Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_upwardDiffuse
+###### public Texture m_upwardDiffuse
 
-###### public [UnityEngine.Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_downwardDiffuse
+###### public Texture m_downwardDiffuse
 
 ###### public [EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo) m_placementEffect
 
@@ -15,7 +15,7 @@
 ## Methods
 ###### private void Awake()
 
-###### private System.Collections.IEnumerator InitializeProperties()
+###### private IEnumerator InitializeProperties()
 
 ###### private void InitializeShaderProperties()
 

@@ -1,12 +1,12 @@
 # [Starter](https://github.com/cities-skylines/Assembly-CSharp/wiki/Starter)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
 ###### public bool m_autoLoad
 
 ###### public bool m_loadIntro
 
-###### public [SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) m_loadMode
+###### public [UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) m_loadMode
 
 ###### public string m_mainScene
 
@@ -18,11 +18,11 @@
 
 ###### private static string format
 
-###### private static System.Action<string> <>f__am$cache8
+###### private static Action\<string\> <>f__am$cache8
 
-###### private static System.Action<string> <>f__am$cache9
+###### private static Action\<string\> <>f__am$cache9
 
-###### private static System.Action<string> <>f__am$cacheA
+###### private static Action\<string\> <>f__am$cacheA
 
 ## Methods
 ###### private void SetStartupResolution(bool windowed)

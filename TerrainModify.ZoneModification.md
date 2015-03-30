@@ -1,5 +1,5 @@
-# [TerrainModify.ZoneModification](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.ZoneModification)
-**Base Class**: System.ValueType  
+# [ZoneModification](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.ZoneModification)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public float m_minD2

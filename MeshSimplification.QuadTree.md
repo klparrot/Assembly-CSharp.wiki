@@ -1,18 +1,18 @@
-# [MeshSimplification.QuadTree](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.QuadTree)
+# [QuadTree](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.QuadTree)
 
 ## Fields
-###### private MeshSimplification.QuadTree[] children
+###### private QuadTree[] children
 
-###### public [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) min
+###### public Vector2 min
 
-###### public [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) max
+###### public Vector2 max
 
 ###### public bool data
 
 ###### public float space
 
 ## Methods
-###### public void Split([UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) pos)
+###### public void Split(Vector2 pos)
 
-###### public [MeshSimplification.QuadTree](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.QuadTree) AllocatePos(float spaceReq)
+###### public [QuadTree](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.QuadTree) AllocatePos(float spaceReq)
 

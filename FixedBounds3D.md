@@ -1,5 +1,5 @@
 # [FixedBounds3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedBounds3D)
-**Base Class**: System.ValueType  
+**Base Class**: ValueType  
 
 ## Fields
 ###### public int minX

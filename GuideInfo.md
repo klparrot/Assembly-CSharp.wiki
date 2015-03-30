@@ -7,7 +7,7 @@
 
 ###### public string m_tag
 
-###### public [GuideInfo.Delay](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo.Delay) m_delayType
+###### public [Delay](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo.Delay) m_delayType
 
 ###### public int m_displayDelay
 

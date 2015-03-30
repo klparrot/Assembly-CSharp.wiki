@@ -13,9 +13,9 @@
 ## Methods
 ###### public static [SaveGameMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SaveGameMetaData) GetLatestSaveGame()
 
-###### public static System.Collections.Generic.List<[ColossalFramework.Packaging.Package.Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset)> GetMapsOnDisk()
+###### public static List\<[Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset)\> GetMapsOnDisk()
 
-###### public static System.Collections.Generic.List<[ColossalFramework.Packaging.Package.Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset)> GetSavesOnDisk()
+###### public static List\<[Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset)\> GetSavesOnDisk()
 
 ###### public static bool AreThereSaveGames()
 
@@ -25,5 +25,5 @@
 
 ###### public static bool AreThereMaps()
 
-###### public static System.IO.FileInfo[] GetFileInfo(string location)
+###### public static FileInfo[] GetFileInfo(string location)
 

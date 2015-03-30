@@ -1,5 +1,5 @@
-# [PropInfo.Variation](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.Variation)
-**Base Class**: System.ValueType  
+# [Variation](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.Variation)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) m_prop

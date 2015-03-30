@@ -1,5 +1,5 @@
-# [PathUnit.Position](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position)
-**Base Class**: System.ValueType  
+# [Position](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public ushort m_segment

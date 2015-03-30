@@ -1,5 +1,5 @@
-# [NaturalResourceManager.ResourceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.ResourceCell)
-**Base Class**: System.ValueType  
+# [ResourceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.ResourceCell)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public byte m_ore

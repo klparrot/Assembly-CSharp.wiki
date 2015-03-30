@@ -1,14 +1,14 @@
 # [GameAreaProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaProperties)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
-###### public [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_borderMaterial
+###### public Material m_borderMaterial
 
-###### public [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_areaMaterial
+###### public Material m_areaMaterial
 
-###### public [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_decorationMaterial
+###### public Material m_decorationMaterial
 
-###### public [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_directionArrow
+###### public Texture2D m_directionArrow
 
 ###### public [MessageInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageInfo) m_unlockMessage
 
@@ -37,7 +37,7 @@
 ## Methods
 ###### private void Awake()
 
-###### private System.Collections.IEnumerator InitializeProperties()
+###### private IEnumerator InitializeProperties()
 
 ###### private void OnDestroy()
 

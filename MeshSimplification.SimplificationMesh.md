@@ -1,14 +1,14 @@
-# [MeshSimplification.SimplificationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh)
-**Base Class**: System.ValueType  
+# [SimplificationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh)
+**Base Class**: ValueType  
 
 ## Fields
-###### public [UnityEngine.Vector3[]](http://docs.unity3d.com/ScriptReference/Vector3.html) vertices
+###### public Vector3[] vertices
 
 ###### public int[] triangles
 
-###### public [UnityEngine.Vector3[]](http://docs.unity3d.com/ScriptReference/Vector3.html) normals
+###### public Vector3[] normals
 
-###### public [UnityEngine.Vector4[]](http://docs.unity3d.com/ScriptReference/Vector4.html) tangents
+###### public Vector4[] tangents
 
-###### public [UnityEngine.Vector2[]](http://docs.unity3d.com/ScriptReference/Vector2.html) uv
+###### public Vector2[] uv
 

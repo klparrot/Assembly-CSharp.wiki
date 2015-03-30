@@ -1,21 +1,21 @@
 # [InfoProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoProperties)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_lightColor
+###### public Color m_lightColor
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_ambientColor
+###### public Color m_ambientColor
 
 ###### public float m_lightIntensity
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_neutralColor
+###### public Color m_neutralColor
 
-###### public InfoProperties.ModeProperties[] m_modeProperties
+###### public ModeProperties[] m_modeProperties
 
 ## Methods
 ###### private void Awake()
 
-###### private System.Collections.IEnumerator InitializeProperties()
+###### private IEnumerator InitializeProperties()
 
 ###### private void InitializeShaderProperties()
 

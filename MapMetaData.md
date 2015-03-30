@@ -8,11 +8,11 @@
 
 ###### public string mapName
 
-###### public System.DateTime timeStamp
+###### public DateTime timeStamp
 
-###### public [ColossalFramework.Packaging.Package.Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) imageRef
+###### public [Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) imageRef
 
-###### public [ColossalFramework.Packaging.Package.Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) steamPreviewRef
+###### public [Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) steamPreviewRef
 
 ###### public int publishedHash
 

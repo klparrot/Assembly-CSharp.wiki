@@ -2,12 +2,12 @@
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Fields
-###### private static ColossalFramework.PositionData`1[ItemClass.Zone][] kZones
+###### private static PositionData`1[] kZones
 
 ## Properties
-###### public [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service { get; }
+###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service { get; }
 
-###### public [ColossalFramework.UI.UIVerticalAlignment](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIVerticalAlignment) buttonsAlignment { get; }
+###### public [UIVerticalAlignment](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIVerticalAlignment) buttonsAlignment { get; }
 
 ## Methods
 ###### public static bool IsZoningPossible()
@@ -16,11 +16,11 @@
 
 ###### public void RefreshPanel()
 
-###### protected void OnButtonClicked([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp)
+###### protected void OnButtonClicked([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp)
 
 ###### private void SpawnEntry(string name, int index)
 
-###### public void OnTooltipHover([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### public void OnTooltipHover([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
-###### private void <Start>m__8C([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) sender, bool visible)
+###### private void <Start>m__8C([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) sender, bool visible)
 

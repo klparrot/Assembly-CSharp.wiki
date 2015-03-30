@@ -1,5 +1,5 @@
 # [ZoneManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneManager)
-**Base Class**: SimulationManagerBase<[ZoneManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneManager), [ZoneProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneProperties)>  
+**Base Class**: SimulationManagerBase\<[ZoneManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneManager), [ZoneProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 **Implements**: [ITerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ITerrainManager)  
 
@@ -8,9 +8,9 @@
 
 ###### public bool m_fullDemand
 
-###### public Array16<[ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock)> m_blocks
+###### public Array16\<[ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock)\> m_blocks
 
-###### public FastList<[ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock)> m_cachedBlocks
+###### public FastList\<[ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock)\> m_cachedBlocks
 
 ###### public ulong[] m_updatedBlocks
 
@@ -20,7 +20,7 @@
 
 ###### public int[] m_tmpXBuffer
 
-###### public [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_zoneMaterial
+###### public Material m_zoneMaterial
 
 ###### public int m_residentialDemand
 
@@ -77,7 +77,7 @@
 
 ###### public bool CheckLimits()
 
-###### public bool CreateBlock(out ushort block, ref [ColossalFramework.Math.Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int rows, uint buildIndex)
+###### public bool CreateBlock(out ushort block, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, Vector3 position, float angle, int rows, uint buildIndex)
 
 ###### private void InitializeBlock(ushort block, ref [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock) data)
 
@@ -89,9 +89,9 @@
 
 ###### public void UpdateBlocks(float minX, float minZ, float maxX, float maxZ)
 
-###### public void CheckSpace(ushort block, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int width, int length, ref ulong space1, ref ulong space2, ref ulong space3, ref ulong space4)
+###### public void CheckSpace(ushort block, Vector3 position, float angle, int width, int length, ref ulong space1, ref ulong space2, ref ulong space3, ref ulong space4)
 
-###### public bool CheckSpace([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int width, int length, out int offset)
+###### public bool CheckSpace(Vector3 position, float angle, int width, int length, out int offset)
 
 ###### public int GetIncomingResidentDemand()
 
@@ -109,9 +109,9 @@
 
 ###### public void TerrainUpdated([TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) heightArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) surfaceArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) zoneArea)
 
-###### public void GetData(FastList<[ColossalFramework.IO.IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)> data)
+###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
-###### public void UpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### string ISimulationManager.GetName()
 

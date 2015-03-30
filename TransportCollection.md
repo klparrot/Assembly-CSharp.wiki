@@ -1,5 +1,5 @@
 # [TransportCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportCollection)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
 ###### public TransportInfo[] m_prefabs
@@ -11,5 +11,5 @@
 
 ###### private void OnDestroy()
 
-###### private static System.Collections.IEnumerator InitializePrefabs(string name, TransportInfo[] prefabs, string[] replaces)
+###### private static IEnumerator InitializePrefabs(string name, TransportInfo[] prefabs, string[] replaces)
 

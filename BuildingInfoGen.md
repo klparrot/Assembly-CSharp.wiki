@@ -1,16 +1,16 @@
 # [BuildingInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoGen)
-**Base Class**: [UnityEngine.ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html)  
+**Base Class**: ScriptableObject  
 
 ## Fields
-###### public [UnityEngine.Vector2[]](http://docs.unity3d.com/ScriptReference/Vector2.html) m_baseArea
+###### public Vector2[] m_baseArea
 
-###### public [UnityEngine.Vector2[]](http://docs.unity3d.com/ScriptReference/Vector2.html) m_baseNormals
+###### public Vector2[] m_baseNormals
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_size
+###### public Vector3 m_size
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_min
+###### public Vector3 m_min
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_max
+###### public Vector3 m_max
 
 ###### public int m_walkWidth
 

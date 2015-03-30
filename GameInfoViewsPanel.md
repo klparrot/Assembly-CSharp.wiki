@@ -2,11 +2,11 @@
 **Base Class**: [InfoViewsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewsPanel)  
 
 ## Fields
-###### private [InfoManager.InfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.InfoMode) m_cachedMode
+###### private [InfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.InfoMode) m_cachedMode
 
 ###### private int m_cachedIndex
 
-###### private static ColossalFramework.PositionData`1[InfoManager.InfoMode][] kResources
+###### private static PositionData`1[] kResources
 
 ## Methods
 ###### public void RefreshPanel()

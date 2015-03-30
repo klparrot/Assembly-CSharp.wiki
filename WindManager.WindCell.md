@@ -1,5 +1,5 @@
-# [WindManager.WindCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindManager.WindCell)
-**Base Class**: System.ValueType  
+# [WindCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindManager.WindCell)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public ushort m_selfHeight

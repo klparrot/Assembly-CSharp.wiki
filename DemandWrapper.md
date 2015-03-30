@@ -1,11 +1,11 @@
 # [DemandWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/DemandWrapper)
-**Implements**: [ICities.IDemand](https://github.com/cities-skylines/ICities/wiki/ICities.IDemand)  
+**Implements**: [IDemand](https://github.com/cities-skylines/ICities/wiki/ICities.IDemand)  
 
 ## Fields
-###### private System.Collections.Generic.List<[ICities.IDemandExtension](https://github.com/cities-skylines/ICities/wiki/ICities.IDemandExtension)> m_DemandExtensions
+###### private List\<[IDemandExtension](https://github.com/cities-skylines/ICities/wiki/ICities.IDemandExtension)\> m_DemandExtensions
 
 ## Properties
-###### public [ICities.IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
+###### public [IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
 
 ## Methods
 ###### private void GetImplementations()

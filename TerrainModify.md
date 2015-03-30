@@ -11,21 +11,21 @@
 
 ###### private static void UpdateAreaImplementation()
 
-###### public static void ApplyQuad([UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) a, [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) b, [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) c, [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) d, [ItemClass.Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) zone, bool occupied, float angle, [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) pos, [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) xDir, [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) zDir, int xs, int xe, int zs, int ze)
+###### public static void ApplyQuad(Vector2 a, Vector2 b, Vector2 c, Vector2 d, [Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) zone, bool occupied, float angle, Vector2 pos, Vector2 xDir, Vector2 zDir, int xs, int xe, int zs, int ze)
 
-###### private static float GetAdjustedLength([UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) a, [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) b)
+###### private static float GetAdjustedLength(Vector2 a, Vector2 b)
 
-###### public static void ApplyQuad([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) a, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) b, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) c, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) d, [TerrainModify.Edges](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Edges) edges, [TerrainModify.Heights](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Heights) heights, [TerrainModify.Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) surface)
+###### public static void ApplyQuad(Vector3 a, Vector3 b, Vector3 c, Vector3 d, [Edges](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Edges) edges, [Heights](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Heights) heights, [Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) surface)
 
-###### private static float SqrOffset([UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) a, [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) b, [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) p)
+###### private static float SqrOffset(Vector2 a, Vector2 b, Vector2 p)
 
-###### private static float SqrOffset([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) ab, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pa)
+###### private static float SqrOffset(Vector3 ab, Vector3 pa)
 
-###### private static float SolveDown([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) a, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) b, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) r)
+###### private static float SolveDown(Vector3 a, Vector3 b, Vector3 r)
 
-###### public static void SolveDown([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) a, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) b, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) r, out float u, out float v, out float t)
+###### public static void SolveDown(Vector3 a, Vector3 b, Vector3 r, out float u, out float v, out float t)
 
-###### public static void ApplyQuad([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) a, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) b, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) c, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) d, [TerrainModify.Edges](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Edges) edges, [TerrainModify.Heights](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Heights) heights, float[] heightArray)
+###### public static void ApplyQuad(Vector3 a, Vector3 b, Vector3 c, Vector3 d, [Edges](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Edges) edges, [Heights](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Heights) heights, float[] heightArray)
 
-###### private static void ApplyQuad([ColossalFramework.Math.Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad, [TerrainModify.Edges](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Edges) edges, [TerrainModify.Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) surface)
+###### private static void ApplyQuad([Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad, [Edges](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Edges) edges, [Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) surface)
 

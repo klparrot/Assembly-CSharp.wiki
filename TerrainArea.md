@@ -15,9 +15,9 @@
 
 ###### public int m_maxZ
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_min
+###### public Vector3 m_min
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_max
+###### public Vector3 m_max
 
 ###### public short[] m_limits
 

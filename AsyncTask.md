@@ -2,7 +2,7 @@
 **Base Class**: [AsyncTaskBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTaskBase)  
 
 ## Fields
-###### private System.Collections.IEnumerator m_Action
+###### private IEnumerator m_Action
 
 ###### private object m_ReturnValue
 

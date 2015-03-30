@@ -1,8 +1,8 @@
-# [ServiceTypeGuide.ServiceTypeActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/ServiceTypeGuide.ServiceTypeActivationInfo)
-**Base Class**: [GuideTriggerBase.ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
+# [ServiceTypeActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/ServiceTypeGuide.ServiceTypeActivationInfo)
+**Base Class**: [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
 
 ## Fields
-###### protected [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) m_service
+###### protected [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) m_service
 
 ## Methods
 ###### public string GetName()

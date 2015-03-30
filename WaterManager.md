@@ -1,22 +1,22 @@
 # [WaterManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager)
-**Base Class**: SimulationManagerBase<[WaterManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager), [WaterProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterProperties)>  
+**Base Class**: SimulationManagerBase\<[WaterManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager), [WaterProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
-###### public WaterManager.Node[] m_nodeData
+###### public Node[] m_nodeData
 
-###### private WaterManager.Cell[] m_waterGrid
+###### private Cell[] m_waterGrid
 
-###### private WaterManager.PulseGroup[] m_waterPulseGroups
+###### private PulseGroup[] m_waterPulseGroups
 
-###### private WaterManager.PulseGroup[] m_sewagePulseGroups
+###### private PulseGroup[] m_sewagePulseGroups
 
-###### private WaterManager.PulseUnit[] m_waterPulseUnits
+###### private PulseUnit[] m_waterPulseUnits
 
-###### private WaterManager.PulseUnit[] m_sewagePulseUnits
+###### private PulseUnit[] m_sewagePulseUnits
 
-###### private [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_waterTexture
+###### private Texture2D m_waterTexture
 
 ###### private int m_waterPulseGroupCount
 
@@ -48,7 +48,7 @@
 
 ###### private bool m_waterMapVisible
 
-###### private [UnityEngine.Camera](http://docs.unity3d.com/ScriptReference/Camera.html) m_undergroundCamera
+###### private Camera m_undergroundCamera
 
 ###### public [BuildingTypeGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingTypeGuide) m_drainPipeMissingGuide
 
@@ -76,7 +76,7 @@
 
 ###### private void UpdateWaterMapping()
 
-###### protected void EndRenderingImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void EndRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### private void UpdateTexture()
 
@@ -84,19 +84,19 @@
 
 ###### public int TryDumpWater(ushort node, int rate, int max, byte waterPollution)
 
-###### public int TryDumpSewage([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, int rate, int max)
+###### public int TryDumpSewage(Vector3 pos, int rate, int max)
 
-###### private bool TryDumpSewageImpl([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, int x, int z, int rate, int max, ref int result)
+###### private bool TryDumpSewageImpl(Vector3 pos, int x, int z, int rate, int max, ref int result)
 
-###### public int TryFetchWater([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, int rate, int max, ref byte waterPollution)
+###### public int TryFetchWater(Vector3 pos, int rate, int max, ref byte waterPollution)
 
-###### private bool TryFetchWaterImpl([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, int x, int z, int rate, int max, ref int result, ref byte waterPollution)
+###### private bool TryFetchWaterImpl(Vector3 pos, int x, int z, int rate, int max, ref int result, ref byte waterPollution)
 
 ###### public int TryFetchSewage(ushort node, int rate, int max)
 
-###### public void CheckWater([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, out bool water, out bool sewage, out byte waterPollution)
+###### public void CheckWater(Vector3 pos, out bool water, out bool sewage, out byte waterPollution)
 
-###### private bool CheckWaterImpl([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, int x, int z, out bool water, out bool sewage, out byte waterPollution)
+###### private bool CheckWaterImpl(Vector3 pos, int x, int z, out bool water, out bool sewage, out byte waterPollution)
 
 ###### private ushort GetRootWaterGroup(ushort group)
 
@@ -106,9 +106,9 @@
 
 ###### private void MergeSewageGroups(ushort root, ushort merged)
 
-###### private void ConductWaterToCell(ref [WaterManager.Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.Cell) cell, ushort group, int x, int z)
+###### private void ConductWaterToCell(ref [Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.Cell) cell, ushort group, int x, int z)
 
-###### private void ConductSewageToCell(ref [WaterManager.Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.Cell) cell, ushort group, int x, int z)
+###### private void ConductSewageToCell(ref [Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.Cell) cell, ushort group, int x, int z)
 
 ###### private void ConductWaterToCells(ushort group, float worldX, float worldZ, float radius)
 
@@ -124,9 +124,9 @@
 
 ###### public void UpdateGrid(float minX, float minZ, float maxX, float maxZ)
 
-###### public void GetData(FastList<[ColossalFramework.IO.IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)> data)
+###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
-###### public void UpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### string ISimulationManager.GetName()
 
@@ -138,13 +138,13 @@
 
 ###### [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
 
-###### void IRenderableManager.BeginRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.BeginOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.UndergroundOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

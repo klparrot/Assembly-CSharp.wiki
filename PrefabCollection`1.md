@@ -1,17 +1,17 @@
-# [PrefabCollection<T>](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabCollection`1)
+# [PrefabCollection\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabCollection`1)
 
 ## Fields
-###### private static [ColossalFramework.IO.EncodedArray.UShort](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.EncodedArray.UShort) m_encodedArray
+###### private static [UShort](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.EncodedArray.UShort) m_encodedArray
 
 ###### private static object m_prefabLock
 
 ###### private static bool m_bindingsDirty
 
-###### private static FastList<PrefabCollection<T>> m_simulationPrefabs
+###### private static FastList\<PrefabData\\<T\\>\> m_simulationPrefabs
 
-###### private static FastList<PrefabCollection<T>> m_scenePrefabs
+###### private static FastList\<PrefabData\\<T\\>\> m_scenePrefabs
 
-###### private static System.Collections.Generic.Dictionary<string, PrefabCollection<T>> m_prefabDict
+###### private static Dictionary\<string, PrefabData\\<T\\>\> m_prefabDict
 
 ## Methods
 ###### public static int LoadedCount()
@@ -36,17 +36,17 @@
 
 ###### public static string PrefabName(uint index)
 
-###### public static void BeginSerialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public static void BeginSerialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
 ###### public static void Serialize(uint index)
 
-###### public static void EndSerialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public static void EndSerialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public static void BeginDeserialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public static void BeginDeserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
 ###### public static uint Deserialize()
 
-###### public static void EndDeserialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public static void EndDeserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
 ###### public static void BindPrefabs()
 

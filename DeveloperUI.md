@@ -1,5 +1,5 @@
 # [DeveloperUI](https://github.com/cities-skylines/Assembly-CSharp/wiki/DeveloperUI)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
 ###### private [CameraController](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController) m_cameraController
@@ -11,25 +11,25 @@
 
 ###### private void OnGUI()
 
-###### private System.Collections.IEnumerator SaveDecorationsCR()
+###### private IEnumerator SaveDecorationsCR()
 
-###### private System.Collections.IEnumerator StartRandomFire()
+###### private IEnumerator StartRandomFire()
 
-###### private System.Collections.IEnumerator RandomLevelUp()
+###### private IEnumerator RandomLevelUp()
 
-###### private System.Collections.IEnumerator RandomAbandon()
+###### private IEnumerator RandomAbandon()
 
-###### private System.Collections.IEnumerator RemoveBuildings()
+###### private IEnumerator RemoveBuildings()
 
-###### private System.Collections.IEnumerator ResetStatistics()
+###### private IEnumerator ResetStatistics()
 
-###### private System.Collections.IEnumerator UnlockNextProgressionMilestone()
+###### private IEnumerator UnlockNextProgressionMilestone()
 
-###### private System.Collections.IEnumerator UnlockAllProgressionMilestones()
+###### private IEnumerator UnlockAllProgressionMilestones()
 
-###### private System.Collections.IEnumerator UnlockAllMonumentMilestones()
+###### private IEnumerator UnlockAllMonumentMilestones()
 
-###### private System.Collections.IEnumerator UnlockAllWonderMilestones()
+###### private IEnumerator UnlockAllWonderMilestones()
 
-###### private System.Collections.IEnumerator GetMoney(int amount)
+###### private IEnumerator GetMoney(int amount)
 

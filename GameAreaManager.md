@@ -1,5 +1,5 @@
 # [GameAreaManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaManager)
-**Base Class**: SimulationManagerBase<[GameAreaManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaManager), [GameAreaProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaProperties)>  
+**Base Class**: SimulationManagerBase\<[GameAreaManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaManager), [GameAreaProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
@@ -10,15 +10,15 @@
 
 ###### public int[] m_areaGrid
 
-###### private [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_borderMesh
+###### private Mesh m_borderMesh
 
-###### private [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_areaTex
+###### private Texture2D m_areaTex
 
-###### private [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_borderMaterial
+###### private Material m_borderMaterial
 
-###### private [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_areaMaterial
+###### private Material m_areaMaterial
 
-###### private [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_decorationMaterial
+###### private Material m_decorationMaterial
 
 ###### private int ID_Color
 
@@ -58,7 +58,7 @@
 
 ###### public [AreasWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/AreasWrapper) m_AreasWrapper
 
-###### private static System.Action <>f__am$cache1B
+###### private static Action <>f__am$cache1B
 
 ###### public const float AREAGRID_CELL_SIZE = 1920
 
@@ -94,39 +94,39 @@
 
 ###### public void DestroyProperties([GameAreaProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaProperties) properties)
 
-###### private void OnLevelLoaded([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### private void OnLevelLoaded([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### private void UpdateAreaMapping()
 
 ###### private void UpdateAreaTexture()
 
-###### protected void BeginRenderingImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void BeginRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### private void Update()
 
-###### protected void BeginOverlayImpl([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void BeginOverlayImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### private void GenerateBorderMesh()
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetAreaPositionSmooth(int x, int z)
+###### public Vector3 GetAreaPositionSmooth(int x, int z)
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### public void UpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### private float CalculateBuildableArea(int tileX, int tileZ)
 
-###### public void GetData(FastList<[ColossalFramework.IO.IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)> data)
+###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public bool UnlockArea(int index)
 
-###### public bool ClampPoint(ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
+###### public bool ClampPoint(ref Vector3 position)
 
-###### public bool QuadOutOfArea([ColossalFramework.Math.Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad)
+###### public bool QuadOutOfArea([Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad)
 
-###### public bool PointOutOfArea([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) p)
+###### public bool PointOutOfArea(Vector3 p)
 
-###### public int GetAreaIndex([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) p)
+###### public int GetAreaIndex(Vector3 p)
 
 ###### public int GetArea(int x, int z)
 
@@ -150,7 +150,7 @@
 
 ###### public int ScalePopulationTarget(int originalTarget)
 
-###### private [UnityEngine.Bounds](http://docs.unity3d.com/ScriptReference/Bounds.html) GetFreeBounds()
+###### private Bounds GetFreeBounds()
 
 ###### private static void <UnlockArea>m__13B()
 
@@ -164,13 +164,13 @@
 
 ###### [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
 
-###### void IRenderableManager.BeginRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndRendering([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.BeginOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.UndergroundOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

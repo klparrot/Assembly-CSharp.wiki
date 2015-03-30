@@ -1,5 +1,5 @@
 # [ImmaterialResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager)
-**Base Class**: SimulationManagerBase<[ImmaterialResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager), [ImmaterialResourceProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceProperties)>  
+**Base Class**: SimulationManagerBase\<[ImmaterialResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager), [ImmaterialResourceProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
@@ -7,7 +7,7 @@
 
 ###### private ushort[] m_localTempResources
 
-###### private [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_resourceTexture
+###### private Texture2D m_resourceTexture
 
 ###### private int[] m_globalFinalResources
 
@@ -25,7 +25,7 @@
 
 ###### private bool m_modified
 
-###### private [ImmaterialResourceManager.Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) m_resourceMapVisible
+###### private [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) m_resourceMapVisible
 
 ###### public const float RESOURCEGRID_CELL_SIZE = 38,4
 
@@ -34,7 +34,7 @@
 ###### public const int RESOURCE_COUNT = 20
 
 ## Properties
-###### public [ImmaterialResourceManager.Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) ResourceMapVisible { get; set; }
+###### public [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) ResourceMapVisible { get; set; }
 
 ## Methods
 ###### protected void Awake()
@@ -55,9 +55,9 @@
 
 ###### private void AddResource(ref int buffer, int rate)
 
-###### public int AddResource([ImmaterialResourceManager.Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, int rate, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius)
+###### public int AddResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, int rate, Vector3 position, float radius)
 
-###### public int AddResource([ImmaterialResourceManager.Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, int rate)
+###### public int AddResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, int rate)
 
 ###### public static int CalculateResourceEffect(int resourceRate, int middleRate, int maxRate, int middleEffect, int maxEffect)
 
@@ -65,17 +65,17 @@
 
 ###### private static void CalculateTotalResources(int[] buffer, int[] bufferMul, int[] target)
 
-###### public void CheckResource([ImmaterialResourceManager.Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out int local, out int total)
+###### public void CheckResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, Vector3 position, out int local, out int total)
 
-###### public void CheckLocalResource([ImmaterialResourceManager.Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out int local)
+###### public void CheckLocalResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, Vector3 position, out int local)
 
-###### public void CheckLocalResources([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out ushort[] resources, out int index)
+###### public void CheckLocalResources(Vector3 position, out ushort[] resources, out int index)
 
-###### public void CheckTotalResource([ImmaterialResourceManager.Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, out int total)
+###### public void CheckTotalResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource, out int total)
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### public void GetData(FastList<[ColossalFramework.IO.IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)> data)
+###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### string ISimulationManager.GetName()
 

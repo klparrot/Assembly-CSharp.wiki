@@ -1,5 +1,5 @@
 # [WaterSimulation](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
 ###### public [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) m_waterProfiler
@@ -12,9 +12,9 @@
 
 ###### private uint m_waterFrameIndex2
 
-###### private [WaterSimulation.Status](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation.Status) m_simulationStatus
+###### private [Status](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation.Status) m_simulationStatus
 
-###### private System.Threading.Thread m_simulationThread
+###### private Thread m_simulationThread
 
 ###### private object m_simulationBufferLock
 
@@ -36,15 +36,15 @@
 
 ###### private int m_finalPollutionDisposeRate
 
-###### private WaterSimulation.Cell[][] m_waterBuffers
+###### private Cell[][] m_waterBuffers
 
-###### public [UnityEngine.Color32[][]](http://docs.unity3d.com/ScriptReference/Color32[].html) m_heightMaps
+###### public Color32[][] m_heightMaps
 
-###### public [UnityEngine.Color32[][]](http://docs.unity3d.com/ScriptReference/Color32[].html) m_surfaceMapsA
+###### public Color32[][] m_surfaceMapsA
 
-###### public [UnityEngine.Color32[][]](http://docs.unity3d.com/ScriptReference/Color32[].html) m_surfaceMapsB
+###### public Color32[][] m_surfaceMapsB
 
-###### public FastList<[WaterSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSource)> m_waterSources
+###### public FastList\<[WaterSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSource)\> m_waterSources
 
 ###### public float m_currentSeaLevel
 
@@ -57,7 +57,7 @@
 ###### public const float MAX_SEA_LEVEL = 500
 
 ## Methods
-###### public WaterSimulation.Cell[] BeginRead()
+###### public Cell[] BeginRead()
 
 ###### public void EndRead()
 
@@ -101,7 +101,7 @@
 
 ###### private uint CountWaterExists(int minX, int minZ, int maxX, int maxZ, ulong[] waterExists)
 
-###### private void FillHeightMap(int minX, int minZ, int maxX, int maxZ, [UnityEngine.Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) target, int xOffset, int zOffset, WaterSimulation.Cell[] buffer, ulong[] waterExists)
+###### private void FillHeightMap(int minX, int minZ, int maxX, int maxZ, Color32[] target, int xOffset, int zOffset, Cell[] buffer, ulong[] waterExists)
 
-###### private void FillSurfaceMap(int minX, int minZ, int maxX, int maxZ, [UnityEngine.Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) targetA, [UnityEngine.Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) targetB, int xOffset, int zOffset, WaterSimulation.Cell[] buffer, ulong[] waterExists)
+###### private void FillSurfaceMap(int minX, int minZ, int maxX, int maxZ, Color32[] targetA, Color32[] targetB, int xOffset, int zOffset, Cell[] buffer, ulong[] waterExists)
 

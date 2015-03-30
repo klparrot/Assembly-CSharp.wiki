@@ -1,5 +1,5 @@
-# [WaterManager.PulseGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.PulseGroup)
-**Base Class**: System.ValueType  
+# [PulseGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.PulseGroup)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public uint m_origPressure

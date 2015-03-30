@@ -9,7 +9,7 @@
 ###### public static string applicationVersion { get; }
 
 ## Methods
-###### public static System.Type ResolveLegacyType(string type)
+###### public static Type ResolveLegacyType(string type)
 
 ###### public static string ResolveLegacyPrefab(string name)
 

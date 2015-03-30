@@ -1,5 +1,5 @@
-# [TransferManager.TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer)
-**Base Class**: System.ValueType  
+# [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public uint m_flags
@@ -41,7 +41,7 @@
 
 ###### public int PositionZ { get; set; }
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) Position { get; set; }
+###### public Vector3 Position { get; set; }
 
 ###### public ushort Building { get; set; }
 

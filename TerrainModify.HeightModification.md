@@ -1,5 +1,5 @@
-# [TerrainModify.HeightModification](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.HeightModification)
-**Base Class**: System.ValueType  
+# [HeightModification](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.HeightModification)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public float m_target

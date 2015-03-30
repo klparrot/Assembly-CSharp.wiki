@@ -6,13 +6,13 @@
 
 ###### public [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_UnlockMilestone
 
-###### public [ItemClass.Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
+###### public [Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
 
-###### public [ItemClass.Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
+###### public [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
 
 ###### public bool m_AssetEditorTemplate
 
-###### public [BuildingInfo.PlacementMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.PlacementMode) m_placementMode
+###### public [PlacementMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.PlacementMode) m_placementMode
 
 ###### public int m_cellWidth
 
@@ -34,33 +34,33 @@
 
 ###### public bool m_autoRemove
 
-###### public [UnityEngine.Vector2[]](http://docs.unity3d.com/ScriptReference/Vector2.html) m_pavementAreas
+###### public Vector2[] m_pavementAreas
 
-###### public TerrainModify.Surface[] m_cellSurfaces
+###### public Surface[] m_cellSurfaces
 
-###### public BuildingInfo.Prop[] m_props
+###### public Prop[] m_props
 
-###### public BuildingInfo.MeshInfo[] m_subMeshes
+###### public MeshInfo[] m_subMeshes
 
-###### public BuildingInfo.PathInfo[] m_paths
+###### public PathInfo[] m_paths
 
 ###### public [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) m_customLoopSound
 
 ###### public [BuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI) m_buildingAI
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color0
+###### public Color m_color0
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color1
+###### public Color m_color1
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color2
+###### public Color m_color2
 
-###### public [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color3
+###### public Color m_color3
 
 ###### public [BuildingTypeGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingTypeGuide) m_notUsedGuide
 
 ###### public float m_renderSize
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_centerOffset
+###### public Vector3 m_centerOffset
 
 ###### public bool m_lodMissing
 
@@ -68,31 +68,31 @@
 
 ###### public int m_treeLayers
 
-###### public BuildingInfo.Prop[] m_enterDoors
+###### public Prop[] m_enterDoors
 
-###### public BuildingInfo.Prop[] m_exitDoors
+###### public Prop[] m_exitDoors
 
-###### public BuildingInfo.Prop[] m_specialPlaces
+###### public Prop[] m_specialPlaces
 
 ###### public float m_maxPropDistance
 
 ###### public float m_maxHeightOffset
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_size
+###### public Vector3 m_size
 
 ###### public bool m_hasPedestrianPaths
 
-###### public [ColossalFramework.SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_unlocked
+###### public [SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_unlocked
 
 ###### public bool m_alreadyUnlocked
 
-###### private [UnityEngine.Animator](http://docs.unity3d.com/ScriptReference/Animator.html) m_animator
+###### private Animator m_animator
 
-###### private [UnityEngine.Renderer[]](http://docs.unity3d.com/ScriptReference/Renderer.html) m_renderers
+###### private Renderer[] m_renderers
 
 ###### public static bool m_renderFloors
 
-###### private static [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_propDecalSceneMaterial
+###### private static Material m_propDecalSceneMaterial
 
 ###### public const int WidthCount = 4
 
@@ -113,29 +113,29 @@
 
 ###### public void DestroyPrefabInstance()
 
-###### public void SetRenderParameters([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [UnityEngine.Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation, [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) buildingState, [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) objectIndex, float active, [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
+###### public void SetRenderParameters(Vector3 position, Quaternion rotation, Vector4 buildingState, Vector4 objectIndex, float active, Color color)
 
-###### public void SetRenderParameters([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [UnityEngine.Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation, [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) buildingState, [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) objectIndex, int state, [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
+###### public void SetRenderParameters(Vector3 position, Quaternion rotation, Vector4 buildingState, Vector4 objectIndex, int state, Color color)
 
 ###### public void CheckReferences()
 
 ###### public void CalculateGeneratedInfo()
 
-###### public void CalculateGeneratedInfo([UnityEngine.MeshFilter[]](http://docs.unity3d.com/ScriptReference/MeshFilter.html) filters, [UnityEngine.SkinnedMeshRenderer[]](http://docs.unity3d.com/ScriptReference/SkinnedMeshRenderer.html) renderers2)
+###### public void CalculateGeneratedInfo(MeshFilter[] filters, SkinnedMeshRenderer[] renderers2)
 
 ###### private void OnDrawGizmosSelected()
 
 ###### protected void LateUpdate()
 
-###### public void InitMeshData([UnityEngine.Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) rgbAtlas, [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) xysAtlas, [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) aciAtlas)
+###### public void InitMeshData(Rect atlasRect, Texture2D rgbAtlas, Texture2D xysAtlas, Texture2D aciAtlas)
 
 ###### public void LoadDecorations()
 
 ###### public void SaveDecorations()
 
-###### public void ReadMesh(out [UnityEngine.Vector3[]](http://docs.unity3d.com/ScriptReference/Vector3.html) vertices, out int[] triangles)
+###### public void ReadMesh(out Vector3[] vertices, out int[] triangles)
 
-###### public void RenderMesh([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderMesh([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### public string GetLocalizedTitle()
 
@@ -149,7 +149,7 @@
 
 ###### public void EnsureCellSurface()
 
-###### public void SetCellSurface(int index, [TerrainModify.Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) surface)
+###### public void SetCellSurface(int index, [Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) surface)
 
 ###### public int GetWidth()
 
@@ -169,9 +169,9 @@
 
 ###### public [PrefabAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabAI) GetAI()
 
-###### public [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
+###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
 
-###### public [ItemClass.SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
+###### public [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
 
 ###### public [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) GetUnlockMilestone()
 

@@ -1,10 +1,10 @@
 # [WaterSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSource)
-**Base Class**: System.ValueType  
+**Base Class**: ValueType  
 
 ## Fields
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_inputPosition
+###### public Vector3 m_inputPosition
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_outputPosition
+###### public Vector3 m_outputPosition
 
 ###### public ushort m_type
 
@@ -27,7 +27,7 @@
 ###### public const ushort TYPE_FACILITY = 2
 
 ## Methods
-###### public void Serialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Serialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public void Deserialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Deserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 

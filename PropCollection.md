@@ -1,5 +1,5 @@
 # [PropCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropCollection)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
 ###### public PropInfo[] m_prefabs
@@ -11,5 +11,5 @@
 
 ###### private void OnDestroy()
 
-###### private static System.Collections.IEnumerator InitializePrefabs(string name, PropInfo[] prefabs, string[] replaces)
+###### private static IEnumerator InitializePrefabs(string name, PropInfo[] prefabs, string[] replaces)
 

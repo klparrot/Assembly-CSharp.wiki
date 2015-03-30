@@ -1,10 +1,10 @@
 # [LoadSaveStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadSaveStatus)
-**Base Class**: [ColossalFramework.UI.UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
+**Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields
-###### public [ColossalFramework.UI.UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Text
+###### public [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Text
 
-###### public [UnityEngine.Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_Sprite
+###### public Transform m_Sprite
 
 ###### public float m_RotationSpeed
 

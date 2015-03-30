@@ -1,4 +1,4 @@
-# [CityNameGroups.Environment](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityNameGroups.Environment)
+# [Environment](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityNameGroups.Environment)
 
 ## Fields
 ###### public string m_name

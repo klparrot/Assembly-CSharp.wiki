@@ -1,5 +1,5 @@
 # [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData)
-**Base Class**: System.ValueType  
+**Base Class**: ValueType  
 
 ## Fields
 ###### public int m_defaultCalls

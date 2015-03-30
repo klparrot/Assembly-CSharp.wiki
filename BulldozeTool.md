@@ -2,9 +2,9 @@
 **Base Class**: [DefaultTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/DefaultTool)  
 
 ## Fields
-###### private [BulldozeTool.Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/BulldozeTool.Mode) m_bulldozingMode
+###### private [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/BulldozeTool.Mode) m_bulldozingMode
 
-###### private [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) m_bulldozingService
+###### private [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) m_bulldozingService
 
 ###### private [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) m_lastInstance
 
@@ -16,13 +16,13 @@
 
 ###### public [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) m_lastNetInfo
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lastStartPos
+###### public Vector3 m_lastStartPos
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lastEndPos
+###### public Vector3 m_lastEndPos
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lastStartDir
+###### public Vector3 m_lastStartDir
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lastEndDir
+###### public Vector3 m_lastEndDir
 
 ## Methods
 ###### protected void Awake()
@@ -35,59 +35,59 @@
 
 ###### protected void OnToolUpdate()
 
-###### private [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetSegmentPosition(ushort segment)
+###### private Vector3 GetSegmentPosition(ushort segment)
 
 ###### protected void OnToolLateUpdate()
 
-###### private System.Collections.IEnumerator CancelBulldoze()
+###### private IEnumerator CancelBulldoze()
 
-###### private System.Collections.IEnumerator DeleteNode(ushort node)
+###### private IEnumerator DeleteNode(ushort node)
 
 ###### private void DeleteNodeImpl(ushort node)
 
-###### private System.Collections.IEnumerator DeleteSegment(ushort segment, ushort segment2)
+###### private IEnumerator DeleteSegment(ushort segment, ushort segment2)
 
 ###### private void DeleteSegmentImpl(ushort segment)
 
-###### private System.Collections.IEnumerator TryDeleteBuilding(ushort building)
+###### private IEnumerator TryDeleteBuilding(ushort building)
 
-###### private System.Collections.IEnumerator DeleteBuilding(ushort building)
+###### private IEnumerator DeleteBuilding(ushort building)
 
 ###### private void DeleteBuildingImpl(ushort building)
 
-###### private System.Collections.IEnumerator DeleteProp(ushort prop)
+###### private IEnumerator DeleteProp(ushort prop)
 
 ###### private void DeletePropImpl(ushort prop)
 
-###### private System.Collections.IEnumerator DeleteTree(uint tree)
+###### private IEnumerator DeleteTree(uint tree)
 
 ###### private void DeleteTreeImpl(uint tree)
 
-###### private System.Collections.IEnumerator DeleteLine(ushort line)
+###### private IEnumerator DeleteLine(ushort line)
 
 ###### private void DeleteLineImpl(ushort line)
 
 ###### public bool GetTerrainIgnore()
 
-###### public [NetNode.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) GetNodeIgnoreFlags()
+###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) GetNodeIgnoreFlags()
 
-###### public [NetSegment.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) GetSegmentIgnoreFlags()
+###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) GetSegmentIgnoreFlags()
 
-###### public [Building.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) GetBuildingIgnoreFlags()
+###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) GetBuildingIgnoreFlags()
 
-###### public [TreeInstance.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInstance.Flags) GetTreeIgnoreFlags()
+###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInstance.Flags) GetTreeIgnoreFlags()
 
-###### public [PropInstance.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInstance.Flags) GetPropIgnoreFlags()
+###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInstance.Flags) GetPropIgnoreFlags()
 
-###### public [Vehicle.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Flags) GetVehicleIgnoreFlags()
+###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Flags) GetVehicleIgnoreFlags()
 
-###### public [VehicleParked.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleParked.Flags) GetParkedVehicleIgnoreFlags()
+###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleParked.Flags) GetParkedVehicleIgnoreFlags()
 
-###### public [CitizenInstance.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Flags) GetCitizenIgnoreFlags()
+###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Flags) GetCitizenIgnoreFlags()
 
-###### public [TransportLine.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLine.Flags) GetTransportIgnoreFlags()
+###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLine.Flags) GetTransportIgnoreFlags()
 
-###### public [District.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/District.Flags) GetDistrictIgnoreFlags()
+###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/District.Flags) GetDistrictIgnoreFlags()
 
 ###### public void SimulationStep()
 
@@ -95,5 +95,5 @@
 
 ###### private int GetSegmentRefundAmount(ushort segment)
 
-###### protected bool CheckBuilding(ushort building, ref [ToolBase.ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) errors)
+###### protected bool CheckBuilding(ushort building, ref [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) errors)
 

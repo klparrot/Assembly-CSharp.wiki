@@ -1,9 +1,9 @@
 # [GuideManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideManager)
-**Base Class**: SimulationManagerBase<[GuideManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideManager), [GuideController](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideController)>  
+**Base Class**: SimulationManagerBase\<[GuideManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideManager), [GuideController](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideController)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
-###### private [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_tutorialPanel
+###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_tutorialPanel
 
 ###### private [GuideTriggerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase) m_currentTrigger
 
@@ -17,7 +17,7 @@
 
 ###### private bool m_tutorialMessages
 
-###### private [ColossalFramework.SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_TutorialMessages
+###### private [SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_TutorialMessages
 
 ###### public ServiceTypeGuide[] m_serviceNotUsed
 
@@ -61,27 +61,27 @@
 
 ###### private void Update()
 
-###### private void ShowTutorialPanel([GuideTriggerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase) trigger, [GuideTriggerBase.ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo) activationInfo)
+###### private void ShowTutorialPanel([GuideTriggerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase) trigger, [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo) activationInfo)
 
 ###### private void HideTutorialPanel([GuideTriggerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase) trigger)
 
 ###### public void InfoViewUsed()
 
-###### private System.Collections.IEnumerator DisableGuide([GenericGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericGuide) guide)
+###### private IEnumerator DisableGuide([GenericGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericGuide) guide)
 
 ###### public bool CanActivate([GuideInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo) guideInfo)
 
-###### public void Activate([GuideTriggerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase) trigger, [GuideTriggerBase.ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo) activationInfo)
+###### public void Activate([GuideTriggerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase) trigger, [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo) activationInfo)
 
 ###### public void Deactivate([GuideTriggerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase) trigger)
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### private void ServiceStep([GuideController](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideController) guideController, [ItemClass.Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
+###### private void ServiceStep([GuideController](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideController) guideController, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
 
-###### public void GetData(FastList<[ColossalFramework.IO.IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)> data)
+###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
-###### public void UpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### private void <SimulationStepImpl>m__142()
 

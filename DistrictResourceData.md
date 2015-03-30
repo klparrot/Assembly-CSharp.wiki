@@ -1,5 +1,5 @@
 # [DistrictResourceData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictResourceData)
-**Base Class**: System.ValueType  
+**Base Class**: ValueType  
 
 ## Fields
 ###### public uint m_tempOre
@@ -39,7 +39,7 @@
 
 ###### public void Reset()
 
-###### public void Serialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Serialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public void Deserialize([ColossalFramework.IO.DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Deserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 

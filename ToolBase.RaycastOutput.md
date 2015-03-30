@@ -1,8 +1,8 @@
-# [ToolBase.RaycastOutput](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.RaycastOutput)
-**Base Class**: System.ValueType  
+# [RaycastOutput](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.RaycastOutput)
+**Base Class**: ValueType  
 
 ## Fields
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_hitPos
+###### public Vector3 m_hitPos
 
 ###### public int m_transportStopIndex
 

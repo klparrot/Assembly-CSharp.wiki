@@ -1,5 +1,5 @@
-# [NetNodeInstanceGuide.NetNodeInstanceActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNodeInstanceGuide.NetNodeInstanceActivationInfo)
-**Base Class**: [GuideTriggerBase.ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
+# [NetNodeInstanceActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNodeInstanceGuide.NetNodeInstanceActivationInfo)
+**Base Class**: [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
 
 ## Fields
 ###### protected ushort m_nodeID

@@ -1,13 +1,13 @@
 # [RuntimeMeshUtils](https://github.com/cities-skylines/Assembly-CSharp/wiki/RuntimeMeshUtils)
 
 ## Methods
-###### public static void TransformMesh([UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) source, [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) dest, [UnityEngine.Matrix4x4](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) trans)
+###### public static void TransformMesh(Mesh source, Mesh dest, Matrix4x4 trans)
 
-###### public static [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) CopyMesh([UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) mesh)
+###### public static Mesh CopyMesh(Mesh mesh)
 
-###### public static void ResetMesh([UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) source, [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) dest)
+###### public static void ResetMesh(Mesh source, Mesh dest)
 
-###### public static [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) CalculatePivotOffset([UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) source)
+###### public static Vector3 CalculatePivotOffset(Mesh source)
 
-###### public static void ProcessMeshTransform([UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) source, [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) dest, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) scale, bool adjustPivot, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) rotation)
+###### public static void ProcessMeshTransform(Mesh source, Mesh dest, Vector3 scale, bool adjustPivot, Vector3 rotation)
 

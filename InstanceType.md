@@ -1,8 +1,8 @@
 # [InstanceType](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceType)
-**Base Class**: System.Enum  
-**Implements**: System.IComparable  
-**Implements**: System.IFormattable  
-**Implements**: System.IConvertible  
+**Base Class**: Enum  
+**Implements**: IComparable  
+**Implements**: IFormattable  
+**Implements**: IConvertible  
 
 ## Fields
 ###### public byte value__

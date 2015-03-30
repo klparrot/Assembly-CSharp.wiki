@@ -1,5 +1,5 @@
-# [EconomyManager.Loan](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager.Loan)
-**Base Class**: System.ValueType  
+# [Loan](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager.Loan)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public int m_amountTaken

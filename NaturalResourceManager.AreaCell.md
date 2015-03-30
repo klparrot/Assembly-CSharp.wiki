@@ -1,5 +1,5 @@
-# [NaturalResourceManager.AreaCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.AreaCell)
-**Base Class**: System.ValueType  
+# [AreaCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.AreaCell)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public uint m_tempOre

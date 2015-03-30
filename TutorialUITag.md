@@ -3,22 +3,22 @@
 **Implements**: [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag)  
 
 ## Fields
-###### public [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_ParentOverride
+###### public [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_ParentOverride
 
-###### private [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_Target
+###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_Target
 
-###### private [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_LastKnowPosition
+###### private Vector3 m_LastKnowPosition
 
 ###### private const float kEpsilon = 0,001
 
 ## Properties
 ###### public bool isDynamic { get; }
 
-###### public [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) finalTarget { get; }
+###### public [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) finalTarget { get; }
 
-###### public [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) target { get; }
+###### public [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) target { get; }
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position { get; }
+###### public Vector3 position { get; }
 
 ## Methods
 ###### private bool IsEqual(float a, float b)
@@ -29,7 +29,7 @@
 
 ###### private bool GreaterThan(float a, float b)
 
-###### private bool IsClipped([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) next, [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) parent, out [TutorialUITag.ClipDirection](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialUITag.ClipDirection) dir)
+###### private bool IsClipped([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) next, [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) parent, out [ClipDirection](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialUITag.ClipDirection) dir)
 
 ###### protected void OnEnable()
 

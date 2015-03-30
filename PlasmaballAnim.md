@@ -1,5 +1,5 @@
 # [PlasmaballAnim](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlasmaballAnim)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
 ###### public float textureSpeed

@@ -1,13 +1,13 @@
 # [SerializableDataWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/SerializableDataWrapper)
-**Implements**: [ICities.ISerializableData](https://github.com/cities-skylines/ICities/wiki/ICities.ISerializableData)  
+**Implements**: [ISerializableData](https://github.com/cities-skylines/ICities/wiki/ICities.ISerializableData)  
 
 ## Fields
 ###### private [SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager) m_simulationManager
 
-###### private System.Collections.Generic.List<[ICities.ISerializableDataExtension](https://github.com/cities-skylines/ICities/wiki/ICities.ISerializableDataExtension)> m_SerializableDataExtensions
+###### private List\<[ISerializableDataExtension](https://github.com/cities-skylines/ICities/wiki/ICities.ISerializableDataExtension)\> m_SerializableDataExtensions
 
 ## Properties
-###### public [ICities.IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
+###### public [IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
 
 ## Methods
 ###### private void GetImplementations()

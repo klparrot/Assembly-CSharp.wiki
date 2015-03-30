@@ -1,10 +1,10 @@
 # [CreditsScroller](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller)
-**Base Class**: [ColossalFramework.UI.UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
+**Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields
 ###### public [MainMenu](https://github.com/cities-skylines/Assembly-CSharp/wiki/MainMenu) m_MainMenu
 
-###### public [UnityEngine.Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_BackgroundColor
+###### public Color32 m_BackgroundColor
 
 ###### public float m_ScrollSpeed
 
@@ -22,19 +22,19 @@
 
 ###### private bool m_Scrolling
 
-###### private [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_LastItem
+###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_LastItem
 
 ###### private float m_LastTime
 
-###### private [ColossalFramework.UI.UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) m_Panel
+###### private [UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) m_Panel
 
 ###### private float m_CurrentScrollPos
 
 ###### public int m_DefaultSpaceHeight
 
-###### public [CreditsScroller.TagInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagInfo) m_DefaultTag
+###### public [TagInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagInfo) m_DefaultTag
 
-###### public CreditsScroller.TagInfo[] m_Tags
+###### public TagInfo[] m_Tags
 
 ###### private float m_CurrentYPosition
 
@@ -49,23 +49,23 @@
 
 ###### private void LateUpdate()
 
-###### private void OnVisibilityChanged([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
+###### private void OnVisibilityChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
 
 ###### public void StopScrolling()
 
 ###### public void StartScrolling()
 
-###### public void OnMouseDown([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) component, [ColossalFramework.UI.UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### public void OnMouseDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) component, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
-###### public void OnKeyDown([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [ColossalFramework.UI.UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
+###### public void OnKeyDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
 
-###### private [CreditsScroller.TagInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagInfo) GetTagInfo(string tagName)
+###### private [TagInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagInfo) GetTagInfo(string tagName)
 
-###### private [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) AddImage([CreditsScroller.TagInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagInfo) tagInfo, string content)
+###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) AddImage([TagInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagInfo) tagInfo, string content)
 
-###### private [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) AddText([CreditsScroller.TagInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagInfo) tagInfo, string content)
+###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) AddText([TagInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagInfo) tagInfo, string content)
 
-###### private void AddSpace([CreditsScroller.TagInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagInfo) tagInfo)
+###### private void AddSpace([TagInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagInfo) tagInfo)
 
 ###### private void InitTexts()
 

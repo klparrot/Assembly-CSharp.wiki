@@ -2,7 +2,7 @@
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields
-###### private [UnityEngine.Ray](http://docs.unity3d.com/ScriptReference/Ray.html) m_mouseRay
+###### private Ray m_mouseRay
 
 ###### private float m_mouseRayLength
 
@@ -19,7 +19,7 @@
 
 ###### protected void OnToolLateUpdate()
 
-###### public System.Collections.IEnumerator UnlockArea(int mouseArea)
+###### public IEnumerator UnlockArea(int mouseArea)
 
 ###### public void SimulationStep()
 

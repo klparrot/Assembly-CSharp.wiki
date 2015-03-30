@@ -1,15 +1,15 @@
 # [AreasWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/AreasWrapper)
-**Implements**: [ICities.IAreas](https://github.com/cities-skylines/ICities/wiki/ICities.IAreas)  
+**Implements**: [IAreas](https://github.com/cities-skylines/ICities/wiki/ICities.IAreas)  
 
 ## Fields
 ###### private [GameAreaManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaManager) m_gameAreaManager
 
-###### private System.Collections.Generic.List<[ICities.IAreasExtension](https://github.com/cities-skylines/ICities/wiki/ICities.IAreasExtension)> m_AreasExtensions
+###### private List\<[IAreasExtension](https://github.com/cities-skylines/ICities/wiki/ICities.IAreasExtension)\> m_AreasExtensions
 
-###### private static System.Action <>f__am$cache2
+###### private static Action <>f__am$cache2
 
 ## Properties
-###### public [ICities.IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
+###### public [IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
 
 ###### public int startTileX { get; }
 
@@ -42,7 +42,7 @@
 
 ###### public void UnlockArea(int x, int z, bool requireMoney)
 
-###### private System.Collections.IEnumerator UnlockAreaAction(int x, int z, bool requireMoney)
+###### private IEnumerator UnlockAreaAction(int x, int z, bool requireMoney)
 
 ###### private void UnlockAreaImpl(int x, int z, bool requireMoney)
 

@@ -1,5 +1,5 @@
-# [WaterSimulation.Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation.Cell)
-**Base Class**: System.ValueType  
+# [Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation.Cell)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public ushort m_height

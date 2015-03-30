@@ -1,6 +1,6 @@
 # [UIDateTimeWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIDateTimeWrapper)
-**Base Class**: UIWrapper<System.DateTime>  
+**Base Class**: UIWrapper\<DateTime\>  
 
 ## Methods
-###### public void Check(System.DateTime newVal)
+###### public void Check(DateTime newVal)
 

@@ -7,7 +7,7 @@
 
 ###### public int m_peakStepDuration
 
-###### private System.Diagnostics.Stopwatch m_stopwatch
+###### private Stopwatch m_stopwatch
 
 ###### private int m_averageStepBuffer
 

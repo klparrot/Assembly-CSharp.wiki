@@ -1,4 +1,4 @@
-# [TreeInfo.Variation](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo.Variation)
+# [Variation](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo.Variation)
 
 ## Fields
 ###### public [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) m_tree

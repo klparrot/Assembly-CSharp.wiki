@@ -1,5 +1,5 @@
-# [DistrictManager.TempDistrictData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.TempDistrictData)
-**Base Class**: System.ValueType  
+# [TempDistrictData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.TempDistrictData)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public int m_averageX

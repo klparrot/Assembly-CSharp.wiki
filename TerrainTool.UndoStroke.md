@@ -1,5 +1,5 @@
-# [TerrainTool.UndoStroke](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.UndoStroke)
-**Base Class**: System.ValueType  
+# [UndoStroke](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.UndoStroke)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public int xmin

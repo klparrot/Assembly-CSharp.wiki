@@ -1,6 +1,6 @@
 # [CustomizablePropertyAttribute](https://github.com/cities-skylines/Assembly-CSharp/wiki/CustomizablePropertyAttribute)
-**Base Class**: System.Attribute  
-**Implements**: System.Runtime.InteropServices._Attribute  
+**Base Class**: Attribute  
+**Implements**: _Attribute  
 
 ## Fields
 ###### private string m_Name

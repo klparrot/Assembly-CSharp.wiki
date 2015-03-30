@@ -1,15 +1,15 @@
-# [MeshSimplification.CellStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus)
-**Base Class**: System.Enum  
-**Implements**: System.IComparable  
-**Implements**: System.IFormattable  
-**Implements**: System.IConvertible  
+# [CellStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus)
+**Base Class**: Enum  
+**Implements**: IComparable  
+**Implements**: IFormattable  
+**Implements**: IConvertible  
 
 ## Fields
 ###### public int value__
 
-###### public const [MeshSimplification.CellStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus) OUTSIDE = -1
+###### public const [CellStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus) OUTSIDE = -1
 
-###### public const [MeshSimplification.CellStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus) INSIDE = 0
+###### public const [CellStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus) INSIDE = 0
 
-###### public const [MeshSimplification.CellStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus) PROCESSED = 2
+###### public const [CellStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus) PROCESSED = 2
 

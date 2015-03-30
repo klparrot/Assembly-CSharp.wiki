@@ -24,30 +24,30 @@
 
 ###### public float m_maxSpawnAngle
 
-###### protected [UnityEngine.GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_effectObject
+###### protected GameObject m_effectObject
 
 ###### protected [ParticleEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/ParticleEffect) m_effectComponent
 
-###### protected [UnityEngine.ParticleSystem](http://docs.unity3d.com/ScriptReference/ParticleSystem.html) m_particleSystem
+###### protected ParticleSystem m_particleSystem
 
-###### protected [UnityEngine.ParticleSystem[]](http://docs.unity3d.com/ScriptReference/ParticleSystem.html) m_particleSystems
+###### protected ParticleSystem[] m_particleSystems
 
 ## Methods
 ###### private void Awake()
 
-###### public void RenderEffect([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [EffectInfo.SpawnArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo.SpawnArea) area, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) velocity, float acceleration, float magnitude, float timeDelta, [RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderEffect([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [SpawnArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo.SpawnArea) area, Vector3 velocity, float acceleration, float magnitude, float timeDelta, [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public void EmitParticles([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [EffectInfo.SpawnArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo.SpawnArea) area, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) velocity, float particlesPerSquare, int probability, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max)
+###### public void EmitParticles([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [SpawnArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo.SpawnArea) area, Vector3 velocity, float particlesPerSquare, int probability, ref Vector3 min, ref Vector3 max)
 
-###### public void EmitParticles([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [UnityEngine.Matrix4x4](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) matrix, [RenderGroup.MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) velocity, float particlesPerSquare, int probability, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max)
+###### public void EmitParticles([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, Matrix4x4 matrix, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, Vector3 velocity, float particlesPerSquare, int probability, ref Vector3 min, ref Vector3 max)
 
-###### public void EmitParticles([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [UnityEngine.Matrix4x4](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) matrix, [UnityEngine.Vector4[]](http://docs.unity3d.com/ScriptReference/Vector4.html) positions, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) velocity, float particlesPerSquare, int probability, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max)
+###### public void EmitParticles([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, Matrix4x4 matrix, Vector4[] positions, Vector3 velocity, float particlesPerSquare, int probability, ref Vector3 min, ref Vector3 max)
 
-###### public void EmitParticles([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [ColossalFramework.Math.Bezier3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) bezier, float halfWidth, float halfHeight, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) velocity, float particlesPerSquare, int probability, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max)
+###### public void EmitParticles([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [Bezier3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) bezier, float halfWidth, float halfHeight, Vector3 velocity, float particlesPerSquare, int probability, ref Vector3 min, ref Vector3 max)
 
-###### public void EmitParticles([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) point, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) direction, float radius, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) velocity, float particlesPerSquare, int probability, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max)
+###### public void EmitParticles([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, Vector3 point, Vector3 direction, float radius, Vector3 velocity, float particlesPerSquare, int probability, ref Vector3 min, ref Vector3 max)
 
-###### private static [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetPerpedicular([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) v)
+###### private static Vector3 GetPerpedicular(Vector3 v)
 
 ###### private void LateUpdate()
 
@@ -55,7 +55,7 @@
 
 ###### protected void DestroyEffect()
 
-###### private static [UnityEngine.Transform](http://docs.unity3d.com/ScriptReference/Transform.html) GetEffectRoot()
+###### private static Transform GetEffectRoot()
 
 ###### public bool RequireRender()
 

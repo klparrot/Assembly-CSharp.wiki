@@ -1,15 +1,15 @@
-# [MegaRenderGroup.MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer)
+# [MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer)
 
 ## Fields
-###### public [MegaRenderGroup.MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer) m_nextLayer
+###### public [MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer) m_nextLayer
 
-###### public [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_mesh
+###### public Mesh m_mesh
 
-###### public [UnityEngine.Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_surfaceTexA
+###### public Texture m_surfaceTexA
 
-###### public [UnityEngine.Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_surfaceTexB
+###### public Texture m_surfaceTexB
 
-###### public [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_surfaceMapping
+###### public Vector4 m_surfaceMapping
 
 ###### public int m_layer
 

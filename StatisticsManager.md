@@ -1,5 +1,5 @@
 # [StatisticsManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticsManager)
-**Base Class**: SimulationManagerBase<[StatisticsManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticsManager), [StatisticsProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticsProperties)>  
+**Base Class**: SimulationManagerBase\<[StatisticsManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticsManager), [StatisticsProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticsProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
@@ -18,9 +18,9 @@
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### public void UpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void GetData(FastList<[ColossalFramework.IO.IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)> data)
+###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public [StatisticBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticBase) Get([StatisticType](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticType) type)
 

@@ -1,13 +1,13 @@
-# [PropTool.Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropTool.Mode)
-**Base Class**: System.Enum  
-**Implements**: System.IComparable  
-**Implements**: System.IFormattable  
-**Implements**: System.IConvertible  
+# [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropTool.Mode)
+**Base Class**: Enum  
+**Implements**: IComparable  
+**Implements**: IFormattable  
+**Implements**: IConvertible  
 
 ## Fields
 ###### public int value__
 
-###### public const [PropTool.Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropTool.Mode) Brush = 0
+###### public const [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropTool.Mode) Brush = 0
 
-###### public const [PropTool.Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropTool.Mode) Single = 1
+###### public const [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropTool.Mode) Single = 1
 

@@ -1,14 +1,14 @@
-# [AudioManager.SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.SimulationEvent)
-**Base Class**: System.ValueType  
+# [SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.SimulationEvent)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public [AudioGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup) m_group
 
 ###### public [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) m_info
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_position
+###### public Vector3 m_position
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_velocity
+###### public Vector3 m_velocity
 
 ###### public float m_maxDistance
 

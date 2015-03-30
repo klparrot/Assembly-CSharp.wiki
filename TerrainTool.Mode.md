@@ -1,17 +1,17 @@
-# [TerrainTool.Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode)
-**Base Class**: System.Enum  
-**Implements**: System.IComparable  
-**Implements**: System.IFormattable  
-**Implements**: System.IConvertible  
+# [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode)
+**Base Class**: Enum  
+**Implements**: IComparable  
+**Implements**: IFormattable  
+**Implements**: IConvertible  
 
 ## Fields
 ###### public int value__
 
-###### public const [TerrainTool.Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode) Shift = 0
+###### public const [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode) Shift = 0
 
-###### public const [TerrainTool.Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode) Level = 1
+###### public const [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode) Level = 1
 
-###### public const [TerrainTool.Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode) Soften = 2
+###### public const [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode) Soften = 2
 
-###### public const [TerrainTool.Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode) Slope = 3
+###### public const [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode) Slope = 3
 

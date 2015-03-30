@@ -10,7 +10,7 @@
 
 ###### private [ExportHeightmapPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ExportHeightmapPanel) m_ExportHeightmapsPanel
 
-###### private static ColossalFramework.PositionData`1[ItemClass.Service][] kServices
+###### private static PositionData`1[] kServices
 
 ## Properties
 ###### public [ImportHeightmapPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImportHeightmapPanel) importHeightmapsPanel { get; }
@@ -24,5 +24,5 @@
 
 ###### public void RefreshPanel()
 
-###### private void ShowHideHeightmapsPanels([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int index)
+###### private void ShowHideHeightmapsPanels([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int index)
 

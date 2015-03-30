@@ -4,55 +4,55 @@
 ## Fields
 ###### public [BuildingInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoGen) m_generatedInfo
 
-###### public [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_overrideMainMesh
+###### public Mesh m_overrideMainMesh
 
-###### public [UnityEngine.Renderer](http://docs.unity3d.com/ScriptReference/Renderer.html) m_overrideMainRenderer
+###### public Renderer m_overrideMainRenderer
 
-###### public [UnityEngine.GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_lodObject
+###### public GameObject m_lodObject
 
-###### public [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_mesh
+###### public Mesh m_mesh
 
-###### public [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMesh
+###### public Mesh m_lodMesh
 
-###### public [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_material
+###### public Material m_material
 
-###### public [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_lodMaterial
+###### public Material m_lodMaterial
 
 ###### public float m_minLodDistance
 
 ###### public float m_maxLodDistance
 
-###### public [RenderGroup.MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData
+###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData
 
-###### public [RenderGroup.MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshBase
+###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshBase
 
-###### public [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMeshCombined1
+###### public Mesh m_lodMeshCombined1
 
-###### public [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMeshCombined4
+###### public Mesh m_lodMeshCombined4
 
-###### public [UnityEngine.Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMeshCombined8
+###### public Mesh m_lodMeshCombined8
 
-###### public [UnityEngine.Material](http://docs.unity3d.com/ScriptReference/Material.html) m_lodMaterialCombined
+###### public Material m_lodMaterialCombined
 
-###### public [UnityEngine.Matrix4x4[]](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) m_lodLocations
+###### public Matrix4x4[] m_lodLocations
 
-###### public [UnityEngine.Vector4[]](http://docs.unity3d.com/ScriptReference/Vector4.html) m_lodStates
+###### public Vector4[] m_lodStates
 
-###### public [UnityEngine.Vector4[]](http://docs.unity3d.com/ScriptReference/Vector4.html) m_lodObjectIndices
+###### public Vector4[] m_lodObjectIndices
 
-###### public [UnityEngine.Color[]](http://docs.unity3d.com/ScriptReference/Color.html) m_lodColors
+###### public Color[] m_lodColors
 
 ###### public int m_lodCount
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lodMin
+###### public Vector3 m_lodMin
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lodMax
+###### public Vector3 m_lodMax
 
-###### public [UnityEngine.Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_lodHeightMap
+###### public Texture m_lodHeightMap
 
-###### public [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_lodHeightMapping
+###### public Vector4 m_lodHeightMapping
 
-###### public [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_lodSurfaceMapping
+###### public Vector4 m_lodSurfaceMapping
 
 ###### public bool m_hasLodData
 
@@ -61,11 +61,11 @@
 ###### public bool m_requireHeightMap
 
 ## Methods
-###### protected void InitMeshInfo([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) size)
+###### protected void InitMeshInfo(Vector3 size)
 
 ###### protected void DestroyMeshInfo()
 
-###### public void RefreshLevelOfDetail([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) size)
+###### public void RefreshLevelOfDetail(Vector3 size)
 
-###### public void InitMeshData([UnityEngine.Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) rgbAtlas, [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) xysAtlas, [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) aciAtlas)
+###### public void InitMeshData(Rect atlasRect, Texture2D rgbAtlas, Texture2D xysAtlas, Texture2D aciAtlas)
 

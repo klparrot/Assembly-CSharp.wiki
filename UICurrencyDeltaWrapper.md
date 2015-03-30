@@ -1,5 +1,5 @@
 # [UICurrencyDeltaWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UICurrencyDeltaWrapper)
-**Base Class**: UIWrapper<long>  
+**Base Class**: UIWrapper\<long\>  
 
 ## Fields
 ###### private const string kPosPrefix = <color #006400>+

@@ -1,4 +1,4 @@
-# [FastList<T>](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)
+# [FastList\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)
 
 ## Fields
 ###### public T[] m_buffer
@@ -9,7 +9,7 @@
 ###### public T Item { get; set; }
 
 ## Methods
-###### public System.Collections.Generic.IEnumerator<T> GetEnumerator()
+###### public IEnumerator\<T\> GetEnumerator()
 
 ###### public void Trim()
 

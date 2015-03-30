@@ -1,5 +1,5 @@
 # [PrefabAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabAI)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Methods
 ###### public string GetLocalizedTooltip()

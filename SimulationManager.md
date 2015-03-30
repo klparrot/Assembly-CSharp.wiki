@@ -1,14 +1,14 @@
 # [SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager)
-**Base Class**: ColossalFramework.Singleton<[SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager)>  
+**Base Class**: Singleton\<[SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager)\>  
 
 ## Fields
 ###### public [SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData) m_metaData
 
 ###### public [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) m_simulationProfiler
 
-###### public System.DateTime m_currentGameTime
+###### public DateTime m_currentGameTime
 
-###### public [ColossalFramework.Math.Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) m_randomizer
+###### public [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) m_randomizer
 
 ###### public uint m_currentTickIndex
 
@@ -28,13 +28,13 @@
 
 ###### public float m_referenceTimer
 
-###### public [SimulationManager.ViewData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.ViewData) m_simulationView
+###### public [ViewData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.ViewData) m_simulationView
 
-###### public System.Collections.Generic.Dictionary<string, byte[]> m_serializableDataStorage
+###### public Dictionary\<string, byte[]\> m_serializableDataStorage
 
-###### public System.Threading.Thread m_simulationThread
+###### public Thread m_simulationThread
 
-###### public System.TimeSpan m_timePerFrame
+###### public TimeSpan m_timePerFrame
 
 ###### public long m_timeOffsetTicks
 
@@ -58,11 +58,11 @@
 
 ###### private bool m_inSimulationStep
 
-###### private System.Collections.Generic.Queue<[AsyncTaskBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTaskBase)> m_simulationActions
+###### private Queue\<[AsyncTaskBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTaskBase)\> m_simulationActions
 
 ###### private bool m_hasActions
 
-###### private [SimulationManager.ViewData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.ViewData) m_tempView
+###### private [ViewData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.ViewData) m_tempView
 
 ###### private object m_viewLock
 
@@ -70,7 +70,7 @@
 
 ###### public static int SYNCHRONIZE_TIMEOUT
 
-###### private static FastList<[ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)> m_managers
+###### private static FastList\<[ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)\> m_managers
 
 ## Properties
 ###### public bool Terminated { get; }
@@ -92,29 +92,29 @@
 
 ###### private void ReleaseRelay()
 
-###### public static void RegisterManager([UnityEngine.Object](http://docs.unity3d.com/ScriptReference/Object.html) manager)
+###### public static void RegisterManager(Object manager)
 
 ###### public static void RegisterSimulationManager([ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager) manager)
 
 ###### public static void GetManagers(out ISimulationManager[] managers, out int count)
 
-###### public void SetView([SimulationManager.ViewData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.ViewData) viewData)
+###### public void SetView([ViewData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.ViewData) viewData)
 
 ###### private void Update()
 
-###### public System.DateTime FrameToTime(uint frame)
+###### public DateTime FrameToTime(uint frame)
 
-###### public [AsyncAction](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncAction) AddAction(string name, System.Action action)
+###### public [AsyncAction](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncAction) AddAction(string name, Action action)
 
-###### public [AsyncAction](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncAction) AddAction(System.Action action)
+###### public [AsyncAction](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncAction) AddAction(Action action)
 
-###### public [AsyncTask](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTask) AddAction(string name, System.Collections.IEnumerator action)
+###### public [AsyncTask](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTask) AddAction(string name, IEnumerator action)
 
-###### public [AsyncTask](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTask) AddAction(System.Collections.IEnumerator action)
+###### public [AsyncTask](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTask) AddAction(IEnumerator action)
 
-###### public AsyncTask<T> AddAction(string name, System.Collections.Generic.IEnumerator<T> action)
+###### public AsyncTask\<T\> AddAction(string name, IEnumerator\<T\> action)
 
-###### public AsyncTask<T> AddAction(System.Collections.Generic.IEnumerator<T> action)
+###### public AsyncTask\<T\> AddAction(IEnumerator\<T\> action)
 
 ###### private void FixedUpdate()
 
@@ -124,9 +124,9 @@
 
 ###### private void SimulationStep()
 
-###### public static void Managers_UpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, float minProgress, float maxProgress)
+###### public static void Managers_UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, float minProgress, float maxProgress)
 
-###### public static void Managers_LateUpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, float minProgress, float maxProgress)
+###### public static void Managers_LateUpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, float minProgress, float maxProgress)
 
-###### private void LateUpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, float minProgress, float maxProgress)
+###### private void LateUpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, float minProgress, float maxProgress)
 

@@ -1,13 +1,13 @@
-# [TiltShiftEffect.TiltShiftMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TiltShiftEffect.TiltShiftMode)
-**Base Class**: System.Enum  
-**Implements**: System.IComparable  
-**Implements**: System.IFormattable  
-**Implements**: System.IConvertible  
+# [TiltShiftMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TiltShiftEffect.TiltShiftMode)
+**Base Class**: Enum  
+**Implements**: IComparable  
+**Implements**: IFormattable  
+**Implements**: IConvertible  
 
 ## Fields
 ###### public int value__
 
-###### public const [TiltShiftEffect.TiltShiftMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TiltShiftEffect.TiltShiftMode) TiltShiftMode = 0
+###### public const [TiltShiftMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TiltShiftEffect.TiltShiftMode) TiltShiftMode = 0
 
-###### public const [TiltShiftEffect.TiltShiftMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TiltShiftEffect.TiltShiftMode) IrisMode = 1
+###### public const [TiltShiftMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TiltShiftEffect.TiltShiftMode) IrisMode = 1
 

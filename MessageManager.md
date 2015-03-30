@@ -1,5 +1,5 @@
 # [MessageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager)
-**Base Class**: SimulationManagerBase<[MessageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager), [MessageController](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageController)>  
+**Base Class**: SimulationManagerBase\<[MessageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager), [MessageController](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageController)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
@@ -11,7 +11,7 @@
 
 ###### private bool m_messageOpened
 
-###### private System.Collections.Generic.Queue<[MessageBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageBase)> m_messageQueue
+###### private Queue\<[MessageBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageBase)\> m_messageQueue
 
 ###### private MessageBase[] m_recentMessages
 
@@ -21,24 +21,24 @@
 
 ###### private uint m_lastRandomMessageFrame
 
-###### private System.Collections.Generic.Dictionary<string, [MessageManager.MessageData](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager.MessageData)> m_messageData
+###### private Dictionary\<string, [MessageData](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager.MessageData)\> m_messageData
 
-###### private System.Action m_messagesUpdated
+###### private Action m_messagesUpdated
 
-###### private [MessageManager.NewMessageHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager.NewMessageHandler) m_newMessages
+###### private [NewMessageHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager.NewMessageHandler) m_newMessages
 
 ###### public const int RECENT_MESSAGE_COUNT = 16
 
 ###### public const int RANDOM_MESSAGE_COUNT = 24
 
 ## Methods
-###### public void add_m_messagesUpdated(System.Action value)
+###### public void add_m_messagesUpdated(Action value)
 
-###### public void remove_m_messagesUpdated(System.Action value)
+###### public void remove_m_messagesUpdated(Action value)
 
-###### public void add_m_newMessages([MessageManager.NewMessageHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager.NewMessageHandler) value)
+###### public void add_m_newMessages([NewMessageHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager.NewMessageHandler) value)
 
-###### public void remove_m_newMessages([MessageManager.NewMessageHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager.NewMessageHandler) value)
+###### public void remove_m_newMessages([NewMessageHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager.NewMessageHandler) value)
 
 ###### protected void Awake()
 
@@ -64,17 +64,17 @@
 
 ###### private void CreateMessage(string id, string key, uint senderID)
 
-###### private uint GetRandomCitizenID([Notification.Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) problem)
+###### private uint GetRandomCitizenID([Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) problem)
 
 ###### private uint GetRandomCitizenID(byte district)
 
 ###### public uint GetRandomResidentID()
 
-###### private uint GetRandomCitizenID(uint units, [CitizenUnit.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenUnit.Flags) flag)
+###### private uint GetRandomCitizenID(uint units, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenUnit.Flags) flag)
 
 ###### public void QueueMessage([MessageBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageBase) message)
 
-###### public void DeleteMessage([ICities.IChirperMessage](https://github.com/cities-skylines/ICities/wiki/ICities.IChirperMessage) message)
+###### public void DeleteMessage([IChirperMessage](https://github.com/cities-skylines/ICities/wiki/ICities.IChirperMessage) message)
 
 ###### public MessageBase[] GetRecentMessages()
 
@@ -84,11 +84,11 @@
 
 ###### private bool IsSimilarMessage([MessageBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageBase) message, string id, string key)
 
-###### private bool CheckRandomMessage(int index, out string id, out int delay, out [Notification.Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) problem)
+###### private bool CheckRandomMessage(int index, out string id, out int delay, out [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) problem)
 
-###### public void GetData(FastList<[ColossalFramework.IO.IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)> data)
+###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
-###### public void UpdateData([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### private void <UpdateData>m__144()
 

@@ -2,17 +2,17 @@
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields
-###### public [TerrainModify.Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) m_surface
+###### public [Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) m_surface
 
-###### private [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_startPosition
+###### private Vector3 m_startPosition
 
-###### private [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_startDirection
+###### private Vector3 m_startDirection
 
-###### private [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mousePosition
+###### private Vector3 m_mousePosition
 
-###### private [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mouseDirection
+###### private Vector3 m_mouseDirection
 
-###### private [UnityEngine.Ray](http://docs.unity3d.com/ScriptReference/Ray.html) m_mouseRay
+###### private Ray m_mouseRay
 
 ###### private float m_mouseRayLength
 
@@ -33,17 +33,17 @@
 
 ###### protected void OnDisable()
 
-###### public void RenderOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### protected void OnToolLateUpdate()
 
-###### private System.Collections.IEnumerator BeginDrawing()
+###### private IEnumerator BeginDrawing()
 
-###### private System.Collections.IEnumerator BeginErasing()
+###### private IEnumerator BeginErasing()
 
-###### private System.Collections.IEnumerator EndDrawing()
+###### private IEnumerator EndDrawing()
 
-###### private System.Collections.IEnumerator EndErasing()
+###### private IEnumerator EndErasing()
 
 ###### public void SimulationStep()
 

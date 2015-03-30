@@ -1,13 +1,13 @@
 # [TerrainWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainWrapper)
-**Implements**: [ICities.ITerrain](https://github.com/cities-skylines/ICities/wiki/ICities.ITerrain)  
+**Implements**: [ITerrain](https://github.com/cities-skylines/ICities/wiki/ICities.ITerrain)  
 
 ## Fields
 ###### private [TerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager) m_terrainManager
 
-###### private System.Collections.Generic.List<[ICities.ITerrainExtension](https://github.com/cities-skylines/ICities/wiki/ICities.ITerrainExtension)> m_TerrainExtensions
+###### private List\<[ITerrainExtension](https://github.com/cities-skylines/ICities/wiki/ICities.ITerrainExtension)\> m_TerrainExtensions
 
 ## Properties
-###### public [ICities.IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
+###### public [IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
 
 ###### public int heightMapResolution { get; }
 

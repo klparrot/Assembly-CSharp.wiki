@@ -2,13 +2,13 @@
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields
-###### private [ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_CloseButton
+###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_CloseButton
 
-###### protected [ColossalFramework.UI.UITabstrip](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITabstrip) m_Tabstrip
+###### protected [UITabstrip](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITabstrip) m_Tabstrip
 
-###### private [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_DesiredPosition
+###### private Vector2 m_DesiredPosition
 
-###### private [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_ViewsPanelOffset
+###### private Vector2 m_ViewsPanelOffset
 
 ## Methods
 ###### protected void Start()
@@ -17,9 +17,9 @@
 
 ###### private void OnDisable()
 
-###### protected void OnLevelLoaded([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) updateMode)
+###### protected void OnLevelLoaded([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) updateMode)
 
-###### protected void OnVisibilityChanged([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
+###### protected void OnVisibilityChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
 
 ###### public void OnCloseButton()
 
@@ -31,5 +31,5 @@
 
 ###### protected void UpdatePanel()
 
-###### private void <Start>m__77([ColossalFramework.UI.UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, bool v)
+###### private void <Start>m__77([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, bool v)
 

@@ -1,5 +1,5 @@
-# [ElectricityManager.Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.Cell)
-**Base Class**: System.ValueType  
+# [Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.Cell)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public short m_currentCharge

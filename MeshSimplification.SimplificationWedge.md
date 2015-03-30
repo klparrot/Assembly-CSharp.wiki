@@ -1,5 +1,5 @@
-# [MeshSimplification.SimplificationWedge](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationWedge)
-**Base Class**: [MeshSimplification.SimplificationCube](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationCube)  
+# [SimplificationWedge](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationWedge)
+**Base Class**: [SimplificationCube](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationCube)  
 
 ## Fields
 ###### public int m_base
@@ -18,14 +18,14 @@
 
 ###### private float m_uvsize
 
-###### public static System.Int32[,] vertices
+###### public static Int32[,] vertices
 
-###### public static System.Int32[,] orientation
+###### public static Int32[,] orientation
 
-###### public static System.Int32[,] candidateLookup
+###### public static Int32[,] candidateLookup
 
 ## Methods
-###### public System.Collections.Generic.IEnumerable<int[]> Cells()
+###### public IEnumerable\<int[]\> Cells()
 
 ###### public int GetExpansions()
 
@@ -33,11 +33,11 @@
 
 ###### public bool Inside(int[] pos)
 
-###### public int ScoreDelta([MeshSimplification.SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) vol, [MeshSimplification.ScoreCounter](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.ScoreCounter) counter)
+###### public int ScoreDelta([SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) vol, [ScoreCounter](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.ScoreCounter) counter)
 
-###### public [MeshSimplification.SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) GetExpansion(int i)
+###### public [SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) GetExpansion(int i)
 
-###### public void GetMesh(MeshSimplification.CellStatus[,,] data, out System.Collections.Generic.List<[UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html)> volumeVerts, out System.Collections.Generic.List<[UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html)> volumeNorms, out int[] volumeTriangles, out [UnityEngine.Vector2[]](http://docs.unity3d.com/ScriptReference/Vector2.html) volumeUVs)
+###### public void GetMesh(CellStatus[,,] data, out List\<Vector3\> volumeVerts, out List\<Vector3\> volumeNorms, out int[] volumeTriangles, out Vector2[] volumeUVs)
 
-###### public static bool GetCandidate(int[] root, int number, out [MeshSimplification.SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) volume)
+###### public static bool GetCandidate(int[] root, int number, out [SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) volume)
 

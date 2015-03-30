@@ -1,5 +1,5 @@
 # [AudioManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager)
-**Base Class**: SimulationManagerBase<[AudioManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager), [AudioProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioProperties)>  
+**Base Class**: SimulationManagerBase\<[AudioManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager), [AudioProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioProperties)\>  
 **Implements**: [IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)  
 
 ## Fields
@@ -9,25 +9,25 @@
 
 ###### public int m_streamCrossFade
 
-###### public [UnityEngine.Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_sourcePoolRoot
+###### public Transform m_sourcePoolRoot
 
-###### public [AudioManager.AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer) m_sourcePool
+###### public [AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer) m_sourcePool
 
 ###### private [CameraController](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController) m_cameraController
 
-###### private [UnityEngine.AudioListener](http://docs.unity3d.com/ScriptReference/AudioListener.html) m_audioListener
+###### private AudioListener m_audioListener
 
 ###### private [AudioGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup) m_defaultGroup
 
 ###### private [AudioGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup) m_ambientGroup
 
-###### private [AudioManager.ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) m_listenerInfo
+###### private [ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) m_listenerInfo
 
 ###### private float[] m_serviceProximity
 
 ###### private float[] m_subServiceProximity
 
-###### private FastList<[AudioManager.SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.SimulationEvent)> m_eventBuffer
+###### private FastList\<[SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.SimulationEvent)\> m_eventBuffer
 
 ###### private string m_audioLocation
 
@@ -39,13 +39,13 @@
 
 ###### private float[] m_streamBuffer
 
-###### private System.IO.Stream m_currentMusicStream
+###### private Stream m_currentMusicStream
 
-###### private System.IO.Stream m_previousMusicStream
+###### private Stream m_previousMusicStream
 
 ###### private object m_streamLock
 
-###### private System.Threading.Thread m_streamThread
+###### private Thread m_streamThread
 
 ###### private int m_bufferWritePos
 
@@ -63,13 +63,13 @@
 
 ###### private float m_masterVolume
 
-###### private [ColossalFramework.SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_mainAudioVolume
+###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_mainAudioVolume
 
-###### private [ColossalFramework.SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_musicAudioVolume
+###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_musicAudioVolume
 
 ###### private bool <isShowingCredits>k__BackingField
 
-###### private static FastList<[IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)> m_audibles
+###### private static FastList\<[IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)\> m_audibles
 
 ###### public const int STREAM_BUFFER_SIZE = 65536
 
@@ -97,41 +97,41 @@
 
 ###### public void DestroyProperties([AudioProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioProperties) properties)
 
-###### public [AudioManager.AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer) ObtainPlayer([AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) info)
+###### public [AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer) ObtainPlayer([AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) info)
 
-###### public [AudioManager.AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer) ObtainPlayer([UnityEngine.AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) clip)
+###### public [AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer) ObtainPlayer(AudioClip clip)
 
-###### public void ReleasePlayer([AudioManager.AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer) player)
+###### public void ReleasePlayer([AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer) player)
 
-###### public void PlaySound([UnityEngine.AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) clip)
+###### public void PlaySound(AudioClip clip)
 
-###### public void PlaySound([UnityEngine.AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) clip, float volume)
+###### public void PlaySound(AudioClip clip, float volume)
 
-###### public void PlaySound([UnityEngine.AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) clip, float volume, bool loop)
+###### public void PlaySound(AudioClip clip, float volume, bool loop)
 
 ###### public void PlaySound([AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) info)
 
 ###### public void PlaySound([AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) info, float volume)
 
-###### private static [UnityEngine.Transform](http://docs.unity3d.com/ScriptReference/Transform.html) GetSourcePoolRoot()
+###### private static Transform GetSourcePoolRoot()
 
 ###### private void LateUpdate()
 
-###### protected void PlayAudioImpl([AudioManager.ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo)
+###### protected void PlayAudioImpl([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo)
 
-###### private void UpdateAmbient([AudioManager.ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, float listenerHeight)
+###### private void UpdateAmbient([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, float listenerHeight)
 
-###### private void UpdateMusic([AudioManager.ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, float listenerHeight)
+###### private void UpdateMusic([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, float listenerHeight)
 
-###### public void AddEvent([AudioGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup) group, [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) info, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) velocity, float maxDistance, float volume, float pitch)
+###### public void AddEvent([AudioGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup) group, [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) info, Vector3 position, Vector3 velocity, float maxDistance, float volume, float pitch)
 
 ###### private void FillStreamBuffer()
 
-###### private void FillTempBuffer(System.IO.Stream stream, byte[] buffer)
+###### private void FillTempBuffer(Stream stream, byte[] buffer)
 
 ###### private void StreamThread()
 
 ###### public void ReadStreamBuffer(float[] target, int channels)
 
-###### void IAudibleManager.PlayAudio([AudioManager.ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo)
+###### void IAudibleManager.PlayAudio([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo)
 

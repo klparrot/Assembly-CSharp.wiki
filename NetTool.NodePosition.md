@@ -1,12 +1,12 @@
-# [NetTool.NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)
-**Base Class**: System.ValueType  
+# [NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) m_nodeInfo
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_position
+###### public Vector3 m_position
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_direction
+###### public Vector3 m_direction
 
 ###### public float m_minY
 

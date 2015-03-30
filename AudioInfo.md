@@ -1,8 +1,8 @@
 # [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo)
-**Base Class**: [UnityEngine.ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html)  
+**Base Class**: ScriptableObject  
 
 ## Fields
-###### public [UnityEngine.AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_clip
+###### public AudioClip m_clip
 
 ###### public float m_volume
 
@@ -16,14 +16,14 @@
 
 ###### public bool m_randomTime
 
-###### public AudioInfo.Variation[] m_variations
+###### public Variation[] m_variations
 
 ## Methods
-###### public [UnityEngine.AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) ObtainClip()
+###### public AudioClip ObtainClip()
 
 ###### public float GetLength()
 
 ###### public void ReleaseClip()
 
-###### public [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) GetVariation(ref [ColossalFramework.Math.Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
+###### public [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) GetVariation(ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
 

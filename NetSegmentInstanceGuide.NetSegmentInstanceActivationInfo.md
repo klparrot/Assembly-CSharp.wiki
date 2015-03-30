@@ -1,5 +1,5 @@
-# [NetSegmentInstanceGuide.NetSegmentInstanceActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegmentInstanceGuide.NetSegmentInstanceActivationInfo)
-**Base Class**: [GuideTriggerBase.ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
+# [NetSegmentInstanceActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegmentInstanceGuide.NetSegmentInstanceActivationInfo)
+**Base Class**: [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
 
 ## Fields
 ###### protected ushort m_segmentID

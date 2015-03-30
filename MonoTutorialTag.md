@@ -1,5 +1,5 @@
 # [MonoTutorialTag](https://github.com/cities-skylines/Assembly-CSharp/wiki/MonoTutorialTag)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 **Implements**: [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag)  
 
 ## Fields
@@ -7,7 +7,7 @@
 
 ###### public bool m_LocationLess
 
-###### private static System.Collections.Generic.Dictionary<string, [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag)> m_TutorialTags
+###### private static Dictionary\<string, [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag)\> m_TutorialTags
 
 ## Properties
 ###### public bool isDynamic { get; }
@@ -20,7 +20,7 @@
 
 ###### public string tutorialTag { get; set; }
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position { get; }
+###### public Vector3 position { get; }
 
 ## Methods
 ###### protected void OnEnable()

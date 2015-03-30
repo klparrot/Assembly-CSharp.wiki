@@ -1,37 +1,37 @@
-# [MeshSimplification.SimplificationCube](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationCube)
-**Base Class**: [MeshSimplification.SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume)  
+# [SimplificationCube](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationCube)
+**Base Class**: [SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume)  
 
 ## Fields
-###### public System.Int32[,] m_data
+###### public Int32[,] m_data
 
-###### public static System.Int32[,] dirLookup
+###### public static Int32[,] dirLookup
 
 ## Methods
 ###### public int GetTypeID()
 
-###### public System.Collections.Generic.IEnumerable<int[]> Cells()
+###### public IEnumerable\<int[]\> Cells()
 
 ###### public float GetMaxDim()
 
-###### public int ScoreDelta([MeshSimplification.SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) vol, [MeshSimplification.ScoreCounter](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.ScoreCounter) counter)
+###### public int ScoreDelta([SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) vol, [ScoreCounter](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.ScoreCounter) counter)
 
 ###### public bool Clamp(int min, int max)
 
 ###### public int GetExpansions()
 
-###### public [MeshSimplification.SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) GetExpansion(int i)
+###### public [SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) GetExpansion(int i)
 
-###### protected [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetCorner(int x, int y, int z)
+###### protected Vector3 GetCorner(int x, int y, int z)
 
-###### protected void AddTriangle(System.Int32[,] corners, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) normal, System.Collections.Generic.List<[UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html)> verts, System.Collections.Generic.List<[UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html)> norms, System.Collections.Generic.List<int> triangles)
+###### protected void AddTriangle(Int32[,] corners, Vector3 normal, List\<Vector3\> verts, List\<Vector3\> norms, List\<int\> triangles)
 
-###### protected void AddQuad(System.Int32[,] corners, [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) normal, System.Collections.Generic.List<[UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html)> verts, System.Collections.Generic.List<[UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html)> norms, System.Collections.Generic.List<int> triangles)
+###### protected void AddQuad(Int32[,] corners, Vector3 normal, List\<Vector3\> verts, List\<Vector3\> norms, List\<int\> triangles)
 
-###### public bool IsWallSolid(MeshSimplification.CellStatus[,,] data, int naxis, int ndir)
+###### public bool IsWallSolid(CellStatus[,,] data, int naxis, int ndir)
 
-###### public void AddUVQuad(float umin, float vmin, float umax, float vmax, System.Collections.Generic.List<[UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html)> uvs)
+###### public void AddUVQuad(float umin, float vmin, float umax, float vmax, List\<Vector2\> uvs)
 
-###### public void GetMesh(MeshSimplification.CellStatus[,,] data, out System.Collections.Generic.List<[UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html)> volumeVerts, out System.Collections.Generic.List<[UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html)> volumeNorms, out int[] volumeTriangles, out [UnityEngine.Vector2[]](http://docs.unity3d.com/ScriptReference/Vector2.html) volumeUVs)
+###### public void GetMesh(CellStatus[,,] data, out List\<Vector3\> volumeVerts, out List\<Vector3\> volumeNorms, out int[] volumeTriangles, out Vector2[] volumeUVs)
 
-###### public static bool GetCandidate(int[] root, int number, out [MeshSimplification.SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) volume)
+###### public static bool GetCandidate(int[] root, int number, out [SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) volume)
 

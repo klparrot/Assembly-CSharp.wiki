@@ -1,20 +1,20 @@
 # [CitizenInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance)
-**Base Class**: System.ValueType  
+**Base Class**: ValueType  
 
 ## Fields
-###### public [CitizenInstance.Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) m_frame0
+###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) m_frame0
 
-###### public [CitizenInstance.Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) m_frame1
+###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) m_frame1
 
-###### public [CitizenInstance.Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) m_frame2
+###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) m_frame2
 
-###### public [CitizenInstance.Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) m_frame3
+###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) m_frame3
 
-###### public [UnityEngine.Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_targetPos
+###### public Vector4 m_targetPos
 
-###### public [UnityEngine.Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_targetDir
+###### public Vector2 m_targetDir
 
-###### public [CitizenInstance.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Flags) m_flags
+###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Flags) m_flags
 
 ###### public uint m_citizen
 
@@ -46,31 +46,31 @@
 ###### public [CitizenInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInfo) Info { get; set; }
 
 ## Methods
-###### public bool RenderInstance([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort instanceID)
+###### public bool RenderInstance([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort instanceID)
 
-###### public static void RenderLod([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [CitizenInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInfo) info)
+###### public static void RenderLod([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [CitizenInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInfo) info)
 
-###### public static void RenderUndergroundLod([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [CitizenInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInfo) info)
+###### public static void RenderUndergroundLod([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [CitizenInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInfo) info)
 
-###### public void RenderOverlay([RenderManager.CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort instanceID, [UnityEngine.Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
+###### public void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort instanceID, Color color)
 
 ###### public void CheckOverlayAlpha(ref float alpha)
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetSmoothPosition(ushort instanceID)
+###### public Vector3 GetSmoothPosition(ushort instanceID)
 
-###### public void GetSmoothPosition(ushort instanceID, out [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [UnityEngine.Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation)
+###### public void GetSmoothPosition(ushort instanceID, out Vector3 position, out Quaternion rotation)
 
-###### public [CitizenInstance.Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) GetLastFrameData()
+###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) GetLastFrameData()
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) GetLastFramePosition()
+###### public Vector3 GetLastFramePosition()
 
-###### public [CitizenInstance.Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) GetFrameData(uint simulationFrame)
+###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) GetFrameData(uint simulationFrame)
 
-###### public void SetFrameData(uint simulationFrame, [CitizenInstance.Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) data)
+###### public void SetFrameData(uint simulationFrame, [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Frame) data)
 
 ###### public void Spawn(ushort instanceID)
 
 ###### public void Unspawn(ushort instanceID)
 
-###### public bool RayCast(ushort instanceID, [ColossalFramework.Math.Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, [CitizenInstance.Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Flags) ignoreFlags, out float t)
+###### public bool RayCast(ushort instanceID, [Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Flags) ignoreFlags, out float t)
 

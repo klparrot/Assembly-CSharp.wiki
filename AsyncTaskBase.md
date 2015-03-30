@@ -25,9 +25,9 @@
 ###### public bool failed { get; }
 
 ## Methods
-###### private System.Collections.IEnumerator WaitCoroutine()
+###### private IEnumerator WaitCoroutine()
 
-###### public [UnityEngine.Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) WaitTaskCompleted([UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html) waitWithin)
+###### public Coroutine WaitTaskCompleted(MonoBehaviour waitWithin)
 
 ###### public void Execute()
 

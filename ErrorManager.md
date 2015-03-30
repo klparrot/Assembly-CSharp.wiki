@@ -1,5 +1,5 @@
 # [ErrorManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ErrorManager)
-**Base Class**: ColossalFramework.Singleton<[ErrorManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ErrorManager)>  
+**Base Class**: Singleton\<[ErrorManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ErrorManager)\>  
 
 ## Fields
 ###### public string m_lastError
@@ -19,5 +19,5 @@
 
 ###### private void OnDestroy()
 
-###### private void ApplicationLog(string message, string stackTrace, [UnityEngine.LogType](http://docs.unity3d.com/ScriptReference/LogType.html) type)
+###### private void ApplicationLog(string message, string stackTrace, LogType type)
 

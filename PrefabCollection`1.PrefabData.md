@@ -1,5 +1,5 @@
-# [PrefabCollection<T>](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabCollection`1.PrefabData)
-**Base Class**: System.ValueType  
+# [PrefabData\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabCollection`1.PrefabData)
+**Base Class**: ValueType  
 
 ## Fields
 ###### public string m_name

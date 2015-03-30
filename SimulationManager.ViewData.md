@@ -1,23 +1,23 @@
-# [SimulationManager.ViewData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.ViewData)
-**Base Class**: System.ValueType  
+# [ViewData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.ViewData)
+**Base Class**: ValueType  
 
 ## Fields
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_position
+###### public Vector3 m_position
 
-###### public [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_direction
+###### public Vector3 m_direction
 
-###### public [UnityEngine.Plane](http://docs.unity3d.com/ScriptReference/Plane.html) m_planeA
+###### public Plane m_planeA
 
-###### public [UnityEngine.Plane](http://docs.unity3d.com/ScriptReference/Plane.html) m_planeB
+###### public Plane m_planeB
 
-###### public [UnityEngine.Plane](http://docs.unity3d.com/ScriptReference/Plane.html) m_planeC
+###### public Plane m_planeC
 
-###### public [UnityEngine.Plane](http://docs.unity3d.com/ScriptReference/Plane.html) m_planeD
+###### public Plane m_planeD
 
-###### public [UnityEngine.Plane](http://docs.unity3d.com/ScriptReference/Plane.html) m_planeE
+###### public Plane m_planeE
 
-###### public [UnityEngine.Plane](http://docs.unity3d.com/ScriptReference/Plane.html) m_planeF
+###### public Plane m_planeF
 
 ## Methods
-###### public bool Intersect([UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) point, float radius)
+###### public bool Intersect(Vector3 point, float radius)
 

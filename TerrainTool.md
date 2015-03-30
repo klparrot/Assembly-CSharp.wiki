@@ -2,29 +2,29 @@
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields
-###### public [TerrainTool.Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode) m_mode
+###### public [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode) m_mode
 
 ###### public float m_brushSize
 
 ###### public float m_strength
 
-###### public [UnityEngine.Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_brush
+###### public Texture2D m_brush
 
-###### public [ColossalFramework.CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_shiftCursor
+###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_shiftCursor
 
-###### public [ColossalFramework.CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_levelCursor
+###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_levelCursor
 
-###### public [ColossalFramework.CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_softenCursor
+###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_softenCursor
 
-###### public [ColossalFramework.CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_slopeCursor
+###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_slopeCursor
 
-###### private [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mousePosition
+###### private Vector3 m_mousePosition
 
-###### [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_startPosition
+###### Vector3 m_startPosition
 
-###### private [UnityEngine.Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_endPosition
+###### private Vector3 m_endPosition
 
-###### private [UnityEngine.Ray](http://docs.unity3d.com/ScriptReference/Ray.html) m_mouseRay
+###### private Ray m_mouseRay
 
 ###### private float m_mouseRayLength
 
@@ -46,13 +46,13 @@
 
 ###### private int m_undoBufferFreePointer
 
-###### private System.Collections.Generic.List<[TerrainTool.UndoStroke](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.UndoStroke)> m_undoList
+###### private List\<[UndoStroke](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.UndoStroke)\> m_undoList
 
 ###### private bool m_strokeInProgress
 
 ###### private bool m_undoRequest
 
-###### private [ColossalFramework.SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_UndoKey
+###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_UndoKey
 
 ## Methods
 ###### public bool IsUndoAvailable()
@@ -67,7 +67,7 @@
 
 ###### protected void OnEnable()
 
-###### private void OnLevelLoaded([SimulationManager.UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### private void OnLevelLoaded([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### protected void OnDisable()
 

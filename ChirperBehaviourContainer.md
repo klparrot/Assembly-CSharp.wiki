@@ -1,5 +1,5 @@
 # [ChirperBehaviourContainer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ChirperBehaviourContainer)
-**Base Class**: [UnityEngine.MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
+**Base Class**: MonoBehaviour  
 
 ## Fields
 ###### private [ChirperWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/ChirperWrapper) m_Wrapper
@@ -9,7 +9,7 @@
 
 ###### private void Update()
 
-###### private void AddMessage([ICities.IChirperMessage](https://github.com/cities-skylines/ICities/wiki/ICities.IChirperMessage) message)
+###### private void AddMessage([IChirperMessage](https://github.com/cities-skylines/ICities/wiki/ICities.IChirperMessage) message)
 
 ###### private void SynchronizeMessages()
 
