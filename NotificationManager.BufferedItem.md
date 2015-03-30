@@ -1,4 +1,4 @@
-# [BufferedItem](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager.BufferedItem)
+# struct [BufferedItem](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager.BufferedItem)
 **Base Class**: ValueType  
 
 ## Fields

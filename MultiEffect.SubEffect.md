@@ -1,4 +1,4 @@
-# [SubEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/MultiEffect.SubEffect)
+# struct [SubEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/MultiEffect.SubEffect)
 **Base Class**: ValueType  
 
 ## Fields

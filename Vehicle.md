@@ -1,4 +1,4 @@
-# public [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle)
+# public struct [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle)
 **Base Class**: ValueType  
 
 ## Fields

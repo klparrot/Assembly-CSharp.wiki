@@ -1,4 +1,4 @@
-# [GroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationPropertiesPanel.GroupInfo)
+# struct [GroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationPropertiesPanel.GroupInfo)
 **Base Class**: ValueType  
 
 ## Fields

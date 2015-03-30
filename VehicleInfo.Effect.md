@@ -1,4 +1,4 @@
-# [Effect](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.Effect)
+# struct [Effect](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.Effect)
 **Base Class**: ValueType  
 
 ## Fields

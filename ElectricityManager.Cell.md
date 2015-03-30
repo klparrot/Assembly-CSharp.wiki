@@ -1,4 +1,4 @@
-# [Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.Cell)
+# struct [Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.Cell)
 **Base Class**: ValueType  
 
 ## Fields

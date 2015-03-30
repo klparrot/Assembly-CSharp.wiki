@@ -1,4 +1,4 @@
-# [ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo)
+# struct [ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo)
 **Base Class**: ValueType  
 
 ## Fields

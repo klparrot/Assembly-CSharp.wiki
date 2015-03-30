@@ -1,4 +1,4 @@
-# [Effect](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.Effect)
+# struct [Effect](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.Effect)
 **Base Class**: ValueType  
 
 ## Fields

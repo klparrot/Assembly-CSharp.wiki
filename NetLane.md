@@ -1,4 +1,4 @@
-# public [NetLane](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetLane)
+# public struct [NetLane](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetLane)
 **Base Class**: ValueType  
 
 ## Fields

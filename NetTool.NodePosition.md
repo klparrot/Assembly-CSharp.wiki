@@ -1,4 +1,4 @@
-# [NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)
+# struct [NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)
 **Base Class**: ValueType  
 
 ## Fields

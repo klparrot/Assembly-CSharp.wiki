@@ -1,4 +1,4 @@
-# [Variation](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo.Variation)
+# struct [Variation](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo.Variation)
 **Base Class**: ValueType  
 
 ## Fields

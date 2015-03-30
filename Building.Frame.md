@@ -1,4 +1,4 @@
-# [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame)
+# struct [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame)
 **Base Class**: ValueType  
 
 ## Fields

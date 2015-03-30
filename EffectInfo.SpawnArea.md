@@ -1,4 +1,4 @@
-# [SpawnArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo.SpawnArea)
+# struct [SpawnArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo.SpawnArea)
 **Base Class**: ValueType  
 
 ## Fields

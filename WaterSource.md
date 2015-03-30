@@ -1,4 +1,4 @@
-# public [WaterSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSource)
+# public struct [WaterSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSource)
 **Base Class**: ValueType  
 
 ## Fields

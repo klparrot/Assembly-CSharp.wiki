@@ -1,4 +1,4 @@
-# public [TransportPassengerData](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportPassengerData)
+# public struct [TransportPassengerData](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportPassengerData)
 **Base Class**: ValueType  
 
 ## Fields

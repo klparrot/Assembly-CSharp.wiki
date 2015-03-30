@@ -1,4 +1,4 @@
-# [RaycastOutput](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.RaycastOutput)
+# struct [RaycastOutput](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.RaycastOutput)
 **Base Class**: ValueType  
 
 ## Fields

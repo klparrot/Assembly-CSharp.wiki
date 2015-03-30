@@ -1,4 +1,4 @@
-# [Position](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position)
+# struct [Position](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position)
 **Base Class**: ValueType  
 
 ## Fields

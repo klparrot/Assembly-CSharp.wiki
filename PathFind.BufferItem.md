@@ -1,4 +1,4 @@
-# [BufferItem](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathFind.BufferItem)
+# struct [BufferItem](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathFind.BufferItem)
 **Base Class**: ValueType  
 
 ## Fields

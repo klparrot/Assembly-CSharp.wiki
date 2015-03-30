@@ -1,4 +1,4 @@
-# [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer)
+# struct [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer)
 **Base Class**: ValueType  
 
 ## Fields

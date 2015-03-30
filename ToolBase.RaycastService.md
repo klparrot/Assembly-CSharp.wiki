@@ -1,4 +1,4 @@
-# [RaycastService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.RaycastService)
+# struct [RaycastService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.RaycastService)
 **Base Class**: ValueType  
 
 ## Fields

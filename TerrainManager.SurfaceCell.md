@@ -1,4 +1,4 @@
-# [SurfaceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell)
+# struct [SurfaceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell)
 **Base Class**: ValueType  
 
 ## Fields

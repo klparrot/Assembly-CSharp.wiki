@@ -1,4 +1,4 @@
-# [Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.Cell)
+# struct [Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.Cell)
 **Base Class**: ValueType  
 
 ## Fields

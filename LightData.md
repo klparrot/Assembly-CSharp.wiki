@@ -1,4 +1,4 @@
-# public [LightData](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightData)
+# public struct [LightData](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightData)
 **Base Class**: ValueType  
 
 ## Fields

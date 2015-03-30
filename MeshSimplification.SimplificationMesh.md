@@ -1,4 +1,4 @@
-# [SimplificationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh)
+# struct [SimplificationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh)
 **Base Class**: ValueType  
 
 ## Fields

@@ -1,4 +1,4 @@
-# public [FixedVector2D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedVector2D)
+# public struct [FixedVector2D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedVector2D)
 **Base Class**: ValueType  
 
 ## Fields

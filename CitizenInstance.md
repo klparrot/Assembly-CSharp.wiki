@@ -1,4 +1,4 @@
-# public [CitizenInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance)
+# public struct [CitizenInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance)
 **Base Class**: ValueType  
 
 ## Fields

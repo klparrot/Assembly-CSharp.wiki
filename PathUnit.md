@@ -1,4 +1,4 @@
-# public [PathUnit](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit)
+# public struct [PathUnit](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit)
 **Base Class**: ValueType  
 
 ## Fields

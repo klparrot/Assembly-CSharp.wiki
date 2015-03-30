@@ -1,4 +1,4 @@
-# [GroupData](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager.GroupData)
+# struct [GroupData](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager.GroupData)
 **Base Class**: ValueType  
 
 ## Fields

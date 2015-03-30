@@ -1,4 +1,4 @@
-# [SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectManager.SimulationEvent)
+# struct [SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectManager.SimulationEvent)
 **Base Class**: ValueType  
 
 ## Fields

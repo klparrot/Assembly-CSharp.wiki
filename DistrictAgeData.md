@@ -1,4 +1,4 @@
-# public [DistrictAgeData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictAgeData)
+# public struct [DistrictAgeData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictAgeData)
 **Base Class**: ValueType  
 
 ## Fields

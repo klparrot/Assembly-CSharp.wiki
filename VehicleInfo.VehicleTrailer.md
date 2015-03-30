@@ -1,4 +1,4 @@
-# [VehicleTrailer](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleTrailer)
+# struct [VehicleTrailer](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleTrailer)
 **Base Class**: ValueType  
 
 ## Fields

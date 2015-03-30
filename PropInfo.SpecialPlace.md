@@ -1,4 +1,4 @@
-# [SpecialPlace](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.SpecialPlace)
+# struct [SpecialPlace](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.SpecialPlace)
 **Base Class**: ValueType  
 
 ## Fields

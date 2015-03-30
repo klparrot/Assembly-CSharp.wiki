@@ -1,4 +1,4 @@
-# [VehicleDoor](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleDoor)
+# struct [VehicleDoor](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleDoor)
 **Base Class**: ValueType  
 
 ## Fields

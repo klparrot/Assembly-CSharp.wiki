@@ -1,4 +1,4 @@
-# [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData)
+# struct [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData)
 **Base Class**: ValueType  
 
 ## Fields

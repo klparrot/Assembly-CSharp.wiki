@@ -1,4 +1,4 @@
-# [Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance)
+# struct [Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance)
 **Base Class**: ValueType  
 
 ## Fields

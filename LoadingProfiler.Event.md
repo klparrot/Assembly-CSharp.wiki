@@ -1,4 +1,4 @@
-# [Event](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingProfiler.Event)
+# struct [Event](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingProfiler.Event)
 **Base Class**: ValueType  
 
 ## Fields

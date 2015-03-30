@@ -1,4 +1,4 @@
-# [Variation](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.Variation)
+# struct [Variation](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.Variation)
 **Base Class**: ValueType  
 
 ## Fields

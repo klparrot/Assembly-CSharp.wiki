@@ -1,4 +1,4 @@
-# [PulseGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.PulseGroup)
+# struct [PulseGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.PulseGroup)
 **Base Class**: ValueType  
 
 ## Fields

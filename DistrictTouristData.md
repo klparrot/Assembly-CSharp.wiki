@@ -1,4 +1,4 @@
-# public [DistrictTouristData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictTouristData)
+# public struct [DistrictTouristData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictTouristData)
 **Base Class**: ValueType  
 
 ## Fields

@@ -1,4 +1,4 @@
-# public [NetNode](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode)
+# public struct [NetNode](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode)
 **Base Class**: ValueType  
 
 ## Fields

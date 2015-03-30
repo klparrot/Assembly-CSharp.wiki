@@ -1,4 +1,4 @@
-# [PrefabData\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabCollection`1.PrefabData)
+# struct [PrefabData\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabCollection`1.PrefabData)
 **Base Class**: ValueType  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [SpawnPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/DepotAI.SpawnPoint)
+# struct [SpawnPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/DepotAI.SpawnPoint)
 **Base Class**: ValueType  
 
 ## Fields

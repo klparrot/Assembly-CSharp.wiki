@@ -1,4 +1,4 @@
-# public [TransportLine](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLine)
+# public struct [TransportLine](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLine)
 **Base Class**: ValueType  
 
 ## Fields

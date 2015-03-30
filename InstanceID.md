@@ -1,4 +1,4 @@
-# public [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID)
+# public struct [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID)
 **Base Class**: ValueType  
 **Implements**: IEquatable\<[InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID)\>  
 

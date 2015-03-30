@@ -1,4 +1,4 @@
-# [Bank](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager.Bank)
+# struct [Bank](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager.Bank)
 **Base Class**: ValueType  
 
 ## Fields

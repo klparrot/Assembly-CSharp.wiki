@@ -1,4 +1,4 @@
-# public [DistrictConsumptionData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictConsumptionData)
+# public struct [DistrictConsumptionData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictConsumptionData)
 **Base Class**: ValueType  
 
 ## Fields

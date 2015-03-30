@@ -1,4 +1,4 @@
-# [SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.SimulationEvent)
+# struct [SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.SimulationEvent)
 **Base Class**: ValueType  
 
 ## Fields
