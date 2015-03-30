@@ -1,0 +1,15 @@
+# [UIPopulationDeltaWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIPopulationDeltaWrapper)
+**Base Class**: UIWrapper<int>  
+
+## Fields
+###### private const string kPosPrefix = <color #006400>+
+
+###### private const string kNegPrefix = <color #800000>-
+
+###### private const string kNeutralPrefix = <color #ff4500>
+
+###### private const string kFormat = {1}{0:N0}</color>
+
+## Methods
+###### public void Check(int newVal)
+

@@ -1,0 +1,9 @@
+# [CityNameGroups](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityNameGroups)
+**Base Class**: [UnityEngine.ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html)  
+
+## Fields
+###### public CityNameGroups.Environment[] m_environments
+
+## Methods
+###### public [CityNameGroups.Environment](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityNameGroups.Environment) FindGroup(string name)
+
