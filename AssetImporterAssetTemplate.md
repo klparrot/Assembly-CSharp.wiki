@@ -35,11 +35,11 @@
 ###### private static PositionData`1[] kServices
 
 ## Properties
-###### [TemplateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetImporterAssetTemplate.TemplateMode) templateMode { public get; set; }
+###### [TemplateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetImporterAssetTemplate.TemplateMode) templateMode { public get; internal set; }
 
 ###### public bool hasPreview { get; }
 
-###### [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) selectedPrefabInfo { public get; set; }
+###### [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) selectedPrefabInfo { public get; internal set; }
 
 ###### public bool loadExistingDecoration { get; }
 

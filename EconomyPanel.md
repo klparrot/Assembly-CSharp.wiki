@@ -200,9 +200,9 @@
 
 ###### public void SetParentButton([UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) button)
 
-###### void Show(int tabIndex)
+###### internal void Show(int tabIndex)
 
-###### void Hide()
+###### internal void Hide()
 
 ###### public void OnCloseButton()
 

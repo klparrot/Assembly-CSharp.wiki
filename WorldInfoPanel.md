@@ -65,9 +65,9 @@
 
 ###### protected void UpdateBindings()
 
-###### void SetTarget([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id)
+###### internal void SetTarget([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id)
 
-###### void SetTarget(Vector3 worldMousePosition, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id)
+###### internal void SetTarget(Vector3 worldMousePosition, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id)
 
 ###### protected void OnSetTarget()
 

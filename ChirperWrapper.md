@@ -20,11 +20,11 @@
 
 ###### private void OnChirperExtensionsReleased()
 
-###### void OnChirperExtensionsMessagesUpdated()
+###### internal void OnChirperExtensionsMessagesUpdated()
 
-###### void OnChirperExtensionsNewMessage([IChirperMessage](https://github.com/cities-skylines/ICities/wiki/ICities.IChirperMessage) message)
+###### internal void OnChirperExtensionsNewMessage([IChirperMessage](https://github.com/cities-skylines/ICities/wiki/ICities.IChirperMessage) message)
 
-###### void OnChirperExtensionsUpdate()
+###### internal void OnChirperExtensionsUpdate()
 
 ###### public bool DestroyBuiltinChirper()
 

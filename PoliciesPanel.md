@@ -80,9 +80,9 @@
 
 ###### public void Set(byte district)
 
-###### void Show(byte district)
+###### internal void Show(byte district)
 
-###### void Hide()
+###### internal void Hide()
 
 ###### public void OnCloseButton()
 

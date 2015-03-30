@@ -56,7 +56,7 @@
 ###### public static bool keepThisWorldInfoPanel { get; set; }
 
 ## Methods
-###### static string GetHappinessString([Happiness](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Happiness) happinessLevel)
+###### internal static string GetHappinessString([Happiness](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Happiness) happinessLevel)
 
 ###### public void CloseEverything()
 
