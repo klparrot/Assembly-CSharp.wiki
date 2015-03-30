@@ -1,4 +1,4 @@
-# [District](https://github.com/cities-skylines/Assembly-CSharp/wiki/District)
+# public [District](https://github.com/cities-skylines/Assembly-CSharp/wiki/District)
 **Base Class**: ValueType  
 
 ## Fields

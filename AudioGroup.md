@@ -1,4 +1,4 @@
-# [AudioGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup)
+# public class [AudioGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup)
 
 ## Fields
 ###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_groupVolume

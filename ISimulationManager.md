@@ -1,4 +1,4 @@
-# [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)
+# public interface [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)
 
 ## Methods
 ###### public string GetName()

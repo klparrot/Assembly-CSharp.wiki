@@ -1,4 +1,4 @@
-# [TransportPatch](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportPatch)
+# public class [TransportPatch](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportPatch)
 
 ## Fields
 ###### public [TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) m_info

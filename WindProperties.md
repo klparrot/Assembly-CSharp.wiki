@@ -1,4 +1,4 @@
-# [WindProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindProperties)
+# public class [WindProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindProperties)
 **Base Class**: MonoBehaviour  
 
 ## Fields

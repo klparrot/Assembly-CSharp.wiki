@@ -1,4 +1,4 @@
-# [DistrictPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPanel)
+# public sealed class [DistrictPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Fields

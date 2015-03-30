@@ -1,4 +1,4 @@
-# [PrefabPool](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabPool)
+# public class [PrefabPool](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabPool)
 **Base Class**: MonoBehaviour  
 
 ## Fields

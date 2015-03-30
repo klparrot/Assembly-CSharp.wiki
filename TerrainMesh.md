@@ -1,4 +1,4 @@
-# [TerrainMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainMesh)
+# public static class [TerrainMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainMesh)
 
 ## Fields
 ###### private static Mesh m_mesh4

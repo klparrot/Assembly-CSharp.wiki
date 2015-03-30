@@ -1,4 +1,4 @@
-# [DistrictWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictWorldInfoPanel)
+# public class [DistrictWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictWorldInfoPanel)
 **Base Class**: [WorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WorldInfoPanel)  
 
 ## Fields

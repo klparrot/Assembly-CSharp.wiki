@@ -1,12 +1,6 @@
-# [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager.Resource)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager.Resource)
 
 ## Fields
-###### public int value__
-
 ###### public const [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager.Resource) Construction = 0
 
 ###### public const [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager.Resource) Maintenance = 1

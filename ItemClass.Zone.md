@@ -1,12 +1,6 @@
-# [Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone)
 
 ## Fields
-###### public int value__
-
 ###### public const [Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) Unzoned = 0
 
 ###### public const [Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) Distant = 1

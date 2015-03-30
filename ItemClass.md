@@ -1,4 +1,4 @@
-# [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass)
+# public class [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass)
 **Base Class**: ScriptableObject  
 
 ## Fields

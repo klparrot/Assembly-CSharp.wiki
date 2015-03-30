@@ -1,4 +1,4 @@
-# [PolicePanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PolicePanel)
+# public sealed class [PolicePanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PolicePanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Properties

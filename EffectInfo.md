@@ -1,4 +1,4 @@
-# [EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo)
+# public class [EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo)
 **Base Class**: MonoBehaviour  
 
 ## Fields

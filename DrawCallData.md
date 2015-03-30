@@ -1,4 +1,4 @@
-# [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData)
+# public [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData)
 **Base Class**: ValueType  
 
 ## Fields

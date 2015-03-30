@@ -1,4 +1,4 @@
-# [TreeTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeTool)
+# public class [TreeTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeTool)
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields

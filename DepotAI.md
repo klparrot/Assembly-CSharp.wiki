@@ -1,4 +1,4 @@
-# [DepotAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/DepotAI)
+# public class [DepotAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/DepotAI)
 **Base Class**: [PlayerBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerBuildingAI)  
 
 ## Fields

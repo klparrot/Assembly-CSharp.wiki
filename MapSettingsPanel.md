@@ -1,4 +1,4 @@
-# [MapSettingsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MapSettingsPanel)
+# public sealed class [MapSettingsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MapSettingsPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Properties

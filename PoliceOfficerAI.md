@@ -1,4 +1,4 @@
-# [PoliceOfficerAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PoliceOfficerAI)
+# public class [PoliceOfficerAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PoliceOfficerAI)
 **Base Class**: [ServicePersonAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ServicePersonAI)  
 
 ## Methods

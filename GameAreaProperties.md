@@ -1,4 +1,4 @@
-# [GameAreaProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaProperties)
+# public class [GameAreaProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaProperties)
 **Base Class**: MonoBehaviour  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [Lane](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Lane)
+# class [Lane](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Lane)
 
 ## Fields
 ###### public float m_position

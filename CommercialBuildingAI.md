@@ -1,4 +1,4 @@
-# [CommercialBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CommercialBuildingAI)
+# public class [CommercialBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CommercialBuildingAI)
 **Base Class**: [PrivateBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrivateBuildingAI)  
 
 ## Fields

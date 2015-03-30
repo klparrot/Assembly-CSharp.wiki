@@ -1,4 +1,4 @@
-# [MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshLayer)
+# class [MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshLayer)
 
 ## Fields
 ###### public [MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshLayer) m_nextLayer

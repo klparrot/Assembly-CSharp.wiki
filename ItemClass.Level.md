@@ -1,12 +1,6 @@
-# [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level)
 
 ## Fields
-###### public int value__
-
 ###### public const [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) None = -1
 
 ###### public const [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) Level1 = 0

@@ -1,4 +1,4 @@
-# [GuideManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideManager)
+# public class [GuideManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideManager)
 **Base Class**: SimulationManagerBase\<[GuideManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideManager), [GuideController](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideController)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 

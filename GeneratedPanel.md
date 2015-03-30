@@ -1,4 +1,4 @@
-# [GeneratedPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedPanel)
+# public abstract class [GeneratedPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedPanel)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

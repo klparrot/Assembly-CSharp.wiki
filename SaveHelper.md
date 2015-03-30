@@ -1,4 +1,4 @@
-# [SaveHelper](https://github.com/cities-skylines/Assembly-CSharp/wiki/SaveHelper)
+# public static class [SaveHelper](https://github.com/cities-skylines/Assembly-CSharp/wiki/SaveHelper)
 
 ## Fields
 ###### private static string m_SaveExtension

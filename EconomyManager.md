@@ -1,4 +1,4 @@
-# [EconomyManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager)
+# public class [EconomyManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager)
 **Base Class**: SimulationManagerBase\<[EconomyManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager), [EconomyProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 

@@ -1,4 +1,4 @@
-# [LevelUnloadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.LevelUnloadedHandler)
+# sealed class [LevelUnloadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.LevelUnloadedHandler)
 **Base Class**: MulticastDelegate  
 **Implements**: ICloneable  
 **Implements**: ISerializable  

@@ -1,4 +1,4 @@
-# [MapEditorKeyShortcuts](https://github.com/cities-skylines/Assembly-CSharp/wiki/MapEditorKeyShortcuts)
+# public class [MapEditorKeyShortcuts](https://github.com/cities-skylines/Assembly-CSharp/wiki/MapEditorKeyShortcuts)
 **Base Class**: [KeyShortcuts](https://github.com/cities-skylines/Assembly-CSharp/wiki/KeyShortcuts)  
 
 ## Fields

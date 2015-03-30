@@ -1,4 +1,4 @@
-# [MusicFilter](https://github.com/cities-skylines/Assembly-CSharp/wiki/MusicFilter)
+# public class [MusicFilter](https://github.com/cities-skylines/Assembly-CSharp/wiki/MusicFilter)
 **Base Class**: MonoBehaviour  
 
 ## Methods

@@ -1,4 +1,4 @@
-# [FixedVector3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedVector3D)
+# public [FixedVector3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedVector3D)
 **Base Class**: ValueType  
 
 ## Fields

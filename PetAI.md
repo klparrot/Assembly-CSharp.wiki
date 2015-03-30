@@ -1,4 +1,4 @@
-# [PetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PetAI)
+# public class [PetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PetAI)
 **Base Class**: [AnimalAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/AnimalAI)  
 
 ## Fields

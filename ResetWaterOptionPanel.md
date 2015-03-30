@@ -1,4 +1,4 @@
-# [ResetWaterOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ResetWaterOptionPanel)
+# public class [ResetWaterOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ResetWaterOptionPanel)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

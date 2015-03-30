@@ -1,4 +1,4 @@
-# [EconomyWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyWrapper)
+# public class [EconomyWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyWrapper)
 **Implements**: [IEconomy](https://github.com/cities-skylines/ICities/wiki/ICities.IEconomy)  
 
 ## Fields

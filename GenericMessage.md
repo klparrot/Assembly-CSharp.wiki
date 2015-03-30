@@ -1,4 +1,4 @@
-# [GenericMessage](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericMessage)
+# public class [GenericMessage](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericMessage)
 **Base Class**: [MessageBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageBase)  
 **Implements**: [IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)  
 **Implements**: [IChirperMessage](https://github.com/cities-skylines/ICities/wiki/ICities.IChirperMessage)  

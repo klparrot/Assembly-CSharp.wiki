@@ -1,4 +1,4 @@
-# [TutorialAdvisorPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialAdvisorPanel)
+# public class [TutorialAdvisorPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialAdvisorPanel)
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields

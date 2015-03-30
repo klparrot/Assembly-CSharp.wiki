@@ -1,4 +1,4 @@
-# [DefaultTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/DefaultTool)
+# public class [DefaultTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/DefaultTool)
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields

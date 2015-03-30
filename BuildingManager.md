@@ -1,4 +1,4 @@
-# [BuildingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingManager)
+# public class [BuildingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingManager)
 **Base Class**: SimulationManagerBase\<[BuildingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingManager), [BuildingProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingProperties)\>  
 **Implements**: [IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  

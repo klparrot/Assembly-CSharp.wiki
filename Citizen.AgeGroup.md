@@ -1,12 +1,6 @@
-# [AgeGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgeGroup)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [AgeGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgeGroup)
 
 ## Fields
-###### public int value__
-
 ###### public const [AgeGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgeGroup) Child = 0
 
 ###### public const [AgeGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgeGroup) Teen = 1

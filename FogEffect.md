@@ -1,4 +1,4 @@
-# [FogEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/FogEffect)
+# public class [FogEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/FogEffect)
 **Base Class**: MonoBehaviour  
 
 ## Fields

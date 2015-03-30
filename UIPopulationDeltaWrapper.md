@@ -1,4 +1,4 @@
-# [UIPopulationDeltaWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIPopulationDeltaWrapper)
+# public class [UIPopulationDeltaWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIPopulationDeltaWrapper)
 **Base Class**: UIWrapper\<int\>  
 
 ## Fields

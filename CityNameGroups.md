@@ -1,4 +1,4 @@
-# [CityNameGroups](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityNameGroups)
+# public class [CityNameGroups](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityNameGroups)
 **Base Class**: ScriptableObject  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [CityServiceWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityServiceWorldInfoPanel)
+# public sealed class [CityServiceWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityServiceWorldInfoPanel)
 **Base Class**: [BuildingWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingWorldInfoPanel)  
 
 ## Fields

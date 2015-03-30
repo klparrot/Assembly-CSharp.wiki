@@ -1,4 +1,4 @@
-# [ShipPathAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ShipPathAI)
+# public class [ShipPathAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ShipPathAI)
 **Base Class**: [PlayerNetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerNetAI)  
 
 ## Fields

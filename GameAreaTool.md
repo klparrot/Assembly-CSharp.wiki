@@ -1,4 +1,4 @@
-# [GameAreaTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaTool)
+# public class [GameAreaTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaTool)
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields

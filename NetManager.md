@@ -1,4 +1,4 @@
-# [NetManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetManager)
+# public class [NetManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetManager)
 **Base Class**: SimulationManagerBase\<[NetManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetManager), [NetProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  

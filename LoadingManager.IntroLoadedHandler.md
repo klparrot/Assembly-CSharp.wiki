@@ -1,4 +1,4 @@
-# [IntroLoadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.IntroLoadedHandler)
+# sealed class [IntroLoadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.IntroLoadedHandler)
 **Base Class**: MulticastDelegate  
 **Implements**: ICloneable  
 **Implements**: ISerializable  

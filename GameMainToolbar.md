@@ -1,4 +1,4 @@
-# [GameMainToolbar](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameMainToolbar)
+# public class [GameMainToolbar](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameMainToolbar)
 **Base Class**: [MainToolbar](https://github.com/cities-skylines/Assembly-CSharp/wiki/MainToolbar)  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [ThreadingWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadingWrapper)
+# public class [ThreadingWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadingWrapper)
 **Implements**: [IThreading](https://github.com/cities-skylines/ICities/wiki/ICities.IThreading)  
 
 ## Fields

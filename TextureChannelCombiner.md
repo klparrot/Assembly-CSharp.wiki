@@ -1,4 +1,4 @@
-# [TextureChannelCombiner](https://github.com/cities-skylines/Assembly-CSharp/wiki/TextureChannelCombiner)
+# public class [TextureChannelCombiner](https://github.com/cities-skylines/Assembly-CSharp/wiki/TextureChannelCombiner)
 **Base Class**: ScriptableObject  
 
 ## Fields

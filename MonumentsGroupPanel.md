@@ -1,4 +1,4 @@
-# [MonumentsGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MonumentsGroupPanel)
+# public class [MonumentsGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MonumentsGroupPanel)
 **Base Class**: [GeneratedGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel)  
 
 ## Properties

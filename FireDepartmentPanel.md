@@ -1,4 +1,4 @@
-# [FireDepartmentPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/FireDepartmentPanel)
+# public sealed class [FireDepartmentPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/FireDepartmentPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Properties

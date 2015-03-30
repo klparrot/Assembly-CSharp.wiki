@@ -1,4 +1,4 @@
-# [ZoneTypeGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTypeGuide)
+# public class [ZoneTypeGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTypeGuide)
 **Base Class**: [GuideTriggerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase)  
 **Implements**: [IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)  
 

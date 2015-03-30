@@ -1,4 +1,4 @@
-# [Array8\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array8`1)
+# public class [Array8\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array8`1)
 
 ## Fields
 ###### public uint m_size

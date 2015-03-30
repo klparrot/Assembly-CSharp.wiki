@@ -1,4 +1,4 @@
-# [UICurrencyDeltaWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UICurrencyDeltaWrapper)
+# public class [UICurrencyDeltaWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UICurrencyDeltaWrapper)
 **Base Class**: UIWrapper\<long\>  
 
 ## Fields

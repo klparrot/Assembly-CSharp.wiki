@@ -1,4 +1,4 @@
-# [MonumentsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MonumentsPanel)
+# public sealed class [MonumentsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MonumentsPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Properties

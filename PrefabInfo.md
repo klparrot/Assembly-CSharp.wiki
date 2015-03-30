@@ -1,4 +1,4 @@
-# [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)
+# public class [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)
 **Base Class**: MonoBehaviour  
 
 ## Fields

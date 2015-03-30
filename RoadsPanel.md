@@ -1,4 +1,4 @@
-# [RoadsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/RoadsPanel)
+# public sealed class [RoadsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/RoadsPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Properties

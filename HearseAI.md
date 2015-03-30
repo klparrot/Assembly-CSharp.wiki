@@ -1,4 +1,4 @@
-# [HearseAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HearseAI)
+# public class [HearseAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HearseAI)
 **Base Class**: [CarAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CarAI)  
 
 ## Fields

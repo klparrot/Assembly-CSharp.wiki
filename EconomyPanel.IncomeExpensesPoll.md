@@ -1,4 +1,4 @@
-# [IncomeExpensesPoll](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll)
+# sealed class [IncomeExpensesPoll](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll)
 
 ## Fields
 ###### private [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) m_Service

@@ -1,4 +1,4 @@
-# [UnlockController](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockController)
+# public class [UnlockController](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockController)
 **Base Class**: MonoBehaviour  
 
 ## Fields

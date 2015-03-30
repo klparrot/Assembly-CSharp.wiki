@@ -1,4 +1,4 @@
-# [NetSegmentTutorialTag](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegmentTutorialTag)
+# public class [NetSegmentTutorialTag](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegmentTutorialTag)
 **Implements**: [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag)  
 
 ## Fields

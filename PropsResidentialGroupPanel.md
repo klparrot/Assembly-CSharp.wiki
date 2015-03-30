@@ -1,4 +1,4 @@
-# [PropsResidentialGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropsResidentialGroupPanel)
+# public sealed class [PropsResidentialGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropsResidentialGroupPanel)
 **Base Class**: [GeneratedGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel)  
 
 ## Properties

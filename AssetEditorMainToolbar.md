@@ -1,4 +1,4 @@
-# [AssetEditorMainToolbar](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetEditorMainToolbar)
+# public class [AssetEditorMainToolbar](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetEditorMainToolbar)
 **Base Class**: [MainToolbar](https://github.com/cities-skylines/Assembly-CSharp/wiki/MainToolbar)  
 
 ## Properties

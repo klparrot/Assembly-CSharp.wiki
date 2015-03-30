@@ -1,4 +1,4 @@
-# [MainToolbar](https://github.com/cities-skylines/Assembly-CSharp/wiki/MainToolbar)
+# public abstract class [MainToolbar](https://github.com/cities-skylines/Assembly-CSharp/wiki/MainToolbar)
 **Base Class**: [GeneratedPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedPanel)  
 
 ## Fields

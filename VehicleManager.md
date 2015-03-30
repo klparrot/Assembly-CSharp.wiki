@@ -1,4 +1,4 @@
-# [VehicleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleManager)
+# public class [VehicleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleManager)
 **Base Class**: SimulationManagerBase\<[VehicleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleManager), [VehicleProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleProperties)\>  
 **Implements**: [IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  

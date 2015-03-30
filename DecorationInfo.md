@@ -1,4 +1,4 @@
-# [DecorationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationInfo)
+# public class [DecorationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationInfo)
 **Base Class**: MonoBehaviour  
 
 ## Fields

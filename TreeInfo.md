@@ -1,4 +1,4 @@
-# [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo)
+# public class [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo)
 **Base Class**: [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)  
 
 ## Fields

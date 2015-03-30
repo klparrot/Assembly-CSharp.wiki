@@ -1,4 +1,4 @@
-# [DistrictProductionData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictProductionData)
+# public [DistrictProductionData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictProductionData)
 **Base Class**: ValueType  
 
 ## Fields

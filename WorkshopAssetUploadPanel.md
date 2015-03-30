@@ -1,4 +1,4 @@
-# [WorkshopAssetUploadPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WorkshopAssetUploadPanel)
+# public class [WorkshopAssetUploadPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WorkshopAssetUploadPanel)
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields

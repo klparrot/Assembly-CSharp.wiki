@@ -1,4 +1,4 @@
-# [SteamHelper](https://github.com/cities-skylines/Assembly-CSharp/wiki/SteamHelper)
+# public static class [SteamHelper](https://github.com/cities-skylines/Assembly-CSharp/wiki/SteamHelper)
 
 ## Fields
 ###### public const string kSteamTagMap = Map

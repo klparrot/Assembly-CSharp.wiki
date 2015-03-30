@@ -1,4 +1,4 @@
-# [VehicleParked](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleParked)
+# public [VehicleParked](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleParked)
 **Base Class**: ValueType  
 
 ## Fields

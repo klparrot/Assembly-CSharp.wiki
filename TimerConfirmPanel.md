@@ -1,4 +1,4 @@
-# [TimerConfirmPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TimerConfirmPanel)
+# public class [TimerConfirmPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TimerConfirmPanel)
 **Base Class**: [ConfirmPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ConfirmPanel)  
 
 ## Fields

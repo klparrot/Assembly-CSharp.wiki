@@ -1,4 +1,4 @@
-# [SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume)
+# abstract class [SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume)
 
 ## Methods
 ###### public IEnumerable\<int[]\> Cells()

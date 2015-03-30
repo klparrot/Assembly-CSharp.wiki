@@ -1,4 +1,4 @@
-# [CrimeInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/CrimeInfoViewPanel)
+# public class [CrimeInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/CrimeInfoViewPanel)
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields

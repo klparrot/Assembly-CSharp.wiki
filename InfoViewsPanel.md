@@ -1,4 +1,4 @@
-# [InfoViewsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewsPanel)
+# public abstract class [InfoViewsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewsPanel)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

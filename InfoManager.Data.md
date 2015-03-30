@@ -1,4 +1,4 @@
-# [Data](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.Data)
+# class [Data](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.Data)
 **Implements**: [IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)  
 
 ## Methods

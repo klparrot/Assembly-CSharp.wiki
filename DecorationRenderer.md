@@ -1,4 +1,4 @@
-# [DecorationRenderer](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationRenderer)
+# public class [DecorationRenderer](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationRenderer)
 **Base Class**: MonoBehaviour  
 
 ## Fields

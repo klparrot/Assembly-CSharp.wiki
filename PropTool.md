@@ -1,4 +1,4 @@
-# [PropTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropTool)
+# public class [PropTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropTool)
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo)
+# public class [TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo)
 **Base Class**: [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)  
 
 ## Fields

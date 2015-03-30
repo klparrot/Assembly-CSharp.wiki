@@ -1,4 +1,4 @@
-# [ParamedicAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ParamedicAI)
+# public class [ParamedicAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ParamedicAI)
 **Base Class**: [ServicePersonAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ServicePersonAI)  
 
 ## Fields

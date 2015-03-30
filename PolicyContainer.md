@@ -1,4 +1,4 @@
-# [PolicyContainer](https://github.com/cities-skylines/Assembly-CSharp/wiki/PolicyContainer)
+# public class [PolicyContainer](https://github.com/cities-skylines/Assembly-CSharp/wiki/PolicyContainer)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

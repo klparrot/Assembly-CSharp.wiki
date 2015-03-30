@@ -1,4 +1,4 @@
-# [FlightPathAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/FlightPathAI)
+# public class [FlightPathAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/FlightPathAI)
 **Base Class**: [PlayerNetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerNetAI)  
 
 ## Fields

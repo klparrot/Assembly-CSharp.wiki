@@ -1,4 +1,4 @@
-# [NetCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetCollection)
+# public class [NetCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetCollection)
 **Base Class**: MonoBehaviour  
 
 ## Fields

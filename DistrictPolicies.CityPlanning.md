@@ -1,12 +1,6 @@
-# [CityPlanning](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.CityPlanning)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [CityPlanning](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.CityPlanning)
 
 ## Fields
-###### public int value__
-
 ###### public const [CityPlanning](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.CityPlanning) None = 0
 
 ###### public const [CityPlanning](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.CityPlanning) SmallBusiness = 1

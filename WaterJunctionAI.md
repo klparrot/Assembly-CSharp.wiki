@@ -1,4 +1,4 @@
-# [WaterJunctionAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterJunctionAI)
+# public class [WaterJunctionAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterJunctionAI)
 **Base Class**: [BuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI)  
 
 ## Methods

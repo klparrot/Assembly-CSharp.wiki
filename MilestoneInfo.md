@@ -1,4 +1,4 @@
-# [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo)
+# public class [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo)
 **Base Class**: ScriptableObject  
 
 ## Fields

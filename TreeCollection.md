@@ -1,4 +1,4 @@
-# [TreeCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeCollection)
+# public class [TreeCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeCollection)
 **Base Class**: MonoBehaviour  
 
 ## Fields

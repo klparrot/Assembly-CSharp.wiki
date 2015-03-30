@@ -1,4 +1,4 @@
-# [WaterOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterOptionPanel)
+# public class [WaterOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterOptionPanel)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

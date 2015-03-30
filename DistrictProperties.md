@@ -1,4 +1,4 @@
-# [DistrictProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictProperties)
+# public class [DistrictProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictProperties)
 **Base Class**: MonoBehaviour  
 
 ## Fields

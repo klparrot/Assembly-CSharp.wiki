@@ -1,4 +1,4 @@
-# [DistrictGroundData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictGroundData)
+# public [DistrictGroundData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictGroundData)
 **Base Class**: ValueType  
 
 ## Fields

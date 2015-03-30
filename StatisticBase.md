@@ -1,4 +1,4 @@
-# [StatisticBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticBase)
+# public abstract class [StatisticBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticBase)
 **Implements**: [IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)  
 
 ## Methods

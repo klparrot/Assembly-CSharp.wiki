@@ -1,4 +1,4 @@
-# [DecorationKeyShortcuts](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationKeyShortcuts)
+# public class [DecorationKeyShortcuts](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationKeyShortcuts)
 **Base Class**: [KeyShortcuts](https://github.com/cities-skylines/Assembly-CSharp/wiki/KeyShortcuts)  
 
 ## Fields

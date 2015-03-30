@@ -1,4 +1,4 @@
-# [SoundEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/SoundEffect)
+# public class [SoundEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/SoundEffect)
 **Base Class**: [EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo)  
 
 ## Fields

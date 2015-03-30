@@ -1,4 +1,4 @@
-# [NetSegmentInstanceGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegmentInstanceGuide)
+# public class [NetSegmentInstanceGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegmentInstanceGuide)
 **Base Class**: [GuideTriggerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase)  
 **Implements**: [IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)  
 

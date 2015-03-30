@@ -1,4 +1,4 @@
-# [LoadingProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingProfiler)
+# public class [LoadingProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingProfiler)
 
 ## Fields
 ###### private FastList\<[Event](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingProfiler.Event)\> m_events

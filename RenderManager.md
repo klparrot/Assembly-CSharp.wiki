@@ -1,4 +1,4 @@
-# [RenderManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager)
+# public class [RenderManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager)
 **Base Class**: SimulationManagerBase\<[RenderManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager), [RenderProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  

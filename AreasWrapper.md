@@ -1,4 +1,4 @@
-# [AreasWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/AreasWrapper)
+# public class [AreasWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/AreasWrapper)
 **Implements**: [IAreas](https://github.com/cities-skylines/ICities/wiki/ICities.IAreas)  
 
 ## Fields

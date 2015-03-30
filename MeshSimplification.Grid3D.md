@@ -1,4 +1,4 @@
-# [Grid3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.Grid3D)
+# class [Grid3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.Grid3D)
 
 ## Fields
 ###### private int[] VOLUME_CANDIDATES

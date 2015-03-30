@@ -1,4 +1,4 @@
-# [GameInfoViewsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameInfoViewsPanel)
+# public class [GameInfoViewsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameInfoViewsPanel)
 **Base Class**: [InfoViewsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewsPanel)  
 
 ## Fields

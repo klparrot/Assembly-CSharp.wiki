@@ -1,4 +1,4 @@
-# [PopulationMilestone](https://github.com/cities-skylines/Assembly-CSharp/wiki/PopulationMilestone)
+# public class [PopulationMilestone](https://github.com/cities-skylines/Assembly-CSharp/wiki/PopulationMilestone)
 **Base Class**: [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo)  
 
 ## Fields

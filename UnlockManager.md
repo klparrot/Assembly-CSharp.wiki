@@ -1,4 +1,4 @@
-# [UnlockManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager)
+# public class [UnlockManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager)
 **Base Class**: SimulationManagerBase\<[UnlockManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager), [UnlockController](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockController)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 

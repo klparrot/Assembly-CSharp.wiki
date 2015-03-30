@@ -1,12 +1,6 @@
-# [StatisticType](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticType)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# public enum [StatisticType](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticType)
 
 ## Fields
-###### public int value__
-
 ###### public const [StatisticType](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticType) None = -1
 
 ###### public const [StatisticType](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticType) IncomingTourists = 0

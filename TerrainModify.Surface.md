@@ -1,12 +1,6 @@
-# [Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface)
 
 ## Fields
-###### public int value__
-
 ###### public const [Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) None = 0
 
 ###### public const [Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) Clip = 1

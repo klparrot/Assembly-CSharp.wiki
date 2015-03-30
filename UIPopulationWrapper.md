@@ -1,4 +1,4 @@
-# [UIPopulationWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIPopulationWrapper)
+# public class [UIPopulationWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIPopulationWrapper)
 **Base Class**: UIWrapper\<uint\>  
 
 ## Fields

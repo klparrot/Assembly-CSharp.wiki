@@ -1,4 +1,4 @@
-# [FireSafetyInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/FireSafetyInfoViewPanel)
+# public class [FireSafetyInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/FireSafetyInfoViewPanel)
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields

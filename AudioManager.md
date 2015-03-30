@@ -1,4 +1,4 @@
-# [AudioManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager)
+# public class [AudioManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager)
 **Base Class**: SimulationManagerBase\<[AudioManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager), [AudioProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioProperties)\>  
 **Implements**: [IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)  
 

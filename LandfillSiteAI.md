@@ -1,4 +1,4 @@
-# [LandfillSiteAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/LandfillSiteAI)
+# public class [LandfillSiteAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/LandfillSiteAI)
 **Base Class**: [PlayerBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerBuildingAI)  
 
 ## Fields

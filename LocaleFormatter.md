@@ -1,4 +1,4 @@
-# [LocaleFormatter](https://github.com/cities-skylines/Assembly-CSharp/wiki/LocaleFormatter)
+# public static class [LocaleFormatter](https://github.com/cities-skylines/Assembly-CSharp/wiki/LocaleFormatter)
 
 ## Fields
 ###### public static string Title

@@ -1,4 +1,4 @@
-# [PassengerTrainAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PassengerTrainAI)
+# public class [PassengerTrainAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PassengerTrainAI)
 **Base Class**: [TrainAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/TrainAI)  
 
 ## Fields

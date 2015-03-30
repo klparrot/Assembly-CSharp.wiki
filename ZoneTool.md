@@ -1,4 +1,4 @@
-# [ZoneTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTool)
+# public class [ZoneTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTool)
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields

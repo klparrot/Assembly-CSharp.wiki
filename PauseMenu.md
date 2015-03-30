@@ -1,4 +1,4 @@
-# [PauseMenu](https://github.com/cities-skylines/Assembly-CSharp/wiki/PauseMenu)
+# public class [PauseMenu](https://github.com/cities-skylines/Assembly-CSharp/wiki/PauseMenu)
 **Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields

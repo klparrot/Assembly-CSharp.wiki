@@ -1,4 +1,4 @@
-# [SerializableDataWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/SerializableDataWrapper)
+# public class [SerializableDataWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/SerializableDataWrapper)
 **Implements**: [ISerializableData](https://github.com/cities-skylines/ICities/wiki/ICities.ISerializableData)  
 
 ## Fields

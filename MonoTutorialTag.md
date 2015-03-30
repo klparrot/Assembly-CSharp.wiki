@@ -1,4 +1,4 @@
-# [MonoTutorialTag](https://github.com/cities-skylines/Assembly-CSharp/wiki/MonoTutorialTag)
+# public abstract class [MonoTutorialTag](https://github.com/cities-skylines/Assembly-CSharp/wiki/MonoTutorialTag)
 **Base Class**: MonoBehaviour  
 **Implements**: [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag)  
 

@@ -1,4 +1,4 @@
-# [SpaceElevatorAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/SpaceElevatorAI)
+# public class [SpaceElevatorAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/SpaceElevatorAI)
 **Base Class**: [PlayerBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerBuildingAI)  
 
 ## Fields

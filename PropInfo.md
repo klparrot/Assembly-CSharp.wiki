@@ -1,4 +1,4 @@
-# [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo)
+# public class [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo)
 **Base Class**: [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)  
 
 ## Fields

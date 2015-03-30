@@ -1,4 +1,4 @@
-# [RunwayAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/RunwayAI)
+# public class [RunwayAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/RunwayAI)
 **Base Class**: [PlayerNetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerNetAI)  
 
 ## Fields

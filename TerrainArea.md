@@ -1,4 +1,4 @@
-# [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea)
+# public class [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea)
 
 ## Fields
 ###### public int m_x

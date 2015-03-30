@@ -1,4 +1,4 @@
-# [PedestrianPathAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PedestrianPathAI)
+# public class [PedestrianPathAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PedestrianPathAI)
 **Base Class**: [PlayerNetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerNetAI)  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [EducationGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/EducationGroupPanel)
+# public class [EducationGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/EducationGroupPanel)
 **Base Class**: [GeneratedGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel)  
 
 ## Properties

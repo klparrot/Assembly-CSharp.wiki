@@ -1,4 +1,4 @@
-# [ExceptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ExceptionPanel)
+# public class [ExceptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ExceptionPanel)
 **Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields

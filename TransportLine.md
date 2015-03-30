@@ -1,4 +1,4 @@
-# [TransportLine](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLine)
+# public [TransportLine](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLine)
 **Base Class**: ValueType  
 
 ## Fields

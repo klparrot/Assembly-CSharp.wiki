@@ -1,12 +1,6 @@
-# [TransportType](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo.TransportType)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [TransportType](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo.TransportType)
 
 ## Fields
-###### public int value__
-
 ###### public const [TransportType](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo.TransportType) Bus = 0
 
 ###### public const [TransportType](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo.TransportType) Metro = 1

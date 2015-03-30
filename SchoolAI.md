@@ -1,4 +1,4 @@
-# [SchoolAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/SchoolAI)
+# public class [SchoolAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/SchoolAI)
 **Base Class**: [PlayerBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerBuildingAI)  
 
 ## Fields

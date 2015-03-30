@@ -1,4 +1,4 @@
-# [LocaleID](https://github.com/cities-skylines/Assembly-CSharp/wiki/LocaleID)
+# public class [LocaleID](https://github.com/cities-skylines/Assembly-CSharp/wiki/LocaleID)
 
 ## Fields
 ###### public const string DECORATIONEDITOR_TOOL = DECORATIONEDITOR_TOOL

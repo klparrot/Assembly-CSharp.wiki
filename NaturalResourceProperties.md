@@ -1,4 +1,4 @@
-# [NaturalResourceProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceProperties)
+# public class [NaturalResourceProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceProperties)
 **Base Class**: MonoBehaviour  
 
 ## Fields

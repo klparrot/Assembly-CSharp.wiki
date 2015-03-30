@@ -1,4 +1,4 @@
-# [PropsIndustrialGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropsIndustrialGroupPanel)
+# public sealed class [PropsIndustrialGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropsIndustrialGroupPanel)
 **Base Class**: [GeneratedGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel)  
 
 ## Properties

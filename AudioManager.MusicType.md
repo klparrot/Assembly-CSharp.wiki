@@ -1,12 +1,6 @@
-# [MusicType](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.MusicType)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [MusicType](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.MusicType)
 
 ## Fields
-###### public int value__
-
 ###### public const [MusicType](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.MusicType) None = -1
 
 ###### public const [MusicType](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.MusicType) Worst = 0

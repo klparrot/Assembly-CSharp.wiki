@@ -1,4 +1,4 @@
-# [EconomyPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel)
+# public class [EconomyPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

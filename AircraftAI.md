@@ -1,4 +1,4 @@
-# [AircraftAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/AircraftAI)
+# public class [AircraftAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/AircraftAI)
 **Base Class**: [VehicleAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleAI)  
 
 ## Methods

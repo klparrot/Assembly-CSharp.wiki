@@ -1,4 +1,4 @@
-# [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)
+# public interface [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)
 
 ## Methods
 ###### public string GetName()

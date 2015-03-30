@@ -1,4 +1,4 @@
-# [DistrictPrivateData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPrivateData)
+# public [DistrictPrivateData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPrivateData)
 **Base Class**: ValueType  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [OutsideConnectionAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/OutsideConnectionAI)
+# public class [OutsideConnectionAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/OutsideConnectionAI)
 **Base Class**: [BuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI)  
 
 ## Fields

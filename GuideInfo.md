@@ -1,4 +1,4 @@
-# [GuideInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo)
+# public class [GuideInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo)
 
 ## Fields
 ###### public string m_name

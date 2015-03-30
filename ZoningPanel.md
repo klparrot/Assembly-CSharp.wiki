@@ -1,4 +1,4 @@
-# [ZoningPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoningPanel)
+# public sealed class [ZoningPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoningPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Fields

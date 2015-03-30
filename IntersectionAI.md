@@ -1,4 +1,4 @@
-# [IntersectionAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/IntersectionAI)
+# public class [IntersectionAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/IntersectionAI)
 **Base Class**: [BuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI)  
 
 ## Fields

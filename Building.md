@@ -1,4 +1,4 @@
-# [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building)
+# public [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building)
 **Base Class**: ValueType  
 
 ## Fields

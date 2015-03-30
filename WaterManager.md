@@ -1,4 +1,4 @@
-# [WaterManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager)
+# public class [WaterManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager)
 **Base Class**: SimulationManagerBase\<[WaterManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager), [WaterProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  

@@ -1,4 +1,4 @@
-# [GameKeyShortcuts](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameKeyShortcuts)
+# public class [GameKeyShortcuts](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameKeyShortcuts)
 **Base Class**: [KeyShortcuts](https://github.com/cities-skylines/Assembly-CSharp/wiki/KeyShortcuts)  
 
 ## Fields

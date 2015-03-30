@@ -1,4 +1,4 @@
-# [LoadingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager)
+# public class [LoadingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager)
 **Base Class**: Singleton\<[LoadingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager)\>  
 
 ## Fields

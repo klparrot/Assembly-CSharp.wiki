@@ -1,4 +1,4 @@
-# [PathFind](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathFind)
+# public class [PathFind](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathFind)
 **Base Class**: MonoBehaviour  
 
 ## Fields

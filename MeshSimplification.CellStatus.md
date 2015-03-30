@@ -1,12 +1,6 @@
-# [CellStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [CellStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus)
 
 ## Fields
-###### public int value__
-
 ###### public const [CellStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus) OUTSIDE = -1
 
 ###### public const [CellStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus) INSIDE = 0

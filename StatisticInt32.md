@@ -1,4 +1,4 @@
-# [StatisticInt32](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticInt32)
+# public class [StatisticInt32](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticInt32)
 **Base Class**: [StatisticBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticBase)  
 **Implements**: [IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)  
 

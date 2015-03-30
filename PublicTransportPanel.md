@@ -1,4 +1,4 @@
-# [PublicTransportPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PublicTransportPanel)
+# public sealed class [PublicTransportPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PublicTransportPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Properties

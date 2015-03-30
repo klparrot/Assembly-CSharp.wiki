@@ -1,4 +1,4 @@
-# [EducationInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/EducationInfoViewPanel)
+# public class [EducationInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/EducationInfoViewPanel)
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [SurfacePanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/SurfacePanel)
+# public sealed class [SurfacePanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/SurfacePanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Fields

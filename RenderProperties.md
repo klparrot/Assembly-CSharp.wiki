@@ -1,4 +1,4 @@
-# [RenderProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderProperties)
+# public class [RenderProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderProperties)
 **Base Class**: MonoBehaviour  
 
 ## Fields

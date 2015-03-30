@@ -1,4 +1,4 @@
-# [InfoManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager)
+# public class [InfoManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager)
 **Base Class**: SimulationManagerBase\<[InfoManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager), [InfoProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 

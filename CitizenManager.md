@@ -1,4 +1,4 @@
-# [CitizenManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenManager)
+# public class [CitizenManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenManager)
 **Base Class**: SimulationManagerBase\<[CitizenManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenManager), [CitizenProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenProperties)\>  
 **Implements**: [IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  

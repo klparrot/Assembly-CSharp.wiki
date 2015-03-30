@@ -1,4 +1,4 @@
-# [TreeInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfoGen)
+# public class [TreeInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfoGen)
 **Base Class**: ScriptableObject  
 
 ## Fields

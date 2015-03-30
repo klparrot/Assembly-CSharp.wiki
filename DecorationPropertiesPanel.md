@@ -1,4 +1,4 @@
-# [DecorationPropertiesPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationPropertiesPanel)
+# public class [DecorationPropertiesPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationPropertiesPanel)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

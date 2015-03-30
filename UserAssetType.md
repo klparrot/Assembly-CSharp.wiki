@@ -1,4 +1,4 @@
-# [UserAssetType](https://github.com/cities-skylines/Assembly-CSharp/wiki/UserAssetType)
+# public class [UserAssetType](https://github.com/cities-skylines/Assembly-CSharp/wiki/UserAssetType)
 **Base Class**: [AssetType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.AssetType)  
 
 ## Fields

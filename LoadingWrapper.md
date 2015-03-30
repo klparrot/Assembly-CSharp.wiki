@@ -1,4 +1,4 @@
-# [LoadingWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingWrapper)
+# public class [LoadingWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingWrapper)
 **Implements**: [ILoading](https://github.com/cities-skylines/ICities/wiki/ICities.ILoading)  
 
 ## Fields

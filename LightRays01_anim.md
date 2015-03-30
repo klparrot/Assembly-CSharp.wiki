@@ -1,4 +1,4 @@
-# [LightRays01_anim](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightRays01_anim)
+# public class [LightRays01_anim](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightRays01_anim)
 **Base Class**: MonoBehaviour  
 
 ## Fields

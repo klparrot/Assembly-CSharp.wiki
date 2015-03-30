@@ -1,4 +1,4 @@
-# [HarborAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HarborAI)
+# public class [HarborAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HarborAI)
 **Base Class**: [TransportStationAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportStationAI)  
 
 ## Fields

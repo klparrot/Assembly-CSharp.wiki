@@ -1,4 +1,4 @@
-# [HelperExtensions](https://github.com/cities-skylines/Assembly-CSharp/wiki/HelperExtensions)
+# public static class [HelperExtensions](https://github.com/cities-skylines/Assembly-CSharp/wiki/HelperExtensions)
 
 ## Methods
 ###### public static string GetLocalizedBuildingType([Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) zone)

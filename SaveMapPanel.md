@@ -1,4 +1,4 @@
-# [SaveMapPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/SaveMapPanel)
+# public class [SaveMapPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/SaveMapPanel)
 **Base Class**: LoadSavePanelBase\<[MapMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/MapMetaData)\>  
 
 ## Fields

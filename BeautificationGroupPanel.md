@@ -1,4 +1,4 @@
-# [BeautificationGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/BeautificationGroupPanel)
+# public sealed class [BeautificationGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/BeautificationGroupPanel)
 **Base Class**: [GeneratedGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel)  
 
 ## Properties

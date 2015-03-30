@@ -1,4 +1,4 @@
-# [AudioProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioProperties)
+# public class [AudioProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioProperties)
 **Base Class**: MonoBehaviour  
 
 ## Fields

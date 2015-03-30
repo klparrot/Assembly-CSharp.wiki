@@ -1,4 +1,4 @@
-# [PrefabException](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabException)
+# public class [PrefabException](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabException)
 **Base Class**: Exception  
 **Implements**: ISerializable  
 **Implements**: _Exception  

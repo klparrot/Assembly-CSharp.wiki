@@ -1,4 +1,4 @@
-# [BuildingInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoGen)
+# public class [BuildingInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoGen)
 **Base Class**: ScriptableObject  
 
 ## Fields

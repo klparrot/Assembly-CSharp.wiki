@@ -1,4 +1,4 @@
-# [ResidentAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ResidentAI)
+# public class [ResidentAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ResidentAI)
 **Base Class**: [HumanAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HumanAI)  
 
 ## Fields

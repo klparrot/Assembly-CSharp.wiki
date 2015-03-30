@@ -1,4 +1,4 @@
-# [NewMessageHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager.NewMessageHandler)
+# sealed class [NewMessageHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager.NewMessageHandler)
 **Base Class**: MulticastDelegate  
 **Implements**: ICloneable  
 **Implements**: ISerializable  

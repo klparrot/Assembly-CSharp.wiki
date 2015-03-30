@@ -1,4 +1,4 @@
-# [BusAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/BusAI)
+# public class [BusAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/BusAI)
 **Base Class**: [CarAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CarAI)  
 
 ## Fields

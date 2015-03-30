@@ -1,4 +1,4 @@
-# [PackageEntry](https://github.com/cities-skylines/Assembly-CSharp/wiki/PackageEntry)
+# public class [PackageEntry](https://github.com/cities-skylines/Assembly-CSharp/wiki/PackageEntry)
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields

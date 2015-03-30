@@ -1,4 +1,4 @@
-# [ItemClassCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClassCollection)
+# public class [ItemClassCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClassCollection)
 **Base Class**: MonoBehaviour  
 
 ## Fields

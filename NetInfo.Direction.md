@@ -1,12 +1,6 @@
-# [Direction](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Direction)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Direction](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Direction)
 
 ## Fields
-###### public byte value__
-
 ###### public const [Direction](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Direction) None = 0
 
 ###### public const [Direction](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Direction) Forward = 1

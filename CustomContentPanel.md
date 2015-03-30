@@ -1,4 +1,4 @@
-# [CustomContentPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/CustomContentPanel)
+# public class [CustomContentPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/CustomContentPanel)
 **Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields

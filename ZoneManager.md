@@ -1,4 +1,4 @@
-# [ZoneManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneManager)
+# public class [ZoneManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneManager)
 **Base Class**: SimulationManagerBase\<[ZoneManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneManager), [ZoneProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 **Implements**: [ITerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ITerrainManager)  

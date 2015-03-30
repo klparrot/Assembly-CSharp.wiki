@@ -1,4 +1,4 @@
-# [PublicTransportVehicleWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PublicTransportVehicleWorldInfoPanel)
+# public sealed class [PublicTransportVehicleWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PublicTransportVehicleWorldInfoPanel)
 **Base Class**: [VehicleWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleWorldInfoPanel)  
 
 ## Fields

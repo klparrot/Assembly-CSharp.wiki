@@ -1,4 +1,4 @@
-# [LightEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightEffect)
+# public class [LightEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightEffect)
 **Base Class**: [EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo)  
 
 ## Fields

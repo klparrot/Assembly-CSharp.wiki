@@ -1,4 +1,4 @@
-# [SnapshotTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/SnapshotTool)
+# public class [SnapshotTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/SnapshotTool)
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields

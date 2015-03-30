@@ -1,4 +1,4 @@
-# [PowerLineAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PowerLineAI)
+# public class [PowerLineAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PowerLineAI)
 **Base Class**: [PlayerNetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerNetAI)  
 
 ## Fields

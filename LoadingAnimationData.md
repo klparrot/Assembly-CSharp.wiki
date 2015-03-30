@@ -1,4 +1,4 @@
-# [LoadingAnimationData](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingAnimationData)
+# public class [LoadingAnimationData](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingAnimationData)
 **Base Class**: MonoBehaviour  
 
 ## Fields

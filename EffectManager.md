@@ -1,4 +1,4 @@
-# [EffectManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectManager)
+# public class [EffectManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectManager)
 **Base Class**: SimulationManagerBase\<[EffectManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectManager), [EffectProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectProperties)\>  
 **Implements**: [IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  

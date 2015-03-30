@@ -1,12 +1,6 @@
-# [AmbientType](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AmbientType)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [AmbientType](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AmbientType)
 
 ## Fields
-###### public int value__
-
 ###### public const [AmbientType](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AmbientType) None = -1
 
 ###### public const [AmbientType](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AmbientType) World = 0

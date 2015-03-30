@@ -1,4 +1,4 @@
-# [TerrainPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainPanel)
+# public sealed class [TerrainPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Fields

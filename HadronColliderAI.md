@@ -1,4 +1,4 @@
-# [HadronColliderAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HadronColliderAI)
+# public class [HadronColliderAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HadronColliderAI)
 **Base Class**: [PlayerBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerBuildingAI)  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [NetSegmentInstanceActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegmentInstanceGuide.NetSegmentInstanceActivationInfo)
+# class [NetSegmentInstanceActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegmentInstanceGuide.NetSegmentInstanceActivationInfo)
 **Base Class**: [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
 
 ## Fields

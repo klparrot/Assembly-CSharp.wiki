@@ -1,4 +1,4 @@
-# [InfoRenderer](https://github.com/cities-skylines/Assembly-CSharp/wiki/PreviewCamera.InfoRenderer)
+# class [InfoRenderer](https://github.com/cities-skylines/Assembly-CSharp/wiki/PreviewCamera.InfoRenderer)
 
 ## Fields
 ###### public Material m_PreviewCubeMaterial

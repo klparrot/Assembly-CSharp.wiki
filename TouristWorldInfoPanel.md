@@ -1,4 +1,4 @@
-# [TouristWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TouristWorldInfoPanel)
+# public sealed class [TouristWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TouristWorldInfoPanel)
 **Base Class**: [HumanWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/HumanWorldInfoPanel)  
 
 ## Fields

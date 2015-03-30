@@ -1,4 +1,4 @@
-# [WindTurbineAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindTurbineAI)
+# public class [WindTurbineAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindTurbineAI)
 **Base Class**: [PowerPlantAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PowerPlantAI)  
 
 ## Methods

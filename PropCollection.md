@@ -1,4 +1,4 @@
-# [PropCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropCollection)
+# public class [PropCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropCollection)
 **Base Class**: MonoBehaviour  
 
 ## Fields

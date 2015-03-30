@@ -1,4 +1,4 @@
-# [CityInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityInfoPanel)
+# public sealed class [CityInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityInfoPanel)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

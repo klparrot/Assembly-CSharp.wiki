@@ -1,12 +1,6 @@
-# [Services](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Services)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Services](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Services)
 
 ## Fields
-###### public int value__
-
 ###### public const [Services](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Services) None = 0
 
 ###### public const [Services](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Services) PowerSaving = 1

@@ -1,12 +1,6 @@
-# [ClipDirection](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialUITag.ClipDirection)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [ClipDirection](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialUITag.ClipDirection)
 
 ## Fields
-###### public int value__
-
 ###### public const [ClipDirection](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialUITag.ClipDirection) Top = 1
 
 ###### public const [ClipDirection](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialUITag.ClipDirection) Bottom = 2

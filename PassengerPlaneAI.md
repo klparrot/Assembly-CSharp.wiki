@@ -1,4 +1,4 @@
-# [PassengerPlaneAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PassengerPlaneAI)
+# public class [PassengerPlaneAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PassengerPlaneAI)
 **Base Class**: [AircraftAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/AircraftAI)  
 
 ## Fields

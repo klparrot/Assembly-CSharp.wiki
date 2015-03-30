@@ -1,4 +1,4 @@
-# [NewsFeedPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/NewsFeedPanel)
+# public class [NewsFeedPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/NewsFeedPanel)
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields

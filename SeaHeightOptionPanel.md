@@ -1,4 +1,4 @@
-# [SeaHeightOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/SeaHeightOptionPanel)
+# public class [SeaHeightOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/SeaHeightOptionPanel)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

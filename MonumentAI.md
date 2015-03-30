@@ -1,4 +1,4 @@
-# [MonumentAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/MonumentAI)
+# public class [MonumentAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/MonumentAI)
 **Base Class**: [PlayerBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerBuildingAI)  
 
 ## Fields

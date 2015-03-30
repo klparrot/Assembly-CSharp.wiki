@@ -1,12 +1,6 @@
-# [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainMesh.Flags)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainMesh.Flags)
 
 ## Fields
-###### public int value__
-
 ###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainMesh.Flags) SubDivide = 512
 
 ###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainMesh.Flags) FullRes = 1024

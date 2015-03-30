@@ -1,4 +1,4 @@
-# [ShipDockAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ShipDockAI)
+# public class [ShipDockAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ShipDockAI)
 **Base Class**: [PlayerNetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerNetAI)  
 
 ## Fields

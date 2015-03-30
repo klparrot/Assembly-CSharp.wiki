@@ -1,4 +1,4 @@
-# [BuildingInstanceActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInstanceGuide.BuildingInstanceActivationInfo)
+# class [BuildingInstanceActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInstanceGuide.BuildingInstanceActivationInfo)
 **Base Class**: [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
 
 ## Fields

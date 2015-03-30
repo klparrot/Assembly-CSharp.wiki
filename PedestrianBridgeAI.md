@@ -1,4 +1,4 @@
-# [PedestrianBridgeAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PedestrianBridgeAI)
+# public class [PedestrianBridgeAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PedestrianBridgeAI)
 **Base Class**: [PlayerNetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerNetAI)  
 
 ## Fields

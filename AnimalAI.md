@@ -1,4 +1,4 @@
-# [AnimalAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/AnimalAI)
+# public class [AnimalAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/AnimalAI)
 **Base Class**: [CitizenAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenAI)  
 
 ## Methods

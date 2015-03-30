@@ -1,4 +1,4 @@
-# [NetTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool)
+# public class [NetTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool)
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields

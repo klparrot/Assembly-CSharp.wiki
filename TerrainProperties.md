@@ -1,4 +1,4 @@
-# [TerrainProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainProperties)
+# public class [TerrainProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainProperties)
 **Base Class**: MonoBehaviour  
 
 ## Fields

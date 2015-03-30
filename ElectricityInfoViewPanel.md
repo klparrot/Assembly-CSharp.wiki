@@ -1,4 +1,4 @@
-# [ElectricityInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityInfoViewPanel)
+# public class [ElectricityInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityInfoViewPanel)
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields

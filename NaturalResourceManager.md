@@ -1,4 +1,4 @@
-# [NaturalResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager)
+# public class [NaturalResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager)
 **Base Class**: SimulationManagerBase\<[NaturalResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager), [NaturalResourceProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  

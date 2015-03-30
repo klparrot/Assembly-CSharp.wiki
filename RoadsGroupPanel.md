@@ -1,4 +1,4 @@
-# [RoadsGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/RoadsGroupPanel)
+# public class [RoadsGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/RoadsGroupPanel)
 **Base Class**: [GeneratedGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel)  
 
 ## Properties

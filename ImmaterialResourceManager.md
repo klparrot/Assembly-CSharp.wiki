@@ -1,4 +1,4 @@
-# [ImmaterialResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager)
+# public class [ImmaterialResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager)
 **Base Class**: SimulationManagerBase\<[ImmaterialResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager), [ImmaterialResourceProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 

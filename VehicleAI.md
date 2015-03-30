@@ -1,4 +1,4 @@
-# [VehicleAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleAI)
+# public class [VehicleAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleAI)
 **Base Class**: [PrefabAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabAI)  
 
 ## Fields

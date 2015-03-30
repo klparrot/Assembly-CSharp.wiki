@@ -1,4 +1,4 @@
-# [ParticleEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/ParticleEffect)
+# public class [ParticleEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/ParticleEffect)
 **Base Class**: [EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo)  
 
 ## Fields

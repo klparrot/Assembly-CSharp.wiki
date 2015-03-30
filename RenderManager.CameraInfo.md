@@ -1,4 +1,4 @@
-# [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo)
+# class [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo)
 
 ## Fields
 ###### public Camera m_camera

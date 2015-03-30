@@ -1,4 +1,4 @@
-# [DamPowerHouseAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/DamPowerHouseAI)
+# public class [DamPowerHouseAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/DamPowerHouseAI)
 **Base Class**: [PowerPlantAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PowerPlantAI)  
 
 ## Fields

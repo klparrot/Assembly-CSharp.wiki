@@ -1,4 +1,4 @@
-# [ZoningOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoningOptionPanel)
+# public class [ZoningOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoningOptionPanel)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Methods

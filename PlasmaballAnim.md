@@ -1,4 +1,4 @@
-# [PlasmaballAnim](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlasmaballAnim)
+# public class [PlasmaballAnim](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlasmaballAnim)
 **Base Class**: MonoBehaviour  
 
 ## Fields

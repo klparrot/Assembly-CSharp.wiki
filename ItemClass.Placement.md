@@ -1,12 +1,6 @@
-# [Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement)
 
 ## Fields
-###### public int value__
-
 ###### public const [Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) Manual = 0
 
 ###### public const [Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) Automatic = 1

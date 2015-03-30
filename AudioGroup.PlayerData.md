@@ -1,4 +1,4 @@
-# [PlayerData](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup.PlayerData)
+# class [PlayerData](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup.PlayerData)
 
 ## Fields
 ###### public int m_id

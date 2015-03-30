@@ -1,4 +1,4 @@
-# [AssetTemplateListItem](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetTemplateListItem)
+# public class [AssetTemplateListItem](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetTemplateListItem)
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields

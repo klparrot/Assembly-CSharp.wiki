@@ -1,4 +1,4 @@
-# [CemeteryAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CemeteryAI)
+# public class [CemeteryAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CemeteryAI)
 **Base Class**: [PlayerBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerBuildingAI)  
 
 ## Fields

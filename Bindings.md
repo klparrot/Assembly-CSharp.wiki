@@ -1,4 +1,4 @@
-# [Bindings](https://github.com/cities-skylines/Assembly-CSharp/wiki/Bindings)
+# public class [Bindings](https://github.com/cities-skylines/Assembly-CSharp/wiki/Bindings)
 **Base Class**: MonoBehaviour  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [Texturescroll](https://github.com/cities-skylines/Assembly-CSharp/wiki/Texturescroll)
+# public class [Texturescroll](https://github.com/cities-skylines/Assembly-CSharp/wiki/Texturescroll)
 **Base Class**: MonoBehaviour  
 
 ## Fields

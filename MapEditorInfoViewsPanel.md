@@ -1,4 +1,4 @@
-# [MapEditorInfoViewsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MapEditorInfoViewsPanel)
+# public class [MapEditorInfoViewsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MapEditorInfoViewsPanel)
 **Base Class**: [InfoViewsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewsPanel)  
 
 ## Fields

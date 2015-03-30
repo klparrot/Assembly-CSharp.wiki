@@ -1,4 +1,4 @@
-# [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler)
+# public class [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler)
 
 ## Fields
 ###### public int m_lastStepDuration

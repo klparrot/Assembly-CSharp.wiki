@@ -1,12 +1,6 @@
-# [InstanceType](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceType)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# public enum [InstanceType](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceType)
 
 ## Fields
-###### public byte value__
-
 ###### public const [InstanceType](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceType) Building = 1
 
 ###### public const [InstanceType](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceType) Vehicle = 2

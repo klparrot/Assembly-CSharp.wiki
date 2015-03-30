@@ -1,4 +1,4 @@
-# [ConfirmPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ConfirmPanel)
+# public class [ConfirmPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ConfirmPanel)
 **Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields

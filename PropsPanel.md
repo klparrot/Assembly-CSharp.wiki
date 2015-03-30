@@ -1,4 +1,4 @@
-# [PropsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropsPanel)
+# public sealed class [PropsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropsPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Properties

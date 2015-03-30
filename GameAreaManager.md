@@ -1,4 +1,4 @@
-# [GameAreaManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaManager)
+# public class [GameAreaManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaManager)
 **Base Class**: SimulationManagerBase\<[GameAreaManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaManager), [GameAreaProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  

@@ -1,4 +1,4 @@
-# [PrefabCollection\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabCollection`1)
+# public static class [PrefabCollection\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabCollection`1)
 
 ## Fields
 ###### private static [UShort](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.EncodedArray.UShort) m_encodedArray

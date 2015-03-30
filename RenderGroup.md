@@ -1,4 +1,4 @@
-# [RenderGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup)
+# public class [RenderGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup)
 
 ## Fields
 ###### public int m_x

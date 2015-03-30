@@ -1,4 +1,4 @@
-# [CargoPathAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CargoPathAI)
+# public class [CargoPathAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CargoPathAI)
 **Base Class**: [PlayerNetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerNetAI)  
 
 ## Fields

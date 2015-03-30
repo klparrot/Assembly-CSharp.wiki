@@ -1,4 +1,4 @@
-# [WaterPipeAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterPipeAI)
+# public class [WaterPipeAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterPipeAI)
 **Base Class**: [PlayerNetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerNetAI)  
 
 ## Fields

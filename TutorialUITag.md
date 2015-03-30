@@ -1,4 +1,4 @@
-# [TutorialUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialUITag)
+# public class [TutorialUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialUITag)
 **Base Class**: [MonoTutorialTag](https://github.com/cities-skylines/Assembly-CSharp/wiki/MonoTutorialTag)  
 **Implements**: [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag)  
 

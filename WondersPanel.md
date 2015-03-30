@@ -1,4 +1,4 @@
-# [WondersPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WondersPanel)
+# public sealed class [WondersPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WondersPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Properties

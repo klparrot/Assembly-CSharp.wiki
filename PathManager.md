@@ -1,4 +1,4 @@
-# [PathManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathManager)
+# public class [PathManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathManager)
 **Base Class**: SimulationManagerBase\<[PathManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathManager), [PathProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 

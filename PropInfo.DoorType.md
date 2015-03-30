@@ -1,12 +1,6 @@
-# [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.DoorType)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.DoorType)
 
 ## Fields
-###### public int value__
-
 ###### public const [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.DoorType) None = 0
 
 ###### public const [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.DoorType) Enter = 1

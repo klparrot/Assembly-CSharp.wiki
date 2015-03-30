@@ -1,4 +1,4 @@
-# [VehicleInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo)
+# public class [VehicleInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo)
 **Base Class**: [VehicleInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfoBase)  
 
 ## Fields

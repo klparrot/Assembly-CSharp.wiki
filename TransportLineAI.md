@@ -1,4 +1,4 @@
-# [TransportLineAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLineAI)
+# public class [TransportLineAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLineAI)
 **Base Class**: [NetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetAI)  
 
 ## Fields

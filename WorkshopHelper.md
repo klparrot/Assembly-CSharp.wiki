@@ -1,4 +1,4 @@
-# [WorkshopHelper](https://github.com/cities-skylines/Assembly-CSharp/wiki/WorkshopHelper)
+# public static class [WorkshopHelper](https://github.com/cities-skylines/Assembly-CSharp/wiki/WorkshopHelper)
 
 ## Methods
 ###### public static void VerifyAndFinalizeFiles(string[] files, string publishedID)

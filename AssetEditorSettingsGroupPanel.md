@@ -1,4 +1,4 @@
-# [AssetEditorSettingsGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetEditorSettingsGroupPanel)
+# public sealed class [AssetEditorSettingsGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetEditorSettingsGroupPanel)
 **Base Class**: [GeneratedGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel)  
 
 ## Methods

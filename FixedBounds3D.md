@@ -1,4 +1,4 @@
-# [FixedBounds3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedBounds3D)
+# public [FixedBounds3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedBounds3D)
 **Base Class**: ValueType  
 
 ## Fields

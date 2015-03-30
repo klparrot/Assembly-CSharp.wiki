@@ -1,4 +1,4 @@
-# [Notification](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification)
+# public [Notification](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification)
 **Base Class**: ValueType  
 
 ## Fields

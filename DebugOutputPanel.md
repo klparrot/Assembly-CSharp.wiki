@@ -1,4 +1,4 @@
-# [DebugOutputPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/DebugOutputPanel)
+# public class [DebugOutputPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/DebugOutputPanel)
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields

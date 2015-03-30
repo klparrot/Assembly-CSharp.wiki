@@ -1,4 +1,4 @@
-# [ServiceTypeActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/ServiceTypeGuide.ServiceTypeActivationInfo)
+# class [ServiceTypeActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/ServiceTypeGuide.ServiceTypeActivationInfo)
 **Base Class**: [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
 
 ## Fields

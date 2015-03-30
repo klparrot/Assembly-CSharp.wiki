@@ -1,4 +1,4 @@
-# [ChangeAction](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceManager.ChangeAction)
+# sealed class [ChangeAction](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceManager.ChangeAction)
 **Base Class**: MulticastDelegate  
 **Implements**: ICloneable  
 **Implements**: ISerializable  

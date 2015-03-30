@@ -1,4 +1,4 @@
-# [TreeProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeProperties)
+# public class [TreeProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeProperties)
 **Base Class**: MonoBehaviour  
 
 ## Fields

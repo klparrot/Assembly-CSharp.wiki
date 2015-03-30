@@ -1,4 +1,4 @@
-# [NotificationProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationProperties)
+# public class [NotificationProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationProperties)
 **Base Class**: MonoBehaviour  
 
 ## Fields

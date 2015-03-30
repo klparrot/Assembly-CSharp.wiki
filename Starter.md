@@ -1,4 +1,4 @@
-# [Starter](https://github.com/cities-skylines/Assembly-CSharp/wiki/Starter)
+# public class [Starter](https://github.com/cities-skylines/Assembly-CSharp/wiki/Starter)
 **Base Class**: MonoBehaviour  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [DistrictManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager)
+# public class [DistrictManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager)
 **Base Class**: SimulationManagerBase\<[DistrictManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager), [DistrictProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  

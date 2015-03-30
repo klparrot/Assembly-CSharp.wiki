@@ -1,4 +1,4 @@
-# [PluginHelper](https://github.com/cities-skylines/Assembly-CSharp/wiki/PluginHelper)
+# public static class [PluginHelper](https://github.com/cities-skylines/Assembly-CSharp/wiki/PluginHelper)
 
 ## Fields
 ###### private static PublishedFileId[] kDeprecatedIDs

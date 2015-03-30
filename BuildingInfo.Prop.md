@@ -1,4 +1,4 @@
-# [Prop](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.Prop)
+# class [Prop](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.Prop)
 
 ## Fields
 ###### public [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) m_prop

@@ -1,4 +1,4 @@
-# [ErrorManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ErrorManager)
+# public class [ErrorManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ErrorManager)
 **Base Class**: Singleton\<[ErrorManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ErrorManager)\>  
 
 ## Fields

@@ -1,12 +1,6 @@
-# [Happiness](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Happiness)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Happiness](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Happiness)
 
 ## Fields
-###### public int value__
-
 ###### public const [Happiness](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Happiness) Bad = 0
 
 ###### public const [Happiness](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Happiness) Poor = 1

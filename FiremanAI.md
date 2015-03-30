@@ -1,4 +1,4 @@
-# [FiremanAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/FiremanAI)
+# public class [FiremanAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/FiremanAI)
 **Base Class**: [ServicePersonAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ServicePersonAI)  
 
 ## Fields

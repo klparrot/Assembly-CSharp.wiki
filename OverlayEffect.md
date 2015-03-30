@@ -1,4 +1,4 @@
-# [OverlayEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/OverlayEffect)
+# public class [OverlayEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/OverlayEffect)
 **Base Class**: MonoBehaviour  
 
 ## Fields

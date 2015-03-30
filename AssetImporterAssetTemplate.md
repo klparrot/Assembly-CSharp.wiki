@@ -1,4 +1,4 @@
-# [AssetImporterAssetTemplate](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetImporterAssetTemplate)
+# public class [AssetImporterAssetTemplate](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetImporterAssetTemplate)
 **Base Class**: [AssetImporterPanelBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetImporterPanelBase)  
 
 ## Fields

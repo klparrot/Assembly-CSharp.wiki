@@ -1,4 +1,4 @@
-# [HealthcareGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/HealthcareGroupPanel)
+# public class [HealthcareGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/HealthcareGroupPanel)
 **Base Class**: [GeneratedGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel)  
 
 ## Properties

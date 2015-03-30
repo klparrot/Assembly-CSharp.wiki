@@ -1,4 +1,4 @@
-# [OptionsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/OptionsPanel)
+# public class [OptionsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/OptionsPanel)
 **Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields

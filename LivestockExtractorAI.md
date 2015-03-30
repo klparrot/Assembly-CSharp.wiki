@@ -1,4 +1,4 @@
-# [LivestockExtractorAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/LivestockExtractorAI)
+# public class [LivestockExtractorAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/LivestockExtractorAI)
 **Base Class**: [IndustrialExtractorAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/IndustrialExtractorAI)  
 
 ## Methods

@@ -1,4 +1,4 @@
-# [SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager)
+# public class [SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager)
 **Base Class**: Singleton\<[SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager)\>  
 
 ## Fields

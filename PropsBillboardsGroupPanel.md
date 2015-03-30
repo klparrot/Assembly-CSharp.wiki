@@ -1,4 +1,4 @@
-# [PropsBillboardsGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropsBillboardsGroupPanel)
+# public sealed class [PropsBillboardsGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropsBillboardsGroupPanel)
 **Base Class**: [GeneratedGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel)  
 
 ## Properties

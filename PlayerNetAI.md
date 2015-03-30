@@ -1,4 +1,4 @@
-# [PlayerNetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerNetAI)
+# public class [PlayerNetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerNetAI)
 **Base Class**: [NetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetAI)  
 
 ## Fields

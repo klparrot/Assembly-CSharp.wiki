@@ -1,4 +1,4 @@
-# [TransferManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager)
+# public class [TransferManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager)
 **Base Class**: SimulationManagerBase\<[TransferManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager), [TransferProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 

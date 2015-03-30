@@ -1,4 +1,4 @@
-# [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData)
+# class [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData)
 
 ## Fields
 ###### public Vector3[] m_vertices

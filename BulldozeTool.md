@@ -1,4 +1,4 @@
-# [BulldozeTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/BulldozeTool)
+# public class [BulldozeTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/BulldozeTool)
 **Base Class**: [DefaultTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/DefaultTool)  
 
 ## Fields

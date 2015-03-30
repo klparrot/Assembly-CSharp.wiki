@@ -1,4 +1,4 @@
-# [HappinessInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/HappinessInfoViewPanel)
+# public class [HappinessInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/HappinessInfoViewPanel)
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields

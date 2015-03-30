@@ -1,4 +1,4 @@
-# [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo)
+# public class [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo)
 **Base Class**: [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)  
 
 ## Fields

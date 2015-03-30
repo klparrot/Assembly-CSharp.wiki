@@ -1,4 +1,4 @@
-# [WaterSimulation](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation)
+# public class [WaterSimulation](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation)
 **Base Class**: MonoBehaviour  
 
 ## Fields

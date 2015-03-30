@@ -1,12 +1,6 @@
-# [Delay](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo.Delay)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Delay](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo.Delay)
 
 ## Fields
-###### public int value__
-
 ###### public const [Delay](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo.Delay) GameWeeks = 0
 
 ###### public const [Delay](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo.Delay) RealSeconds = 1

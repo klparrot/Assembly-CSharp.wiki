@@ -1,4 +1,4 @@
-# [StatisticsManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticsManager)
+# public class [StatisticsManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticsManager)
 **Base Class**: SimulationManagerBase\<[StatisticsManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticsManager), [StatisticsProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticsProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 

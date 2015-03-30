@@ -1,4 +1,4 @@
-# [DemandWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/DemandWrapper)
+# public class [DemandWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/DemandWrapper)
 **Implements**: [IDemand](https://github.com/cities-skylines/ICities/wiki/ICities.IDemand)  
 
 ## Fields

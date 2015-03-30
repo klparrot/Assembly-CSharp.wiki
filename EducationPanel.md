@@ -1,4 +1,4 @@
-# [EducationPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/EducationPanel)
+# public sealed class [EducationPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/EducationPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Properties

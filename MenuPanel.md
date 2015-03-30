@@ -1,4 +1,4 @@
-# [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)
+# public abstract class [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Methods

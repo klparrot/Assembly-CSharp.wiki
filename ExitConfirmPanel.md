@@ -1,4 +1,4 @@
-# [ExitConfirmPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ExitConfirmPanel)
+# public class [ExitConfirmPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ExitConfirmPanel)
 **Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields

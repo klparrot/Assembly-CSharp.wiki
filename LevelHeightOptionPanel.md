@@ -1,4 +1,4 @@
-# [LevelHeightOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LevelHeightOptionPanel)
+# public class [LevelHeightOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LevelHeightOptionPanel)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

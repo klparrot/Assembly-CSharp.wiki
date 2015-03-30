@@ -1,4 +1,4 @@
-# [SystemMapMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SystemMapMetaData)
+# public class [SystemMapMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SystemMapMetaData)
 **Base Class**: [MetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/MetaData)  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo)
+# public class [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo)
 **Base Class**: ScriptableObject  
 
 ## Fields

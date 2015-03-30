@@ -1,4 +1,4 @@
-# [DefaultSettings](https://github.com/cities-skylines/Assembly-CSharp/wiki/DefaultSettings)
+# public static class [DefaultSettings](https://github.com/cities-skylines/Assembly-CSharp/wiki/DefaultSettings)
 
 ## Fields
 ###### public static float tiltShiftAmount

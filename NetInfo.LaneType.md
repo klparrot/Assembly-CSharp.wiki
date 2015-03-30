@@ -1,12 +1,6 @@
-# [LaneType](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.LaneType)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [LaneType](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.LaneType)
 
 ## Fields
-###### public byte value__
-
 ###### public const [LaneType](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.LaneType) None = 0
 
 ###### public const [LaneType](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.LaneType) Vehicle = 1

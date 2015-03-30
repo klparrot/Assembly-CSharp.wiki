@@ -1,4 +1,4 @@
-# [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)
+# class [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)
 
 ## Fields
 ###### protected [GuideInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo) m_guideInfo

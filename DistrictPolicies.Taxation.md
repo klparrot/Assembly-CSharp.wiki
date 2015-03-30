@@ -1,12 +1,6 @@
-# [Taxation](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Taxation)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Taxation](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Taxation)
 
 ## Fields
-###### public int value__
-
 ###### public const [Taxation](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Taxation) None = 0
 
 ###### public const [Taxation](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Taxation) TaxRaiseResLow = 1

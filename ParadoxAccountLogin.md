@@ -1,4 +1,4 @@
-# [ParadoxAccountLogin](https://github.com/cities-skylines/Assembly-CSharp/wiki/ParadoxAccountLogin)
+# public class [ParadoxAccountLogin](https://github.com/cities-skylines/Assembly-CSharp/wiki/ParadoxAccountLogin)
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields

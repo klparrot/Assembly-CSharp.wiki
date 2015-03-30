@@ -1,4 +1,4 @@
-# [CitizenAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenAI)
+# public class [CitizenAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenAI)
 **Base Class**: [PrefabAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabAI)  
 
 ## Fields

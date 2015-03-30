@@ -1,4 +1,4 @@
-# [MedicalCenterAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/MedicalCenterAI)
+# public class [MedicalCenterAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/MedicalCenterAI)
 **Base Class**: [HospitalAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HospitalAI)  
 
 ## Methods

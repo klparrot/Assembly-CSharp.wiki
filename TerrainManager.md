@@ -1,4 +1,4 @@
-# [TerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager)
+# public class [TerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager)
 **Base Class**: SimulationManagerBase\<[TerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager), [TerrainProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  

@@ -1,12 +1,6 @@
-# [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem)
 
 ## Fields
-###### public int value__
-
 ###### public const [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) None = 0
 
 ###### public const [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) Garbage = 1

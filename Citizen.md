@@ -1,4 +1,4 @@
-# [Citizen](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen)
+# public [Citizen](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen)
 **Base Class**: ValueType  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [TaxiwayAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/TaxiwayAI)
+# public class [TaxiwayAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/TaxiwayAI)
 **Base Class**: [PlayerNetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerNetAI)  
 
 ## Methods

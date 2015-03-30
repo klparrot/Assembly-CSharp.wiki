@@ -1,4 +1,4 @@
-# [CarAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CarAI)
+# public class [CarAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CarAI)
 **Base Class**: [VehicleAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleAI)  
 
 ## Methods

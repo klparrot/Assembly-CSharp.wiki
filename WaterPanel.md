@@ -1,4 +1,4 @@
-# [WaterPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterPanel)
+# public sealed class [WaterPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Fields

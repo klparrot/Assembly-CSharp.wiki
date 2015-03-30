@@ -1,4 +1,4 @@
-# [StatisticsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticsPanel)
+# public class [StatisticsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticsPanel)
 **Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields

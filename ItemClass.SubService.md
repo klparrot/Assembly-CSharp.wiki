@@ -1,12 +1,6 @@
-# [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService)
 
 ## Fields
-###### public int value__
-
 ###### public const [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) None = 0
 
 ###### public const [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) ResidentialLow = 1

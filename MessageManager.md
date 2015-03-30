@@ -1,4 +1,4 @@
-# [MessageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager)
+# public class [MessageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager)
 **Base Class**: SimulationManagerBase\<[MessageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager), [MessageController](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageController)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 

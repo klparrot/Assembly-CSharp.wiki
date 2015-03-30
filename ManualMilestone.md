@@ -1,4 +1,4 @@
-# [ManualMilestone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ManualMilestone)
+# public class [ManualMilestone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ManualMilestone)
 **Base Class**: [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo)  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [GarbagePanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GarbagePanel)
+# public sealed class [GarbagePanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GarbagePanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Properties

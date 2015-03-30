@@ -1,4 +1,4 @@
-# [GarbageInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GarbageInfoViewPanel)
+# public class [GarbageInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GarbageInfoViewPanel)
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields

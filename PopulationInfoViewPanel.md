@@ -1,4 +1,4 @@
-# [PopulationInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PopulationInfoViewPanel)
+# public class [PopulationInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PopulationInfoViewPanel)
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields

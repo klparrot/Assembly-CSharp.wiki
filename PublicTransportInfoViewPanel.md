@@ -1,4 +1,4 @@
-# [PublicTransportInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PublicTransportInfoViewPanel)
+# public class [PublicTransportInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PublicTransportInfoViewPanel)
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields

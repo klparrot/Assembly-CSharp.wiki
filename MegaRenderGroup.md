@@ -1,4 +1,4 @@
-# [MegaRenderGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup)
+# public class [MegaRenderGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup)
 
 ## Fields
 ###### public int m_x

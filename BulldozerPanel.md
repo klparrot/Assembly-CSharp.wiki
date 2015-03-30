@@ -1,4 +1,4 @@
-# [BulldozerPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/BulldozerPanel)
+# public sealed class [BulldozerPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/BulldozerPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [MultiAsyncTaskWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/MultiAsyncTaskWrapper)
+# public class [MultiAsyncTaskWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/MultiAsyncTaskWrapper)
 **Base Class**: [AsyncTaskBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTaskBase)  
 
 ## Fields

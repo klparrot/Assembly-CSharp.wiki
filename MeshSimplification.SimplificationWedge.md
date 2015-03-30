@@ -1,4 +1,4 @@
-# [SimplificationWedge](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationWedge)
+# class [SimplificationWedge](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationWedge)
 **Base Class**: [SimplificationCube](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationCube)  
 
 ## Fields

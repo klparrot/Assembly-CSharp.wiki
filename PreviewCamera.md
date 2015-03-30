@@ -1,4 +1,4 @@
-# [PreviewCamera](https://github.com/cities-skylines/Assembly-CSharp/wiki/PreviewCamera)
+# public class [PreviewCamera](https://github.com/cities-skylines/Assembly-CSharp/wiki/PreviewCamera)
 **Base Class**: MonoBehaviour  
 
 ## Fields

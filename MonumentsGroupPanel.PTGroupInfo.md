@@ -1,4 +1,4 @@
-# [PTGroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MonumentsGroupPanel.PTGroupInfo)
+# class [PTGroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MonumentsGroupPanel.PTGroupInfo)
 **Base Class**: [GroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupInfo)  
 
 ## Fields

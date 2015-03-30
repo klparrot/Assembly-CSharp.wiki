@@ -1,4 +1,4 @@
-# [NotificationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager)
+# public class [NotificationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager)
 **Base Class**: SimulationManagerBase\<[NotificationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager), [NotificationProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 

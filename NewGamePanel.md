@@ -1,4 +1,4 @@
-# [NewGamePanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/NewGamePanel)
+# public class [NewGamePanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/NewGamePanel)
 **Base Class**: LoadSavePanelBase\<[MapMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/MapMetaData)\>  
 
 ## Fields

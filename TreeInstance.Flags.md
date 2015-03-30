@@ -1,12 +1,6 @@
-# [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInstance.Flags)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInstance.Flags)
 
 ## Fields
-###### public int value__
-
 ###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInstance.Flags) None = 0
 
 ###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInstance.Flags) Created = 1

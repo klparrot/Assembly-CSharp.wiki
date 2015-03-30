@@ -1,4 +1,4 @@
-# [DecorationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationMesh)
+# public static class [DecorationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationMesh)
 
 ## Fields
 ###### public static Mesh m_mesh

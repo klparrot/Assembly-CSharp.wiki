@@ -1,4 +1,4 @@
-# [EditorChirpPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/EditorChirpPanel)
+# public class [EditorChirpPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/EditorChirpPanel)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

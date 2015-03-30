@@ -1,4 +1,4 @@
-# [TestBindEvent2](https://github.com/cities-skylines/Assembly-CSharp/wiki/TestBindEvent2)
+# public class [TestBindEvent2](https://github.com/cities-skylines/Assembly-CSharp/wiki/TestBindEvent2)
 **Base Class**: MonoBehaviour  
 
 ## Methods

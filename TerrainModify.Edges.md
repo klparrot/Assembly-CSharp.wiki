@@ -1,12 +1,6 @@
-# [Edges](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Edges)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Edges](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Edges)
 
 ## Fields
-###### public int value__
-
 ###### public const [Edges](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Edges) None = 0
 
 ###### public const [Edges](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Edges) AB = 1

@@ -1,4 +1,4 @@
-# [FireStationAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/FireStationAI)
+# public class [FireStationAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/FireStationAI)
 **Base Class**: [PlayerBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerBuildingAI)  
 
 ## Fields

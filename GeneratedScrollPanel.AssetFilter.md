@@ -1,12 +1,6 @@
-# [AssetFilter](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel.AssetFilter)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [AssetFilter](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel.AssetFilter)
 
 ## Fields
-###### public int value__
-
 ###### public const [AssetFilter](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel.AssetFilter) Net = 1
 
 ###### public const [AssetFilter](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel.AssetFilter) Building = 2

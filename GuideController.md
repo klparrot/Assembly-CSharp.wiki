@@ -1,4 +1,4 @@
-# [GuideController](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideController)
+# public class [GuideController](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideController)
 **Base Class**: MonoBehaviour  
 
 ## Fields

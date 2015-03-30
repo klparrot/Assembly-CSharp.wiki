@@ -1,4 +1,4 @@
-# [ChirperBehaviourContainer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ChirperBehaviourContainer)
+# public class [ChirperBehaviourContainer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ChirperBehaviourContainer)
 **Base Class**: MonoBehaviour  
 
 ## Fields

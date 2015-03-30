@@ -1,4 +1,4 @@
-# [PropManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropManager)
+# public class [PropManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropManager)
 **Base Class**: SimulationManagerBase\<[PropManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropManager), [PropProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  

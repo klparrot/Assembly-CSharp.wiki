@@ -1,4 +1,4 @@
-# [ColorCorrectionManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ColorCorrectionManager)
+# public class [ColorCorrectionManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ColorCorrectionManager)
 **Base Class**: SingletonResource\<[ColorCorrectionManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ColorCorrectionManager)\>  
 
 ## Fields

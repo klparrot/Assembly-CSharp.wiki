@@ -1,4 +1,4 @@
-# [UICurrencyWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UICurrencyWrapper)
+# public class [UICurrencyWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UICurrencyWrapper)
 **Base Class**: UIWrapper\<long\>  
 
 ## Constructors

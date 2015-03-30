@@ -1,4 +1,4 @@
-# [MilestonesWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestonesWrapper)
+# public class [MilestonesWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestonesWrapper)
 **Implements**: [IMilestones](https://github.com/cities-skylines/ICities/wiki/ICities.IMilestones)  
 
 ## Fields

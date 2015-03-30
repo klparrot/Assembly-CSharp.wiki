@@ -1,4 +1,4 @@
-# [PTGroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PublicTransportGroupPanel.PTGroupInfo)
+# class [PTGroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PublicTransportGroupPanel.PTGroupInfo)
 **Base Class**: [GroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupInfo)  
 
 ## Fields

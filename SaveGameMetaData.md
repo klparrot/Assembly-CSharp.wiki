@@ -1,4 +1,4 @@
-# [SaveGameMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SaveGameMetaData)
+# public class [SaveGameMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SaveGameMetaData)
 **Base Class**: [MetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/MetaData)  
 
 ## Fields

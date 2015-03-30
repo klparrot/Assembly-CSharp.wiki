@@ -1,4 +1,4 @@
-# [ParkAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ParkAI)
+# public class [ParkAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ParkAI)
 **Base Class**: [PlayerBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerBuildingAI)  
 
 ## Fields

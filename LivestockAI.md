@@ -1,4 +1,4 @@
-# [LivestockAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/LivestockAI)
+# public class [LivestockAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/LivestockAI)
 **Base Class**: [AnimalAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/AnimalAI)  
 
 ## Fields

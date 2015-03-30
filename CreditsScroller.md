@@ -1,4 +1,4 @@
-# [CreditsScroller](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller)
+# public class [CreditsScroller](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller)
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields

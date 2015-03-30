@@ -1,4 +1,4 @@
-# [LoadSaveStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadSaveStatus)
+# public class [LoadSaveStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadSaveStatus)
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node)
+# class [Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node)
 
 ## Fields
 ###### public Mesh m_mesh

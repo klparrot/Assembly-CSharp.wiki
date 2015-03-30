@@ -1,4 +1,4 @@
-# [InfoProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoProperties)
+# public class [InfoProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoProperties)
 **Base Class**: MonoBehaviour  
 
 ## Fields

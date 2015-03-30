@@ -1,4 +1,4 @@
-# [HospitalAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HospitalAI)
+# public class [HospitalAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HospitalAI)
 **Base Class**: [PlayerBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerBuildingAI)  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [PassengerCarAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PassengerCarAI)
+# public class [PassengerCarAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PassengerCarAI)
 **Base Class**: [CarAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CarAI)  
 
 ## Methods

@@ -1,12 +1,6 @@
-# [AgePhase](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgePhase)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [AgePhase](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgePhase)
 
 ## Fields
-###### public int value__
-
 ###### public const [AgePhase](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgePhase) Child = 0
 
 ###### public const [AgePhase](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgePhase) Teen0 = 1

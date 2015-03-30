@@ -1,4 +1,4 @@
-# [UndoTerrainOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/UndoTerrainOptionPanel)
+# public class [UndoTerrainOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/UndoTerrainOptionPanel)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

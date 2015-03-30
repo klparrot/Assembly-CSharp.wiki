@@ -1,4 +1,4 @@
-# [WaterInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterInfoViewPanel)
+# public class [WaterInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterInfoViewPanel)
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [AssetEditorSettingsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetEditorSettingsPanel)
+# public sealed class [AssetEditorSettingsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetEditorSettingsPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Properties

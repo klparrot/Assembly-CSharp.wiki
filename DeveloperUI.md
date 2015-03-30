@@ -1,4 +1,4 @@
-# [DeveloperUI](https://github.com/cities-skylines/Assembly-CSharp/wiki/DeveloperUI)
+# public class [DeveloperUI](https://github.com/cities-skylines/Assembly-CSharp/wiki/DeveloperUI)
 **Base Class**: MonoBehaviour  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [ChirperWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/ChirperWrapper)
+# public class [ChirperWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/ChirperWrapper)
 **Implements**: [IChirper](https://github.com/cities-skylines/ICities/wiki/ICities.IChirper)  
 
 ## Fields

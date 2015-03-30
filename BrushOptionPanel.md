@@ -1,4 +1,4 @@
-# [BrushOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/BrushOptionPanel)
+# public class [BrushOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/BrushOptionPanel)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

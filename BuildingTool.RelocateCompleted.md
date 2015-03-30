@@ -1,4 +1,4 @@
-# [RelocateCompleted](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingTool.RelocateCompleted)
+# sealed class [RelocateCompleted](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingTool.RelocateCompleted)
 **Base Class**: MulticastDelegate  
 **Implements**: ICloneable  
 **Implements**: ISerializable  

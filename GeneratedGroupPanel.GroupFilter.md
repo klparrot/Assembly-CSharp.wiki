@@ -1,12 +1,6 @@
-# [GroupFilter](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupFilter)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [GroupFilter](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupFilter)
 
 ## Fields
-###### public int value__
-
 ###### public const [GroupFilter](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupFilter) None = 0
 
 ###### public const [GroupFilter](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupFilter) Net = 1

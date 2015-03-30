@@ -1,4 +1,4 @@
-# [BeautificationPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/BeautificationPanel)
+# public sealed class [BeautificationPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/BeautificationPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Properties

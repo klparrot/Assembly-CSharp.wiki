@@ -1,4 +1,4 @@
-# [EnvironmentPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/EnvironmentPanel)
+# public sealed class [EnvironmentPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/EnvironmentPanel)
 **Base Class**: [GeneratedScrollPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel)  
 
 ## Fields

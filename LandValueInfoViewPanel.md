@@ -1,4 +1,4 @@
-# [LandValueInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LandValueInfoViewPanel)
+# public class [LandValueInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LandValueInfoViewPanel)
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [CargoShipAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CargoShipAI)
+# public class [CargoShipAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CargoShipAI)
 **Base Class**: [ShipAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ShipAI)  
 
 ## Fields

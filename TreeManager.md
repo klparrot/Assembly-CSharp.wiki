@@ -1,4 +1,4 @@
-# [TreeManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeManager)
+# public class [TreeManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeManager)
 **Base Class**: SimulationManagerBase\<[TreeManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeManager), [TreeProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  

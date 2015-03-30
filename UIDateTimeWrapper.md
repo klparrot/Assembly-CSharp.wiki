@@ -1,4 +1,4 @@
-# [UIDateTimeWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIDateTimeWrapper)
+# public class [UIDateTimeWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIDateTimeWrapper)
 **Base Class**: UIWrapper\<DateTime\>  
 
 ## Constructors

@@ -1,4 +1,4 @@
-# [TerrainWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainWrapper)
+# public class [TerrainWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainWrapper)
 **Implements**: [ITerrain](https://github.com/cities-skylines/ICities/wiki/ICities.ITerrain)  
 
 ## Fields

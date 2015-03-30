@@ -1,4 +1,4 @@
-# [NaturalResourcesInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourcesInfoViewPanel)
+# public class [NaturalResourcesInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourcesInfoViewPanel)
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields

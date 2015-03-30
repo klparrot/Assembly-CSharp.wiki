@@ -1,4 +1,4 @@
-# [KeyShortcuts](https://github.com/cities-skylines/Assembly-CSharp/wiki/KeyShortcuts)
+# public abstract class [KeyShortcuts](https://github.com/cities-skylines/Assembly-CSharp/wiki/KeyShortcuts)
 **Base Class**: [UIKeyShortcuts](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyShortcuts)  
 
 ## Methods

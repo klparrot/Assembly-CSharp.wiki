@@ -1,4 +1,4 @@
-# [OutsideConnectionsInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/OutsideConnectionsInfoViewPanel)
+# public class [OutsideConnectionsInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/OutsideConnectionsInfoViewPanel)
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields

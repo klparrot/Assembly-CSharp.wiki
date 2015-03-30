@@ -1,4 +1,4 @@
-# [GameAreaInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaInfoPanel)
+# public class [GameAreaInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaInfoPanel)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

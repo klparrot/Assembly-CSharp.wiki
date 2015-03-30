@@ -1,4 +1,4 @@
-# [DistrictOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictOptionPanel)
+# public class [DistrictOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictOptionPanel)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

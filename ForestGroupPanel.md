@@ -1,4 +1,4 @@
-# [ForestGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ForestGroupPanel)
+# public sealed class [ForestGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ForestGroupPanel)
 **Base Class**: [GeneratedGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel)  
 
 ## Methods

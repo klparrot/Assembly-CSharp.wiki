@@ -1,12 +1,6 @@
-# [LogChannel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LogChannel)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# public enum [LogChannel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LogChannel)
 
 ## Fields
-###### public int value__
-
 ###### public const [LogChannel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LogChannel) None = 0
 
 ###### public const [LogChannel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LogChannel) Core = 1

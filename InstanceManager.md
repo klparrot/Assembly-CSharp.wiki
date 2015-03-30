@@ -1,4 +1,4 @@
-# [InstanceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceManager)
+# public class [InstanceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceManager)
 **Base Class**: SimulationManagerBase\<[InstanceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceManager), [InstanceProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 

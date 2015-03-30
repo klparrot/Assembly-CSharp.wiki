@@ -1,4 +1,4 @@
-# [VehicleInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfoGen)
+# public class [VehicleInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfoGen)
 **Base Class**: ScriptableObject  
 
 ## Fields

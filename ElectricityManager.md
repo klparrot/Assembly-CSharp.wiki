@@ -1,4 +1,4 @@
-# [ElectricityManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager)
+# public class [ElectricityManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager)
 **Base Class**: SimulationManagerBase\<[ElectricityManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager), [ElectricityProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  

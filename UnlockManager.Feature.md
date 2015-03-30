@@ -1,12 +1,6 @@
-# [Feature](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager.Feature)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Feature](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager.Feature)
 
 ## Fields
-###### public int value__
-
 ###### public const [Feature](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager.Feature) Zoning = 0
 
 ###### public const [Feature](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager.Feature) Districts = 1

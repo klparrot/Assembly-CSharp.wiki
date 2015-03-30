@@ -1,4 +1,4 @@
-# [ShipTrailParticleEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/ShipTrailParticleEffect)
+# public class [ShipTrailParticleEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/ShipTrailParticleEffect)
 **Base Class**: [MovementParticleEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/MovementParticleEffect)  
 
 ## Methods

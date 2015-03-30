@@ -1,4 +1,4 @@
-# [CameraController](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController)
+# public class [CameraController](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController)
 **Base Class**: MonoBehaviour  
 
 ## Fields

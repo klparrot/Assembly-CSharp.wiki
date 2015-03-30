@@ -1,4 +1,4 @@
-# [PoliceStationAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PoliceStationAI)
+# public class [PoliceStationAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PoliceStationAI)
 **Base Class**: [PlayerBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerBuildingAI)  
 
 ## Fields

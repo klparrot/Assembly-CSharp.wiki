@@ -1,4 +1,4 @@
-# [VehicleCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleCollection)
+# public class [VehicleCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleCollection)
 **Base Class**: MonoBehaviour  
 
 ## Fields

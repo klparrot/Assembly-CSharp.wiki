@@ -1,4 +1,4 @@
-# [ZoomButton](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoomButton)
+# public class [ZoomButton](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoomButton)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Methods

@@ -1,4 +1,4 @@
-# [LevelUpWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/LevelUpWrapper)
+# public class [LevelUpWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/LevelUpWrapper)
 **Implements**: [ILevelUp](https://github.com/cities-skylines/ICities/wiki/ICities.ILevelUp)  
 
 ## Fields

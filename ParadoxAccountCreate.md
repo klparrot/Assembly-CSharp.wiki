@@ -1,4 +1,4 @@
-# [ParadoxAccountCreate](https://github.com/cities-skylines/Assembly-CSharp/wiki/ParadoxAccountCreate)
+# public class [ParadoxAccountCreate](https://github.com/cities-skylines/Assembly-CSharp/wiki/ParadoxAccountCreate)
 **Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields

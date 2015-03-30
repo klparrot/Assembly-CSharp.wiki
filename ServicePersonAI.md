@@ -1,4 +1,4 @@
-# [ServicePersonAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ServicePersonAI)
+# public class [ServicePersonAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ServicePersonAI)
 **Base Class**: [HumanAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HumanAI)  
 
 ## Methods

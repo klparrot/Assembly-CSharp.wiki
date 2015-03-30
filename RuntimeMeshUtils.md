@@ -1,4 +1,4 @@
-# [RuntimeMeshUtils](https://github.com/cities-skylines/Assembly-CSharp/wiki/RuntimeMeshUtils)
+# public static class [RuntimeMeshUtils](https://github.com/cities-skylines/Assembly-CSharp/wiki/RuntimeMeshUtils)
 
 ## Methods
 ###### public static void TransformMesh(Mesh source, Mesh dest, Matrix4x4 trans)

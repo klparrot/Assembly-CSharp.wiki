@@ -1,4 +1,4 @@
-# [TiltShiftEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/TiltShiftEffect)
+# public class [TiltShiftEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/TiltShiftEffect)
 **Base Class**: [PostProcessEffect](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PostProcessEffect)  
 
 ## Fields

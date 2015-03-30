@@ -1,4 +1,4 @@
-# [TreeInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInstance)
+# public [TreeInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInstance)
 **Base Class**: ValueType  
 
 ## Fields

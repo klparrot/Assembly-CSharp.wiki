@@ -1,4 +1,4 @@
-# [TransportTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportTool)
+# public class [TransportTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportTool)
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields

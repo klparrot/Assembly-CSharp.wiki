@@ -1,4 +1,4 @@
-# [MetroTrackAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/MetroTrackAI)
+# public class [MetroTrackAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/MetroTrackAI)
 **Base Class**: [PlayerNetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerNetAI)  
 
 ## Fields

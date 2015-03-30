@@ -1,4 +1,4 @@
-# [WindManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindManager)
+# public class [WindManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindManager)
 **Base Class**: SimulationManagerBase\<[WindManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindManager), [WindProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  

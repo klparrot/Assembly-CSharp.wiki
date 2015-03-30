@@ -1,4 +1,4 @@
-# [PoliceCarAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PoliceCarAI)
+# public class [PoliceCarAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PoliceCarAI)
 **Base Class**: [CarAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CarAI)  
 
 ## Fields

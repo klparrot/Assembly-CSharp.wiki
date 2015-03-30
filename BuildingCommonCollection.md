@@ -1,4 +1,4 @@
-# [BuildingCommonCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingCommonCollection)
+# public class [BuildingCommonCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingCommonCollection)
 **Base Class**: MonoBehaviour  
 
 ## Fields

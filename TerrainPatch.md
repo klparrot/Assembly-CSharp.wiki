@@ -1,4 +1,4 @@
-# [TerrainPatch](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainPatch)
+# public class [TerrainPatch](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainPatch)
 
 ## Fields
 ###### public Texture2D m_heightMap

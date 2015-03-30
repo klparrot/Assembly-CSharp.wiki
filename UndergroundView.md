@@ -1,4 +1,4 @@
-# [UndergroundView](https://github.com/cities-skylines/Assembly-CSharp/wiki/UndergroundView)
+# public class [UndergroundView](https://github.com/cities-skylines/Assembly-CSharp/wiki/UndergroundView)
 **Base Class**: MonoBehaviour  
 
 ## Fields

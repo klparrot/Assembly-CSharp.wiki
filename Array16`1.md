@@ -1,4 +1,4 @@
-# [Array16\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array16`1)
+# public class [Array16\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array16`1)
 
 ## Fields
 ###### public uint m_size

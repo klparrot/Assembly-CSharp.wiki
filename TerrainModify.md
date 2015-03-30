@@ -1,4 +1,4 @@
-# [TerrainModify](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify)
+# public static class [TerrainModify](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify)
 
 ## Methods
 ###### public static void UpdateArea(float minX, float minZ, float maxX, float maxZ, bool heights, bool surface, bool zones)

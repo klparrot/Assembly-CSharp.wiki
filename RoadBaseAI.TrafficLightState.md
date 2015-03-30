@@ -1,12 +1,6 @@
-# [TrafficLightState](https://github.com/cities-skylines/Assembly-CSharp/wiki/RoadBaseAI.TrafficLightState)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [TrafficLightState](https://github.com/cities-skylines/Assembly-CSharp/wiki/RoadBaseAI.TrafficLightState)
 
 ## Fields
-###### public int value__
-
 ###### public const [TrafficLightState](https://github.com/cities-skylines/Assembly-CSharp/wiki/RoadBaseAI.TrafficLightState) Green = 0
 
 ###### public const [TrafficLightState](https://github.com/cities-skylines/Assembly-CSharp/wiki/RoadBaseAI.TrafficLightState) RedToGreen = 1

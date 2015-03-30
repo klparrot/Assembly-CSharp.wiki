@@ -1,4 +1,4 @@
-# [WorkshopAdPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WorkshopAdPanel)
+# public class [WorkshopAdPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WorkshopAdPanel)
 **Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields

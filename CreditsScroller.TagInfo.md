@@ -1,4 +1,4 @@
-# [TagInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagInfo)
+# class [TagInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagInfo)
 
 ## Fields
 ###### public string tagName

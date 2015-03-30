@@ -1,4 +1,4 @@
-# [HearseDriverAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HearseDriverAI)
+# public class [HearseDriverAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HearseDriverAI)
 **Base Class**: [ServicePersonAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ServicePersonAI)  
 
 ## Fields

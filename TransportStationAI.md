@@ -1,4 +1,4 @@
-# [TransportStationAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportStationAI)
+# public class [TransportStationAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportStationAI)
 **Base Class**: [DepotAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/DepotAI)  
 
 ## Fields

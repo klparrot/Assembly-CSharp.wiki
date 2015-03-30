@@ -1,4 +1,4 @@
-# [PowerPoleAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PowerPoleAI)
+# public class [PowerPoleAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PowerPoleAI)
 **Base Class**: [BuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI)  
 
 ## Fields

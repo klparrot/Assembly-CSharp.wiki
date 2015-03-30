@@ -1,4 +1,4 @@
-# [VehicleWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleWorldInfoPanel)
+# public abstract class [VehicleWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleWorldInfoPanel)
 **Base Class**: [WorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WorldInfoPanel)  
 
 ## Fields

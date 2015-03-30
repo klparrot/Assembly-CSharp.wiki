@@ -1,12 +1,6 @@
-# [ProductType](https://github.com/cities-skylines/Assembly-CSharp/wiki/IndustrialBuildingAI.ProductType)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [ProductType](https://github.com/cities-skylines/Assembly-CSharp/wiki/IndustrialBuildingAI.ProductType)
 
 ## Fields
-###### public int value__
-
 ###### public const [ProductType](https://github.com/cities-skylines/Assembly-CSharp/wiki/IndustrialBuildingAI.ProductType) None = -1
 
 ###### public const [ProductType](https://github.com/cities-skylines/Assembly-CSharp/wiki/IndustrialBuildingAI.ProductType) Goods = 0

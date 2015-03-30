@@ -1,4 +1,4 @@
-# [AnimalWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/AnimalWorldInfoPanel)
+# public sealed class [AnimalWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/AnimalWorldInfoPanel)
 **Base Class**: [LivingCreatureWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LivingCreatureWorldInfoPanel)  
 
 ## Fields

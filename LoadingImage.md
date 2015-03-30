@@ -1,4 +1,4 @@
-# [LoadingImage](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingImage)
+# public class [LoadingImage](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingImage)
 **Base Class**: MonoBehaviour  
 
 ## Fields

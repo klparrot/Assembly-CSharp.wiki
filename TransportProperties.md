@@ -1,4 +1,4 @@
-# [TransportProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportProperties)
+# public class [TransportProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportProperties)
 **Base Class**: MonoBehaviour  
 
 ## Fields

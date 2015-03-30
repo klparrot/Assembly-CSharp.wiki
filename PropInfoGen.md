@@ -1,4 +1,4 @@
-# [PropInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfoGen)
+# public class [PropInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfoGen)
 **Base Class**: ScriptableObject  
 
 ## Fields

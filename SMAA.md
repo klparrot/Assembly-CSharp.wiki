@@ -1,4 +1,4 @@
-# [SMAA](https://github.com/cities-skylines/Assembly-CSharp/wiki/SMAA)
+# public class [SMAA](https://github.com/cities-skylines/Assembly-CSharp/wiki/SMAA)
 **Base Class**: MonoBehaviour  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [TerrainTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool)
+# public class [TerrainTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool)
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields

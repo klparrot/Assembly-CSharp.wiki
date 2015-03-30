@@ -1,4 +1,4 @@
-# [DesaturationControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/DesaturationControl)
+# public class [DesaturationControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/DesaturationControl)
 **Base Class**: MonoBehaviour  
 
 ## Fields

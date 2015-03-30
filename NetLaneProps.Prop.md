@@ -1,4 +1,4 @@
-# [Prop](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetLaneProps.Prop)
+# class [Prop](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetLaneProps.Prop)
 
 ## Fields
 ###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetLane.Flags) m_flagsRequired

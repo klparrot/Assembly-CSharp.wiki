@@ -1,4 +1,4 @@
-# [BuildConfig](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildConfig)
+# public class [BuildConfig](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildConfig)
 
 ## Fields
 ###### public const uint APPLICATION_VERSION = 1000601

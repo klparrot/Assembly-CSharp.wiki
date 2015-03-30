@@ -1,4 +1,4 @@
-# [MeshSimplification](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification)
+# public class [MeshSimplification](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification)
 **Base Class**: Object  
 
 ## Methods

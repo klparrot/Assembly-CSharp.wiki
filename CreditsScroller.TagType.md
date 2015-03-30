@@ -1,12 +1,6 @@
-# [TagType](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagType)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [TagType](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagType)
 
 ## Fields
-###### public int value__
-
 ###### public const [TagType](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagType) Text = 0
 
 ###### public const [TagType](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagType) Image = 1

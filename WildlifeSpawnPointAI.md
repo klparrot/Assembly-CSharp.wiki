@@ -1,4 +1,4 @@
-# [WildlifeSpawnPointAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/WildlifeSpawnPointAI)
+# public class [WildlifeSpawnPointAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/WildlifeSpawnPointAI)
 **Base Class**: [BuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI)  
 
 ## Fields

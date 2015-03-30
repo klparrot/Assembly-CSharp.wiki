@@ -1,4 +1,4 @@
-# [TouristAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/TouristAI)
+# public class [TouristAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/TouristAI)
 **Base Class**: [HumanAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HumanAI)  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [RenderInstanceData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderInstanceData)
+# public [RenderInstanceData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderInstanceData)
 **Base Class**: ValueType  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [IndustrialBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/IndustrialBuildingAI)
+# public class [IndustrialBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/IndustrialBuildingAI)
 **Base Class**: [PrivateBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrivateBuildingAI)  
 
 ## Methods

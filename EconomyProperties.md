@@ -1,4 +1,4 @@
-# [EconomyProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyProperties)
+# public class [EconomyProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyProperties)
 **Base Class**: MonoBehaviour  
 
 ## Fields

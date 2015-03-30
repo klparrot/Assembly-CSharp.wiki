@@ -1,4 +1,4 @@
-# [GenericGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericGuide)
+# public class [GenericGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericGuide)
 **Base Class**: [GuideTriggerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase)  
 **Implements**: [IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)  
 

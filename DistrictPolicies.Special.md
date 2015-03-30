@@ -1,12 +1,6 @@
-# [Special](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Special)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Special](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Special)
 
 ## Fields
-###### public int value__
-
 ###### public const [Special](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Special) None = 0
 
 ###### public const [Special](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Special) NoHomo = 1

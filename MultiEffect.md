@@ -1,4 +1,4 @@
-# [MultiEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/MultiEffect)
+# public class [MultiEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/MultiEffect)
 **Base Class**: [EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo)  
 
 ## Fields

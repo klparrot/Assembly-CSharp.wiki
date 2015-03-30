@@ -1,4 +1,4 @@
-# [DistrictTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictTool)
+# public class [DistrictTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictTool)
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields

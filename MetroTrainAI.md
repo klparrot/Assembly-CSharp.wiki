@@ -1,4 +1,4 @@
-# [MetroTrainAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/MetroTrainAI)
+# public class [MetroTrainAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/MetroTrainAI)
 **Base Class**: [PassengerTrainAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PassengerTrainAI)  
 
 ## Methods

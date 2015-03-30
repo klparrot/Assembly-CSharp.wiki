@@ -1,4 +1,4 @@
-# [PropInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInstance)
+# public [PropInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInstance)
 **Base Class**: ValueType  
 
 ## Fields

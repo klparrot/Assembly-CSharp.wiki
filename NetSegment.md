@@ -1,4 +1,4 @@
-# [NetSegment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment)
+# public [NetSegment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment)
 **Base Class**: ValueType  
 
 ## Fields

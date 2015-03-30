@@ -1,4 +1,4 @@
-# [NetNodeTutorialTag](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNodeTutorialTag)
+# public class [NetNodeTutorialTag](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNodeTutorialTag)
 **Implements**: [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag)  
 
 ## Fields

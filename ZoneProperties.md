@@ -1,4 +1,4 @@
-# [ZoneProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneProperties)
+# public class [ZoneProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneProperties)
 **Base Class**: MonoBehaviour  
 
 ## Fields

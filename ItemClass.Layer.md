@@ -1,12 +1,6 @@
-# [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer)
 
 ## Fields
-###### public int value__
-
 ###### public const [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) None = 0
 
 ###### public const [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) Default = 1

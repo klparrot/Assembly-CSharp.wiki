@@ -1,4 +1,4 @@
-# [GenericTutorialTag](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericTutorialTag)
+# public class [GenericTutorialTag](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericTutorialTag)
 **Implements**: [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag)  
 
 ## Properties

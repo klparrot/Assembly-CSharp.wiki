@@ -1,4 +1,4 @@
-# [MapEditorMainToolbar](https://github.com/cities-skylines/Assembly-CSharp/wiki/MapEditorMainToolbar)
+# public class [MapEditorMainToolbar](https://github.com/cities-skylines/Assembly-CSharp/wiki/MapEditorMainToolbar)
 **Base Class**: [MainToolbar](https://github.com/cities-skylines/Assembly-CSharp/wiki/MainToolbar)  
 
 ## Fields

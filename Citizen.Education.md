@@ -1,12 +1,6 @@
-# [Education](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Education)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Education](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Education)
 
 ## Fields
-###### public int value__
-
 ###### public const [Education](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Education) Uneducated = 0
 
 ###### public const [Education](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Education) OneSchool = 1

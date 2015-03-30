@@ -1,4 +1,4 @@
-# [RoadBridgeAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/RoadBridgeAI)
+# public class [RoadBridgeAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/RoadBridgeAI)
 **Base Class**: [RoadBaseAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/RoadBaseAI)  
 
 ## Fields

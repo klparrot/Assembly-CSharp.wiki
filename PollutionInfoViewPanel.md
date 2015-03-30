@@ -1,4 +1,4 @@
-# [PollutionInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PollutionInfoViewPanel)
+# public class [PollutionInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PollutionInfoViewPanel)
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [AmbulanceAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/AmbulanceAI)
+# public class [AmbulanceAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/AmbulanceAI)
 **Base Class**: [CarAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CarAI)  
 
 ## Fields

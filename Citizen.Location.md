@@ -1,12 +1,6 @@
-# [Location](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Location)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Location](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Location)
 
 ## Fields
-###### public int value__
-
 ###### public const [Location](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Location) Home = 0
 
 ###### public const [Location](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Location) Work = 1

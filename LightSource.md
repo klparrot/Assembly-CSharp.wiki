@@ -1,4 +1,4 @@
-# [LightSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightSource)
+# public class [LightSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightSource)
 **Base Class**: MonoBehaviour  
 
 ## Fields

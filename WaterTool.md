@@ -1,4 +1,4 @@
-# [WaterTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterTool)
+# public class [WaterTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterTool)
 **Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields

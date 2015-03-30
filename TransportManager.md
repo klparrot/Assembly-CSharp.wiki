@@ -1,4 +1,4 @@
-# [TransportManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportManager)
+# public class [TransportManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportManager)
 **Base Class**: SimulationManagerBase\<[TransportManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportManager), [TransportProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  

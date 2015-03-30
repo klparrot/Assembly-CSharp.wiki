@@ -1,4 +1,4 @@
-# [BuildingDecoration](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingDecoration)
+# public static class [BuildingDecoration](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingDecoration)
 
 ## Methods
 ###### public static void LoadDecorations([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) source)

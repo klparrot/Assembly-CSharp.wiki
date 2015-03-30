@@ -1,4 +1,4 @@
-# [Segment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment)
+# class [Segment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment)
 
 ## Fields
 ###### public Mesh m_mesh

@@ -1,4 +1,4 @@
-# [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo)
+# public class [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo)
 **Base Class**: [BuildingInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoBase)  
 
 ## Fields

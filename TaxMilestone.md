@@ -1,4 +1,4 @@
-# [TaxMilestone](https://github.com/cities-skylines/Assembly-CSharp/wiki/TaxMilestone)
+# public class [TaxMilestone](https://github.com/cities-skylines/Assembly-CSharp/wiki/TaxMilestone)
 **Base Class**: [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo)  
 
 ## Fields

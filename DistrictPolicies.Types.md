@@ -1,12 +1,6 @@
-# [Types](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Types)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Types](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Types)
 
 ## Fields
-###### public int value__
-
 ###### public const [Types](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Types) Industry = 0
 
 ###### public const [Types](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Types) Services = 1

@@ -1,12 +1,6 @@
-# [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingProfiler.Type)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingProfiler.Type)
 
 ## Fields
-###### public int value__
-
 ###### public const [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingProfiler.Type) BeginLoading = 0
 
 ###### public const [Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingProfiler.Type) PauseLoading = 1

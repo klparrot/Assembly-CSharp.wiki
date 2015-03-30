@@ -1,4 +1,4 @@
-# [PackageHelper](https://github.com/cities-skylines/Assembly-CSharp/wiki/PackageHelper)
+# public static class [PackageHelper](https://github.com/cities-skylines/Assembly-CSharp/wiki/PackageHelper)
 
 ## Methods
 ###### public static bool CustomSerialize([Package](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package) p, object o, [PackageWriter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.PackageWriter) w)

@@ -1,12 +1,6 @@
-# [Health](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Health)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Health](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Health)
 
 ## Fields
-###### public int value__
-
 ###### public const [Health](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Health) VerySick = 0
 
 ###### public const [Health](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Health) Sick = 1

@@ -1,4 +1,4 @@
-# [AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer)
+# class [AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer)
 
 ## Fields
 ###### public AudioSource m_source

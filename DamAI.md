@@ -1,4 +1,4 @@
-# [DamAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/DamAI)
+# public class [DamAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/DamAI)
 **Base Class**: [RoadBaseAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/RoadBaseAI)  
 
 ## Fields

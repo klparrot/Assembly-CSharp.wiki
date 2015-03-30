@@ -1,4 +1,4 @@
-# [ToolController](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolController)
+# public class [ToolController](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolController)
 **Base Class**: MonoBehaviour  
 
 ## Fields

@@ -1,4 +1,4 @@
-# [EdenProjectAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/EdenProjectAI)
+# public class [EdenProjectAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/EdenProjectAI)
 **Base Class**: [ParkAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ParkAI)  
 
 ## Fields

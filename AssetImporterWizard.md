@@ -1,4 +1,4 @@
-# [AssetImporterWizard](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetImporterWizard)
+# public class [AssetImporterWizard](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetImporterWizard)
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

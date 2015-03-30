@@ -1,4 +1,4 @@
-# [UIHappinessWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIHappinessWrapper)
+# public class [UIHappinessWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIHappinessWrapper)
 **Base Class**: UIWrapper\<byte\>  
 
 ## Constructors

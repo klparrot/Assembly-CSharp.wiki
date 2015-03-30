@@ -1,12 +1,6 @@
-# [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service)
 
 ## Fields
-###### public int value__
-
 ###### public const [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) None = 0
 
 ###### public const [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) Residential = 1

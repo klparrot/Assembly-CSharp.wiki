@@ -1,4 +1,4 @@
-# [FixedMath](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedMath)
+# public class [FixedMath](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedMath)
 
 ## Fields
 ###### private static long[] sinTable

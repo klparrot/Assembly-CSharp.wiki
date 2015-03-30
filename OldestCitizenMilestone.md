@@ -1,4 +1,4 @@
-# [OldestCitizenMilestone](https://github.com/cities-skylines/Assembly-CSharp/wiki/OldestCitizenMilestone)
+# public class [OldestCitizenMilestone](https://github.com/cities-skylines/Assembly-CSharp/wiki/OldestCitizenMilestone)
 **Base Class**: [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo)  
 
 ## Fields

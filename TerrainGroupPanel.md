@@ -1,4 +1,4 @@
-# [TerrainGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainGroupPanel)
+# public sealed class [TerrainGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainGroupPanel)
 **Base Class**: [GeneratedGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel)  
 
 ## Methods

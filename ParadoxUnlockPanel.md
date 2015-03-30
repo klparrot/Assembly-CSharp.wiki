@@ -1,4 +1,4 @@
-# [ParadoxUnlockPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ParadoxUnlockPanel)
+# public class [ParadoxUnlockPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ParadoxUnlockPanel)
 **Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields

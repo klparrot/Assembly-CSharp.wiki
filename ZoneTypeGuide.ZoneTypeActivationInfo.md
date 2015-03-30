@@ -1,4 +1,4 @@
-# [ZoneTypeActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTypeGuide.ZoneTypeActivationInfo)
+# class [ZoneTypeActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTypeGuide.ZoneTypeActivationInfo)
 **Base Class**: [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
 
 ## Fields

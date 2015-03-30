@@ -1,4 +1,4 @@
-# [HealthInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/HealthInfoViewPanel)
+# public class [HealthInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/HealthInfoViewPanel)
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields

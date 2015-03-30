@@ -1,12 +1,6 @@
-# [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability)
 
 ## Fields
-###### public int value__
-
 ###### public const [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) None = 0
 
 ###### public const [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) Game = 1

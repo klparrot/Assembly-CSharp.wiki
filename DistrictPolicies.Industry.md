@@ -1,12 +1,6 @@
-# [Industry](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Industry)
-**Base Class**: Enum  
-**Implements**: IComparable  
-**Implements**: IFormattable  
-**Implements**: IConvertible  
+# enum [Industry](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Industry)
 
 ## Fields
-###### public int value__
-
 ###### public const [Industry](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Industry) None = 0
 
 ###### public const [Industry](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Industry) Forest = 1

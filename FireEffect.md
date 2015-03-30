@@ -1,4 +1,4 @@
-# [FireEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/FireEffect)
+# public class [FireEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/FireEffect)
 **Base Class**: [EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo)  
 
 ## Fields

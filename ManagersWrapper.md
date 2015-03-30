@@ -1,4 +1,4 @@
-# [ManagersWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/ManagersWrapper)
+# public class [ManagersWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/ManagersWrapper)
 **Implements**: [IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers)  
 
 ## Properties

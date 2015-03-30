@@ -1,4 +1,4 @@
-# [HumanWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/HumanWorldInfoPanel)
+# public abstract class [HumanWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/HumanWorldInfoPanel)
 **Base Class**: [LivingCreatureWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LivingCreatureWorldInfoPanel)  
 
 ## Fields

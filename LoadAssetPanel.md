@@ -1,4 +1,4 @@
-# [LoadAssetPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadAssetPanel)
+# public class [LoadAssetPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadAssetPanel)
 **Base Class**: LoadSavePanelBase\<[CustomAssetMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/CustomAssetMetaData)\>  
 
 ## Fields

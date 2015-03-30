@@ -1,4 +1,4 @@
-# [LevelsInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LevelsInfoViewPanel)
+# public class [LevelsInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LevelsInfoViewPanel)
 **Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields

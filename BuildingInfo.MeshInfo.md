@@ -1,4 +1,4 @@
-# [MeshInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.MeshInfo)
+# class [MeshInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.MeshInfo)
 
 ## Fields
 ###### public [BuildingInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoBase) m_subInfo

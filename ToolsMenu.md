@@ -1,4 +1,4 @@
-# [ToolsMenu](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsMenu)
+# public class [ToolsMenu](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsMenu)
 **Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields

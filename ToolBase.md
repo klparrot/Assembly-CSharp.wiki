@@ -1,4 +1,4 @@
-# [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)
+# public class [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)
 **Base Class**: MonoBehaviour  
 
 ## Fields

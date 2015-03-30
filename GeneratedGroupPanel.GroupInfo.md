@@ -1,4 +1,4 @@
-# [GroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupInfo)
+# class [GroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupInfo)
 
 ## Fields
 ###### private string m_Name

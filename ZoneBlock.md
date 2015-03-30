@@ -1,4 +1,4 @@
-# [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock)
+# public [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock)
 **Base Class**: ValueType  
 
 ## Fields
