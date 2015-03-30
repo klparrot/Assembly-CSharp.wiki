@@ -12,11 +12,11 @@
 
 ###### public Shader m_waterTransparentShader
 
-###### public DecorationInfo[] m_grassDecorations
+###### public [DecorationInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationInfo) m_grassDecorations
 
-###### public DecorationInfo[] m_fertileDecorations
+###### public [DecorationInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationInfo) m_fertileDecorations
 
-###### public DecorationInfo[] m_cliffDecorations
+###### public [DecorationInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationInfo) m_cliffDecorations
 
 ###### public Texture2D m_grassDiffuse
 

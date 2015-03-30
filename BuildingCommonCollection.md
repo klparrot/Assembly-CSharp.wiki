@@ -6,7 +6,7 @@
 
 ###### public [BuildingInfoSub](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoSub) m_construction
 
-###### public BuildingInfoSub[] m_subInfos
+###### public [BuildingInfoSub[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoSub) m_subInfos
 
 ## Methods
 ###### private void Awake()

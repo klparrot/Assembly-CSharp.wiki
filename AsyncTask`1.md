@@ -1,4 +1,4 @@
-# public class [AsyncTask\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTask`1)
+# public class [AsyncTask](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTask`1)\<T\>
 **Base Class**: [AsyncTaskBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTaskBase)  
 
 ## Fields

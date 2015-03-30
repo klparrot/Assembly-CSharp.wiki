@@ -2,7 +2,7 @@
 **Base Class**: LoadSavePanelBase\<[SaveGameMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SaveGameMetaData)\>  
 
 ## Fields
-###### public UIComponent[] m_TabFocusList
+###### public [UIComponent[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_TabFocusList
 
 ###### private [UIListBox](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIListBox) m_FileList
 

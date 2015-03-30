@@ -1,4 +1,4 @@
-# public class [FastList\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)
+# public class [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<T\>
 
 ## Fields
 ###### public T[] m_buffer

@@ -2,7 +2,7 @@
 **Base Class**: [EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo)  
 
 ## Fields
-###### public SubEffect[] m_effects
+###### public [SubEffect[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MultiEffect.SubEffect) m_effects
 
 ###### public float m_duration
 

@@ -21,7 +21,7 @@
 
 ###### private long[] m_totalIncome
 
-###### private Loan[] m_loans
+###### private [Loan[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager.Loan) m_loans
 
 ###### private long m_cashAmount
 
@@ -61,7 +61,7 @@
 ## Methods
 ###### public string GetBankName(int index)
 
-###### public bool GetLoanInfo(int index, out LoanInfo[] infos)
+###### public bool GetLoanInfo(int index, out [LoanInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager.LoanInfo) infos)
 
 ###### protected void Awake()
 

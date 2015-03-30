@@ -12,9 +12,9 @@
 
 ###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_upgradeCursor
 
-###### private ControlPoint[] m_controlPoints
+###### private [ControlPoint[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) m_controlPoints
 
-###### private ControlPoint[] m_cachedControlPoints
+###### private [ControlPoint[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) m_cachedControlPoints
 
 ###### private int m_controlPointCount
 

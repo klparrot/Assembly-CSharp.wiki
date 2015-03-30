@@ -38,7 +38,7 @@
 
 ###### public uint m_lastBuildIndex
 
-###### public ZoneTypeGuide[] m_zoneNotUsed
+###### public [ZoneTypeGuide[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTypeGuide) m_zoneNotUsed
 
 ###### public [ZoneTypeGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTypeGuide) m_zoneDemandResidential
 

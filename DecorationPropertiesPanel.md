@@ -18,7 +18,7 @@
 
 ###### private static string kColorPropertyTemplate
 
-###### private static MatInfo[] matProps
+###### private static [MatInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationPropertiesPanel.MatInfo) matProps
 
 ## Constructors
 ###### static DecorationPropertiesPanel()

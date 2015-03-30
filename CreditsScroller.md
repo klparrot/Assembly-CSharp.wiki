@@ -34,7 +34,7 @@
 
 ###### public [TagInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagInfo) m_DefaultTag
 
-###### public TagInfo[] m_Tags
+###### public [TagInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagInfo) m_Tags
 
 ###### private float m_CurrentYPosition
 

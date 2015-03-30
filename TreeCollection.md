@@ -2,7 +2,7 @@
 **Base Class**: MonoBehaviour  
 
 ## Fields
-###### public TreeInfo[] m_prefabs
+###### public [TreeInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) m_prefabs
 
 ###### public string[] m_replacedNames
 
@@ -11,5 +11,5 @@
 
 ###### private void OnDestroy()
 
-###### private static IEnumerator InitializePrefabs(string name, TreeInfo[] prefabs, string[] replaces)
+###### private static IEnumerator InitializePrefabs(string name, [TreeInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) prefabs, string[] replaces)
 

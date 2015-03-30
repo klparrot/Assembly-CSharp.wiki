@@ -15,9 +15,9 @@
 
 ###### public [ItemComparer](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager.ItemComparer) m_itemComparer
 
-###### public GroupData[] m_groupData
+###### public [GroupData[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager.GroupData) m_groupData
 
-###### private GroupData[] m_groupData2
+###### private [GroupData[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager.GroupData) m_groupData2
 
 ###### private byte[] m_groupDataCount
 
@@ -53,9 +53,9 @@
 
 ###### protected void EndOverlayImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### private static void SortItems(BufferedItem[] buffer, int first, int last)
+###### private static void SortItems([BufferedItem[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager.BufferedItem) buffer, int first, int last)
 
-###### private static int SortItemsPartition(BufferedItem[] buffer, int first, int last)
+###### private static int SortItemsPartition([BufferedItem[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager.BufferedItem) buffer, int first, int last)
 
 ###### private void GenerateNotificationMesh()
 

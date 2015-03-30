@@ -52,31 +52,31 @@
 
 ###### private [UICurrencyWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UICurrencyWrapper) m_ExpensesPoliciesTotal
 
-###### private IncomeExpensesPoll[] basicExpensesPolls
+###### private [IncomeExpensesPoll[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll) basicExpensesPolls
 
-###### private IncomeExpensesPoll[] basicIncomePolls
+###### private [IncomeExpensesPoll[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll) basicIncomePolls
 
-###### private IncomeExpensesPoll[] residentialDetailIncomePolls
+###### private [IncomeExpensesPoll[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll) residentialDetailIncomePolls
 
-###### private IncomeExpensesPoll[] residentialLowDetailIncomePolls
+###### private [IncomeExpensesPoll[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll) residentialLowDetailIncomePolls
 
-###### private IncomeExpensesPoll[] residentialHighDetailIncomePolls
+###### private [IncomeExpensesPoll[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll) residentialHighDetailIncomePolls
 
-###### private IncomeExpensesPoll[] publicTransportDetailIncomePolls
+###### private [IncomeExpensesPoll[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll) publicTransportDetailIncomePolls
 
-###### private IncomeExpensesPoll[] publicTransportDetailExpensesPolls
+###### private [IncomeExpensesPoll[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll) publicTransportDetailExpensesPolls
 
-###### private IncomeExpensesPoll[] commercialDetailIncomePolls
+###### private [IncomeExpensesPoll[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll) commercialDetailIncomePolls
 
-###### private IncomeExpensesPoll[] commercialLowDetailIncomePolls
+###### private [IncomeExpensesPoll[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll) commercialLowDetailIncomePolls
 
-###### private IncomeExpensesPoll[] commercialHighDetailIncomePolls
+###### private [IncomeExpensesPoll[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll) commercialHighDetailIncomePolls
 
-###### private IncomeExpensesPoll[] industrialDetailIncomePolls
+###### private [IncomeExpensesPoll[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll) industrialDetailIncomePolls
 
-###### private IncomeExpensesPoll[] officeDetailIncomePolls
+###### private [IncomeExpensesPoll[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll) officeDetailIncomePolls
 
-###### private IncomeExpensesPoll[] budgetExpensesPolls
+###### private [IncomeExpensesPoll[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyPanel.IncomeExpensesPoll) budgetExpensesPolls
 
 ###### private static int sDefaultBudget
 

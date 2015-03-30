@@ -5,7 +5,7 @@
 
 ###### private [AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer) m_players
 
-###### private PlayerData[] m_playerData
+###### private [PlayerData[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup.PlayerData) m_playerData
 
 ###### private int m_maxActiveCount
 

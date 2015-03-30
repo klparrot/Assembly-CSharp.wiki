@@ -2,7 +2,7 @@
 **Base Class**: ScriptableObject  
 
 ## Fields
-###### public Environment[] m_environments
+###### public [Environment[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityNameGroups.Environment) m_environments
 
 ## Methods
 ###### public [Environment](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityNameGroups.Environment) FindGroup(string name)

@@ -1,4 +1,4 @@
-# public abstract class [LoadSavePanelBase\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadSavePanelBase`1)
+# public abstract class [LoadSavePanelBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadSavePanelBase`1)\<T\>
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields

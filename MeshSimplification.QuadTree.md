@@ -1,7 +1,7 @@
 # class [QuadTree](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.QuadTree)
 
 ## Fields
-###### private QuadTree[] children
+###### private [QuadTree[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.QuadTree) children
 
 ###### public Vector2 min
 

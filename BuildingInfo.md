@@ -36,13 +36,13 @@
 
 ###### public Vector2[] m_pavementAreas
 
-###### public Surface[] m_cellSurfaces
+###### public [Surface[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) m_cellSurfaces
 
-###### public Prop[] m_props
+###### public [Prop[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.Prop) m_props
 
-###### public MeshInfo[] m_subMeshes
+###### public [MeshInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.MeshInfo) m_subMeshes
 
-###### public PathInfo[] m_paths
+###### public [PathInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.PathInfo) m_paths
 
 ###### public [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) m_customLoopSound
 
@@ -68,11 +68,11 @@
 
 ###### public int m_treeLayers
 
-###### public Prop[] m_enterDoors
+###### public [Prop[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.Prop) m_enterDoors
 
-###### public Prop[] m_exitDoors
+###### public [Prop[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.Prop) m_exitDoors
 
-###### public Prop[] m_specialPlaces
+###### public [Prop[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.Prop) m_specialPlaces
 
 ###### public float m_maxPropDistance
 

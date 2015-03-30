@@ -11,7 +11,7 @@
 
 ###### public object m_bufferLock
 
-###### private PathFind[] m_pathfinds
+###### private [PathFind[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathFind) m_pathfinds
 
 ###### private bool m_terminated
 

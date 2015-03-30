@@ -2,9 +2,9 @@
 **Base Class**: SingletonResource\<[ColorCorrectionManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ColorCorrectionManager)\>  
 
 ## Fields
-###### public Texture3DWrapper[] m_BuiltinLUTs
+###### public [Texture3DWrapper[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Texture3DWrapper) m_BuiltinLUTs
 
-###### private FileSystemReporter[] m_FileSystemReporter
+###### private [FileSystemReporter[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.FileSystemReporter) m_FileSystemReporter
 
 ###### private List\<[Package](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package)\> m_TransientPackages
 

@@ -2,7 +2,7 @@
 **Base Class**: MonoBehaviour  
 
 ## Fields
-###### public TransportInfo[] m_prefabs
+###### public [TransportInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) m_prefabs
 
 ###### public string[] m_replacedNames
 
@@ -11,5 +11,5 @@
 
 ###### private void OnDestroy()
 
-###### private static IEnumerator InitializePrefabs(string name, TransportInfo[] prefabs, string[] replaces)
+###### private static IEnumerator InitializePrefabs(string name, [TransportInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) prefabs, string[] replaces)
 

@@ -36,7 +36,7 @@
 
 ###### private string m_ContentPath
 
-###### private FileSystemReporter[] m_FileSystemReporter
+###### private [FileSystemReporter[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.FileSystemReporter) m_FileSystemReporter
 
 ###### private static string[] m_Extensions
 

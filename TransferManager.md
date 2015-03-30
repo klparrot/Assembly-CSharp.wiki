@@ -5,9 +5,9 @@
 ## Fields
 ###### public int m_unitCount
 
-###### private TransferOffer[] m_outgoingOffers
+###### private [TransferOffer[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) m_outgoingOffers
 
-###### private TransferOffer[] m_incomingOffers
+###### private [TransferOffer[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) m_incomingOffers
 
 ###### private ushort[] m_outgoingCount
 

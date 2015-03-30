@@ -10,7 +10,7 @@
 
 ###### public Texture2D m_brush
 
-###### public CursorInfo[] m_resourceCursors
+###### public [CursorInfo[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_resourceCursors
 
 ###### private Vector3 m_mousePosition
 

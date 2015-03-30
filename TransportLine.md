@@ -90,7 +90,7 @@
 
 ###### public static bool CalculatePathSegmentCount(uint path, ref int segmentCount, ref int curveCount, ref float totalLength)
 
-###### public static void FillPathSegments(uint path, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, Bezier3[] curves, ref int segmentIndex, ref int curveIndex, ref float currentLength, float lengthScale, out Vector3 minPos, out Vector3 maxPos)
+###### public static void FillPathSegments(uint path, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, [Bezier3[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) curves, ref int segmentIndex, ref int curveIndex, ref float currentLength, float lengthScale, out Vector3 minPos, out Vector3 maxPos)
 
 ###### public Color GetColor()
 
@@ -98,7 +98,7 @@
 
 ###### private static Color32 CalculateVertexColor(Vector3 vertex, Vector3 position)
 
-###### public static void FillPathSegment([Bezier3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) bezier, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, Bezier3[] curves, int segmentIndex, int curveIndex, float startOffset, float endOffset, float halfWidth, float halfHeight)
+###### public static void FillPathSegment([Bezier3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) bezier, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, [Bezier3[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) curves, int segmentIndex, int curveIndex, float startOffset, float endOffset, float halfWidth, float halfHeight)
 
 ###### public static void FillPathNode(Vector3 position, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, int segmentIndex)
 

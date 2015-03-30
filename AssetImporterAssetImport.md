@@ -44,11 +44,11 @@
 
 ###### private Mesh m_CachedMesh
 
-###### private Task[] m_CompressTasks
+###### private [Task[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) m_CompressTasks
 
-###### private Task[] m_LodTasks
+###### private [Task[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) m_LodTasks
 
-###### private List\<Task[]\> m_PostprocessTasks
+###### private List\<[Task[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task)\> m_PostprocessTasks
 
 ###### private List\<string\> m_PostprocessTaskNames
 
@@ -58,7 +58,7 @@
 
 ###### private string m_LastImportFileName
 
-###### private FileSystemReporter[] m_FileSystemReporter
+###### private [FileSystemReporter[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.FileSystemReporter) m_FileSystemReporter
 
 ###### public static string m_AssetsPath
 
@@ -177,11 +177,11 @@
 
 ###### private static string[] FilterTextureExtensions(string basePathName, string[] extensions, bool lod, string[] signatures)
 
-###### private static bool CheckResolutions(Image[] images)
+###### private static bool CheckResolutions([Image[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Importers.Image) images)
 
-###### private static bool CheckResolutions(out int width, out int height, Image[] images)
+###### private static bool CheckResolutions(out int width, out int height, [Image[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Importers.Image) images)
 
-###### private static Image[] ExtractImages(Task`1[] tasks)
+###### private static [Image[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Importers.Image) ExtractImages(Task`1[] tasks)
 
 ###### private static void ApplyTexture(GameObject target, string sampler, Texture texture)
 

@@ -28,9 +28,9 @@
 
 ###### private uint[] m_laneLocation
 
-###### private Position[] m_laneTarget
+###### private [Position[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit.Position) m_laneTarget
 
-###### private BufferItem[] m_buffer
+###### private [BufferItem[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathFind.BufferItem) m_buffer
 
 ###### private int[] m_bufferMin
 

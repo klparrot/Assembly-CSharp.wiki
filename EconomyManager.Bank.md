@@ -4,5 +4,5 @@
 ## Fields
 ###### public string m_bankName
 
-###### public LoanInfo[] m_loanOffers
+###### public [LoanInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager.LoanInfo) m_loanOffers
 

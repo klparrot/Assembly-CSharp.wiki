@@ -44,7 +44,7 @@
 
 ###### private float[] m_brushData
 
-###### private ToolBase[] m_tools
+###### private [ToolBase[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase) m_tools
 
 ###### private Material m_brushMaterial2
 
@@ -73,7 +73,7 @@
 ###### private [EditPrefabChanged](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolController.EditPrefabChanged) eventEditPrefabChanged
 
 ## Properties
-###### public ToolBase[] Tools { get; }
+###### public [ToolBase[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase) Tools { get; }
 
 ###### public [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase) CurrentTool { get; set; }
 

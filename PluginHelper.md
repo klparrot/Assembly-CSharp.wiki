@@ -1,7 +1,7 @@
 # public static class [PluginHelper](https://github.com/cities-skylines/Assembly-CSharp/wiki/PluginHelper)
 
 ## Fields
-###### private static PublishedFileId[] kDeprecatedIDs
+###### private static [PublishedFileId[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Steamworks.PublishedFileId) kDeprecatedIDs
 
 ## Constructors
 ###### static PluginHelper()

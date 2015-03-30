@@ -16,7 +16,7 @@
 
 ###### private ushort[] m_blockHeights2
 
-###### private SurfaceCell[] m_rawSurface
+###### private [SurfaceCell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell) m_rawSurface
 
 ###### public int m_detailPatchCount
 
@@ -50,19 +50,19 @@
 
 ###### public [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) m_zonesModified
 
-###### public TerrainPatch[] m_patches
+###### public [TerrainPatch[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainPatch) m_patches
 
-###### public HeightModification[] m_tempHeights
+###### public [HeightModification[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.HeightModification) m_tempHeights
 
-###### public SurfaceCell[] m_tempSurface
+###### public [SurfaceCell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell) m_tempSurface
 
-###### public ZoneModification[] m_tempZones
+###### public [ZoneModification[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.ZoneModification) m_tempZones
 
 ###### public ushort[] m_detailHeights
 
-###### public SurfaceCell[] m_detailSurface
+###### public [SurfaceCell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell) m_detailSurface
 
-###### public ZoneCell[] m_detailZones
+###### public [ZoneCell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.ZoneCell) m_detailZones
 
 ###### public short[] m_modifiedBlockMinX
 
@@ -155,7 +155,7 @@
 
 ###### public ushort[] BlockHeightTargets { get; }
 
-###### public SurfaceCell[] RawSurface { get; }
+###### public [SurfaceCell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager.SurfaceCell) RawSurface { get; }
 
 ###### public [WaterSimulation](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation) WaterSimulation { get; }
 
@@ -251,7 +251,7 @@
 
 ###### public float GetSurfaceHeight(int x, int z, uint heightFrame, float time, float waterOffset)
 
-###### public float GetSurfaceHeight(int x, int z, Cell[] cells, float waterOffset)
+###### public float GetSurfaceHeight(int x, int z, [Cell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation.Cell) cells, float waterOffset)
 
 ###### public bool HasWater(Vector2 position)
 

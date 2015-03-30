@@ -23,7 +23,7 @@
 
 ###### private void OnPostRender()
 
-###### private void RenderDecorations([TerrainProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainProperties) properties, DecorationInfo[] decorations, Quaternion rotation, Vector3 scale, Vector3 position, Vector4 tileRect, float offset, float tan)
+###### private void RenderDecorations([TerrainProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainProperties) properties, [DecorationInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationInfo) decorations, Quaternion rotation, Vector3 scale, Vector3 position, Vector4 tileRect, float offset, float tan)
 
 ###### public void BeginRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

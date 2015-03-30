@@ -37,7 +37,7 @@
 
 ###### public bool SetBuiltinChirperAnchor([ChirperAnchor](https://github.com/cities-skylines/ICities/wiki/ICities.ChirperAnchor) anchor)
 
-###### private IEnumerator\<MessageBase[]\> SimulationGetMessages()
+###### private IEnumerator\<[MessageBase[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageBase)\> SimulationGetMessages()
 
 ###### private IEnumerator SynchronizeMessagesCoroutine()
 

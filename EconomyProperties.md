@@ -2,7 +2,7 @@
 **Base Class**: MonoBehaviour  
 
 ## Fields
-###### public Bank[] m_banks
+###### public [Bank[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager.Bank) m_banks
 
 ###### public int m_maxBailoutCount
 

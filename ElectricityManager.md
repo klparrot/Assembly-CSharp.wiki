@@ -4,11 +4,11 @@
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
-###### private Cell[] m_electricityGrid
+###### private [Cell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.Cell) m_electricityGrid
 
-###### private PulseGroup[] m_pulseGroups
+###### private [PulseGroup[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.PulseGroup) m_pulseGroups
 
-###### private PulseUnit[] m_pulseUnits
+###### private [PulseUnit[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.PulseUnit) m_pulseUnits
 
 ###### private ushort[] m_nodeGroups
 

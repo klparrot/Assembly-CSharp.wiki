@@ -3,9 +3,9 @@
 **Implements**: [IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)  
 
 ## Fields
-###### public Data[] m_requirePassed
+###### public [Data[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.Data) m_requirePassed
 
-###### public Data[] m_forbidPassed
+###### public [Data[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.Data) m_forbidPassed
 
 ###### public uint m_startFrame
 

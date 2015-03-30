@@ -22,9 +22,9 @@
 
 ###### public Material m_highlightMaterial
 
-###### public AudioInfo[] m_serviceSounds
+###### public [AudioInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) m_serviceSounds
 
-###### public AudioInfo[] m_subServiceSounds
+###### public [AudioInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) m_subServiceSounds
 
 ###### public [CityNameGroups](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityNameGroups) m_cityNameGroups
 

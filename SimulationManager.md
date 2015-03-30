@@ -99,7 +99,7 @@
 
 ###### public static void RegisterSimulationManager([ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager) manager)
 
-###### public static void GetManagers(out ISimulationManager[] managers, out int count)
+###### public static void GetManagers(out [ISimulationManager[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager) managers, out int count)
 
 ###### public void SetView([ViewData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.ViewData) viewData)
 

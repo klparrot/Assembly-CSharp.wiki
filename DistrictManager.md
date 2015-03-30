@@ -8,7 +8,7 @@
 
 ###### public Array8\<[District](https://github.com/cities-skylines/Assembly-CSharp/wiki/District)\> m_districts
 
-###### public Cell[] m_districtGrid
+###### public [Cell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.Cell) m_districtGrid
 
 ###### public uint m_nextPolicyMessageFrame1
 
@@ -52,7 +52,7 @@
 
 ###### private ushort[] m_indexBuffer
 
-###### private TempDistrictData[] m_tempData
+###### private [TempDistrictData[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.TempDistrictData) m_tempData
 
 ###### private Mesh m_nameMesh
 

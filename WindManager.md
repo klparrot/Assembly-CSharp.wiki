@@ -5,7 +5,7 @@
 **Implements**: [ITerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ITerrainManager)  
 
 ## Fields
-###### public WindCell[] m_windGrid
+###### public [WindCell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindManager.WindCell) m_windGrid
 
 ###### public Texture2D m_windTexture
 

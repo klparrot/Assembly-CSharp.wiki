@@ -2,7 +2,7 @@
 **Base Class**: MonoBehaviour  
 
 ## Fields
-###### public NetInfo[] m_prefabs
+###### public [NetInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) m_prefabs
 
 ###### public string[] m_replacedNames
 
@@ -11,5 +11,5 @@
 
 ###### private void OnDestroy()
 
-###### private static IEnumerator InitializePrefabs(string name, NetInfo[] prefabs, string[] replaces)
+###### private static IEnumerator InitializePrefabs(string name, [NetInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) prefabs, string[] replaces)
 

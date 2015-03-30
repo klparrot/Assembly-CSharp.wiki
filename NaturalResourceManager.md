@@ -4,9 +4,9 @@
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
-###### public ResourceCell[] m_naturalResources
+###### public [ResourceCell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.ResourceCell) m_naturalResources
 
-###### public AreaCell[] m_areaResources
+###### public [AreaCell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.AreaCell) m_areaResources
 
 ###### public [AreaCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.AreaCell) m_usedResources
 

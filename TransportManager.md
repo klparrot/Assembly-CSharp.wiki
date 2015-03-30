@@ -12,7 +12,7 @@
 
 ###### public Mesh[] m_lineMeshes
 
-###### public MeshData[] m_lineMeshData
+###### public [MeshData[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lineMeshData
 
 ###### public LineSegment[][] m_lineSegments
 
@@ -30,7 +30,7 @@
 
 ###### public Material m_patchMaterial
 
-###### public TransportPassengerData[] m_passengers
+###### public [TransportPassengerData[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportPassengerData) m_passengers
 
 ###### private ushort[] m_lineNumber
 
@@ -38,7 +38,7 @@
 
 ###### private Camera m_undergroundCamera
 
-###### private TransportPatch[] m_patches
+###### private [TransportPatch[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportPatch) m_patches
 
 ###### private bool m_patchesDirty
 

@@ -3,7 +3,7 @@
 **Implements**: [IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)  
 
 ## Fields
-###### private StatisticBase[] m_array
+###### private [StatisticBase[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticBase) m_array
 
 ## Methods
 ###### public void Reset()

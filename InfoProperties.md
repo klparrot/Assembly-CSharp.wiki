@@ -10,7 +10,7 @@
 
 ###### public Color m_neutralColor
 
-###### public ModeProperties[] m_modeProperties
+###### public [ModeProperties[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoProperties.ModeProperties) m_modeProperties
 
 ## Methods
 ###### private void Awake()

@@ -6,9 +6,9 @@
 
 ###### private uint[] m_milestoneInfoIndex
 
-###### private BuildingTypeGuide[] m_buildingNotUsedGuides
+###### private [BuildingTypeGuide[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingTypeGuide) m_buildingNotUsedGuides
 
-###### private Data[] m_UnlockMilestones
+###### private [Data[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.Data) m_UnlockMilestones
 
 ## Methods
 ###### public void Serialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)

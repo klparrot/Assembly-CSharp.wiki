@@ -52,19 +52,19 @@
 
 ###### private [UIPanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_ResidentialLevelProgress
 
-###### private UIProgressBar[] m_ResidentialLevels
+###### private [UIProgressBar[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIProgressBar) m_ResidentialLevels
 
 ###### private [UIPanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_CommercialLevelProgress
 
-###### private UIProgressBar[] m_CommercialLevels
+###### private [UIProgressBar[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIProgressBar) m_CommercialLevels
 
 ###### private [UIPanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_IndustrialLevelProgress
 
-###### private UIProgressBar[] m_IndustrialLevels
+###### private [UIProgressBar[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIProgressBar) m_IndustrialLevels
 
 ###### private [UIPanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_OfficeLevelProgress
 
-###### private UIProgressBar[] m_OfficeLevels
+###### private [UIProgressBar[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIProgressBar) m_OfficeLevels
 
 ###### private [UISprite](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UISprite) m_ResidentialNo
 
@@ -110,7 +110,7 @@
 
 ###### private static int GetValue(int value, int total)
 
-###### private void UpdateLevel([UIPanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) panel, UIProgressBar[] bars, [Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) type, float val, bool exists)
+###### private void UpdateLevel([UIPanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) panel, [UIProgressBar[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIProgressBar) bars, [Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) type, float val, bool exists)
 
 ###### private void CreatePoliciesTemplates()
 

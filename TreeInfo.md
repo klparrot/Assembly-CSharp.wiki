@@ -20,7 +20,7 @@
 
 ###### public bool m_createRuining
 
-###### public Variation[] m_variations
+###### public [Variation[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo.Variation) m_variations
 
 ###### public Mesh m_mesh
 

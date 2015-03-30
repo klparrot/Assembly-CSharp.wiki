@@ -16,7 +16,7 @@
 
 ###### public bool m_randomTime
 
-###### public Variation[] m_variations
+###### public [Variation[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo.Variation) m_variations
 
 ## Methods
 ###### public AudioClip ObtainClip()

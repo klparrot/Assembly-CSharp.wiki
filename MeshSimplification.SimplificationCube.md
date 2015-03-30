@@ -32,11 +32,11 @@
 
 ###### protected void AddQuad(Int32[,] corners, Vector3 normal, List\<Vector3\> verts, List\<Vector3\> norms, List\<int\> triangles)
 
-###### public bool IsWallSolid(CellStatus[,,] data, int naxis, int ndir)
+###### public bool IsWallSolid([CellStatus[,,]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus[,,]) data, int naxis, int ndir)
 
 ###### public void AddUVQuad(float umin, float vmin, float umax, float vmax, List\<Vector2\> uvs)
 
-###### public void GetMesh(CellStatus[,,] data, out List\<Vector3\> volumeVerts, out List\<Vector3\> volumeNorms, out int[] volumeTriangles, out Vector2[] volumeUVs)
+###### public void GetMesh([CellStatus[,,]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus[,,]) data, out List\<Vector3\> volumeVerts, out List\<Vector3\> volumeNorms, out int[] volumeTriangles, out Vector2[] volumeUVs)
 
 ###### public static bool GetCandidate(int[] root, int number, out [SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) volume)
 

@@ -57,7 +57,7 @@
 ###### public const float MAX_SEA_LEVEL = 500
 
 ## Methods
-###### public Cell[] BeginRead()
+###### public [Cell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation.Cell) BeginRead()
 
 ###### public void EndRead()
 
@@ -101,7 +101,7 @@
 
 ###### private uint CountWaterExists(int minX, int minZ, int maxX, int maxZ, ulong[] waterExists)
 
-###### private void FillHeightMap(int minX, int minZ, int maxX, int maxZ, Color32[] target, int xOffset, int zOffset, Cell[] buffer, ulong[] waterExists)
+###### private void FillHeightMap(int minX, int minZ, int maxX, int maxZ, Color32[] target, int xOffset, int zOffset, [Cell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation.Cell) buffer, ulong[] waterExists)
 
-###### private void FillSurfaceMap(int minX, int minZ, int maxX, int maxZ, Color32[] targetA, Color32[] targetB, int xOffset, int zOffset, Cell[] buffer, ulong[] waterExists)
+###### private void FillSurfaceMap(int minX, int minZ, int maxX, int maxZ, Color32[] targetA, Color32[] targetB, int xOffset, int zOffset, [Cell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSimulation.Cell) buffer, ulong[] waterExists)
 

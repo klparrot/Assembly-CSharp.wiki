@@ -2,7 +2,7 @@
 **Base Class**: MonoBehaviour  
 
 ## Fields
-###### public AudioInfo[] m_ambients
+###### public [AudioInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) m_ambients
 
 ###### public string[] m_musicFiles
 

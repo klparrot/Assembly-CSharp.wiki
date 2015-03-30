@@ -1,4 +1,4 @@
-# public static class [PrefabCollection\<T\>](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabCollection`1)
+# public static class [PrefabCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabCollection`1)\<T\>
 
 ## Fields
 ###### private static [UShort](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.EncodedArray.UShort) m_encodedArray
@@ -7,11 +7,11 @@
 
 ###### private static bool m_bindingsDirty
 
-###### private static FastList\<PrefabData\\<T\\>\> m_simulationPrefabs
+###### private static FastList\<PrefabData\<T\>\> m_simulationPrefabs
 
-###### private static FastList\<PrefabData\\<T\\>\> m_scenePrefabs
+###### private static FastList\<PrefabData\<T\>\> m_scenePrefabs
 
-###### private static Dictionary\<string, PrefabData\\<T\\>\> m_prefabDict
+###### private static Dictionary\<string, PrefabData\<T\>\> m_prefabDict
 
 ## Constructors
 ###### static PrefabCollection`1()

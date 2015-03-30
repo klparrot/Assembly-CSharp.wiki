@@ -2,33 +2,33 @@
 **Base Class**: MonoBehaviour  
 
 ## Fields
-###### public MilestoneInfo[] m_progressionMilestones
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_progressionMilestones
 
-###### public MilestoneInfo[] m_FeatureMilestones
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_FeatureMilestones
 
-###### public MilestoneInfo[] m_AreaMilestones
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_AreaMilestones
 
-###### public MilestoneInfo[] m_ZoneMilestones
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_ZoneMilestones
 
-###### public MilestoneInfo[] m_ServiceMilestones
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_ServiceMilestones
 
-###### public MilestoneInfo[] m_SubServiceMilestones
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_SubServiceMilestones
 
-###### public MilestoneInfo[] m_PolicyTypeMilestones
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_PolicyTypeMilestones
 
-###### public MilestoneInfo[] m_IndustryPolicyMilestones
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_IndustryPolicyMilestones
 
-###### public MilestoneInfo[] m_ServicePolicyMilestones
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_ServicePolicyMilestones
 
-###### public MilestoneInfo[] m_TaxationPolicyMilestones
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_TaxationPolicyMilestones
 
-###### public MilestoneInfo[] m_CityPlanningPolicyMilestones
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_CityPlanningPolicyMilestones
 
-###### public MilestoneInfo[] m_SpecialPolicyMilestones
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_SpecialPolicyMilestones
 
-###### public MilestoneInfo[] m_InfoModeMilestones
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_InfoModeMilestones
 
-###### public MilestoneInfo[] m_AchievementMilestones
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_AchievementMilestones
 
 ## Methods
 ###### private void Awake()

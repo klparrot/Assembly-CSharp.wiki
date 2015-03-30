@@ -57,7 +57,7 @@
 
 ###### public void RefreshWithFilter([Filter](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetImporterAssetTemplate.Filter) filter)
 
-###### private bool IsZoningService([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, out SubService[] subServices)
+###### private bool IsZoningService([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, out [SubService[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subServices)
 
 ###### protected int ItemsSort([VehicleInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo) a, [VehicleInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo) b)
 

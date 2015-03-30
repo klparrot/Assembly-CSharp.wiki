@@ -4,9 +4,9 @@
 ## Fields
 ###### public Texture m_DefaultMapPreviewTexture
 
-###### public UIComponent[] m_TabFocusList
+###### public [UIComponent[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_TabFocusList
 
-###### private FileSystemReporter[] m_FileSystemReporter
+###### private [FileSystemReporter[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.FileSystemReporter) m_FileSystemReporter
 
 ###### private List\<string\> m_SnapshotPaths
 

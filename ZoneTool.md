@@ -8,7 +8,7 @@
 
 ###### public float m_brushSize
 
-###### public CursorInfo[] m_zoneCursors
+###### public [CursorInfo[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_zoneCursors
 
 ###### private Vector3 m_startPosition
 

@@ -88,11 +88,11 @@
 
 ###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Flags) m_setVehicleFlags
 
-###### public Lane[] m_lanes
+###### public [Lane[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Lane) m_lanes
 
-###### public Segment[] m_segments
+###### public [Segment[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment) m_segments
 
-###### public Node[] m_nodes
+###### public [Node[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) m_nodes
 
 ###### public int[] m_sortedLanes
 

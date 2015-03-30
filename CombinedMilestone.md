@@ -2,9 +2,9 @@
 **Base Class**: [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo)  
 
 ## Fields
-###### public MilestoneInfo[] m_requirePassed
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_requirePassed
 
-###### public MilestoneInfo[] m_forbidPassed
+###### public [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_forbidPassed
 
 ###### public int m_maxPassedCount
 

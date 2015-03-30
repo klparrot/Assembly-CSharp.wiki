@@ -4,17 +4,17 @@
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
-###### public Node[] m_nodeData
+###### public [Node[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.Node) m_nodeData
 
-###### private Cell[] m_waterGrid
+###### private [Cell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.Cell) m_waterGrid
 
-###### private PulseGroup[] m_waterPulseGroups
+###### private [PulseGroup[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.PulseGroup) m_waterPulseGroups
 
-###### private PulseGroup[] m_sewagePulseGroups
+###### private [PulseGroup[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.PulseGroup) m_sewagePulseGroups
 
-###### private PulseUnit[] m_waterPulseUnits
+###### private [PulseUnit[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.PulseUnit) m_waterPulseUnits
 
-###### private PulseUnit[] m_sewagePulseUnits
+###### private [PulseUnit[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.PulseUnit) m_sewagePulseUnits
 
 ###### private Texture2D m_waterTexture
 

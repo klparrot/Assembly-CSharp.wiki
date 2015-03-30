@@ -40,7 +40,7 @@
 
 ###### private [UIPanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_LevelProgress
 
-###### private UIProgressBar[] m_Levels
+###### private [UIProgressBar[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIProgressBar) m_Levels
 
 ###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Type
 

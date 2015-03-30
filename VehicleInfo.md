@@ -32,13 +32,13 @@
 
 ###### public bool m_useColorVariations
 
-###### public VehicleDoor[] m_doors
+###### public [VehicleDoor[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleDoor) m_doors
 
-###### public VehicleTrailer[] m_trailers
+###### public [VehicleTrailer[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleTrailer) m_trailers
 
-###### public MeshInfo[] m_subMeshes
+###### public [MeshInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.MeshInfo) m_subMeshes
 
-###### public Effect[] m_effects
+###### public [Effect[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.Effect) m_effects
 
 ###### public [VehicleAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleAI) m_vehicleAI
 

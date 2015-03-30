@@ -15,5 +15,5 @@
 
 ###### public float GetMaxDim()
 
-###### public void GetMesh(CellStatus[,,] data, out List\<Vector3\> volumeVerts, out List\<Vector3\> volumeNorms, out int[] volumeTriangles, out Vector2[] volumeUVs)
+###### public void GetMesh([CellStatus[,,]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus[,,]) data, out List\<Vector3\> volumeVerts, out List\<Vector3\> volumeNorms, out int[] volumeTriangles, out Vector2[] volumeUVs)
 

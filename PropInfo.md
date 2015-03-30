@@ -26,13 +26,13 @@
 
 ###### public [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.DoorType) m_doorType
 
-###### public Variation[] m_variations
+###### public [Variation[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.Variation) m_variations
 
-###### public ParkingSpace[] m_parkingSpaces
+###### public [ParkingSpace[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.ParkingSpace) m_parkingSpaces
 
-###### public SpecialPlace[] m_specialPlaces
+###### public [SpecialPlace[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.SpecialPlace) m_specialPlaces
 
-###### public Effect[] m_effects
+###### public [Effect[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.Effect) m_effects
 
 ###### public Mesh m_mesh
 

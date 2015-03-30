@@ -22,7 +22,7 @@
 
 ###### private [UITextField](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextField) m_BrushStrengthTextfield
 
-###### private FileSystemReporter[] m_FileSystemReporter
+###### private [FileSystemReporter[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.FileSystemReporter) m_FileSystemReporter
 
 ###### protected int m_SelectedIndex
 

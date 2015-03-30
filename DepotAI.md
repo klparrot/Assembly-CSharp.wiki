@@ -16,7 +16,7 @@
 
 ###### public float m_noiseRadius
 
-###### public SpawnPoint[] m_spawnPoints
+###### public [SpawnPoint[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/DepotAI.SpawnPoint) m_spawnPoints
 
 ###### public Vector3 m_spawnPosition
 

@@ -2,7 +2,7 @@
 **Base Class**: MonoBehaviour  
 
 ## Fields
-###### public BuildingInfo[] m_prefabs
+###### public [BuildingInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) m_prefabs
 
 ###### public string[] m_replacedNames
 
@@ -11,5 +11,5 @@
 
 ###### private void OnDestroy()
 
-###### private static IEnumerator InitializePrefabs(string name, BuildingInfo[] prefabs, string[] replaces)
+###### private static IEnumerator InitializePrefabs(string name, [BuildingInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) prefabs, string[] replaces)
 

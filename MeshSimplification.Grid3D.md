@@ -13,9 +13,9 @@
 
 ###### public int[] m_candidateCounter
 
-###### public CellStatus[,,] Data
+###### public [CellStatus[,,]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus[,,]) Data
 
-###### public CellStatus[,,] m_processed
+###### public [CellStatus[,,]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus[,,]) m_processed
 
 ###### public bool m_onlyCubes
 
@@ -65,5 +65,5 @@
 
 ###### public int BestExpansion([SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) volume, out [SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) result)
 
-###### public void Mark(CellStatus[,,] which, [SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) volume, [CellStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus) value)
+###### public void Mark([CellStatus[,,]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus[,,]) which, [SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume) volume, [CellStatus](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.CellStatus) value)
 

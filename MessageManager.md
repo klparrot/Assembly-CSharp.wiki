@@ -13,7 +13,7 @@
 
 ###### private Queue\<[MessageBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageBase)\> m_messageQueue
 
-###### private MessageBase[] m_recentMessages
+###### private [MessageBase[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageBase) m_recentMessages
 
 ###### private int m_recentMessageIndex
 
@@ -68,7 +68,7 @@
 
 ###### public void DeleteMessage([IChirperMessage](https://github.com/cities-skylines/ICities/wiki/ICities.IChirperMessage) message)
 
-###### public MessageBase[] GetRecentMessages()
+###### public [MessageBase[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageBase) GetRecentMessages()
 
 ###### protected void SimulationStepImpl(int subStep)
 

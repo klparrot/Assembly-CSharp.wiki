@@ -8,13 +8,13 @@
 
 ###### public bool m_groupsUpdated1
 
-###### public Instance[] m_instances
+###### public [Instance[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance) m_instances
 
 ###### public ushort[] m_indices
 
-###### public RenderGroup[] m_groups
+###### public [RenderGroup[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup) m_groups
 
-###### public MegaRenderGroup[] m_megaGroups
+###### public [MegaRenderGroup[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup) m_megaGroups
 
 ###### public FastList\<[RenderGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup)\> m_renderedGroups
 
@@ -113,7 +113,7 @@
 
 ###### public static void RegisterRenderableManager([IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager) manager)
 
-###### public static void GetManagers(out IRenderableManager[] managers, out int count)
+###### public static void GetManagers(out [IRenderableManager[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager) managers, out int count)
 
 ###### public void InitializeProperties([RenderProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderProperties) properties)
 

@@ -19,9 +19,9 @@
 
 ###### private [SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_TutorialMessages
 
-###### public ServiceTypeGuide[] m_serviceNotUsed
+###### public [ServiceTypeGuide[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ServiceTypeGuide) m_serviceNotUsed
 
-###### public ServiceTypeGuide[] m_serviceNeeded
+###### public [ServiceTypeGuide[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ServiceTypeGuide) m_serviceNeeded
 
 ###### public [GenericGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericGuide) m_cameraNotZoomed
 

@@ -52,11 +52,11 @@
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### private void CheckMilestones(MilestoneInfo[] infos, int frame)
+###### private void CheckMilestones([MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) infos, int frame)
 
 ###### private void CheckAllMilestones()
 
-###### private void CheckMilestones(MilestoneInfo[] infos)
+###### private void CheckMilestones([MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) infos)
 
 ###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
@@ -64,13 +64,13 @@
 
 ###### public void LateUpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public static void ResetMilestones(MilestoneInfo[] infos, bool onlyUnwritten)
+###### public static void ResetMilestones([MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) infos, bool onlyUnwritten)
 
-###### public static void SerializeMilestones([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, MilestoneInfo[] infos)
+###### public static void SerializeMilestones([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) infos)
 
-###### public static Data[] DeserializeMilestones([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public static [Data[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.Data) DeserializeMilestones([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public static void AfterDeserializeMilestones([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, MilestoneInfo[] infos, Data[] data)
+###### public static void AfterDeserializeMilestones([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, [MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) infos, [Data[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.Data) data)
 
 ###### public bool Unlocked([MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) milestone)
 
