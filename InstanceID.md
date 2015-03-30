@@ -77,15 +77,3 @@
 
 ###### public void Deserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public static bool op_Equality([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) x, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) y)
-
-###### public static bool op_Inequality([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) x, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) y)
-
-###### public static bool op_LessThanOrEqual([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) x, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) y)
-
-###### public static bool op_GreaterThanOrEqual([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) x, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) y)
-
-###### public static bool op_LessThan([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) x, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) y)
-
-###### public static bool op_GreaterThan([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) x, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) y)
-

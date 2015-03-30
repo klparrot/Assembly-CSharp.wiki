@@ -15,11 +15,3 @@
 
 ###### public string ToString()
 
-###### public static Vector3 op_Explicit([FixedVector3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedVector3D) v)
-
-###### public static [FixedVector3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedVector3D) op_Explicit(Vector3 v)
-
-###### public static [FixedVector3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedVector3D) op_Subtraction([FixedVector3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedVector3D) a, [FixedVector3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedVector3D) b)
-
-###### public static [FixedVector3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedVector3D) op_Addition([FixedVector3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedVector3D) a, [FixedVector3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedVector3D) b)
-

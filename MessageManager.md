@@ -32,14 +32,6 @@
 ###### public const int RANDOM_MESSAGE_COUNT = 24
 
 ## Methods
-###### public void add_m_messagesUpdated(Action value)
-
-###### public void remove_m_messagesUpdated(Action value)
-
-###### public void add_m_newMessages([NewMessageHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager.NewMessageHandler) value)
-
-###### public void remove_m_newMessages([NewMessageHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager.NewMessageHandler) value)
-
 ###### protected void Awake()
 
 ###### public void InitializeProperties([MessageController](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageController) properties)

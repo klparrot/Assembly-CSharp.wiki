@@ -14,10 +14,6 @@
 ###### private [ChangeAction](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceManager.ChangeAction) m_instanceChanged
 
 ## Methods
-###### public void add_m_instanceChanged([ChangeAction](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceManager.ChangeAction) value)
-
-###### public void remove_m_instanceChanged([ChangeAction](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceManager.ChangeAction) value)
-
 ###### protected void Awake()
 
 ###### public void ReleaseInstance([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id)

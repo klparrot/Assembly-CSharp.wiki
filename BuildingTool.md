@@ -39,10 +39,6 @@
 ###### private [RelocateCompleted](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingTool.RelocateCompleted) m_relocateCompleted
 
 ## Methods
-###### public void add_m_relocateCompleted([RelocateCompleted](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingTool.RelocateCompleted) value)
-
-###### public void remove_m_relocateCompleted([RelocateCompleted](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingTool.RelocateCompleted) value)
-
 ###### protected void Awake()
 
 ###### protected void OnDestroy()

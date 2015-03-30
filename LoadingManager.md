@@ -64,26 +64,6 @@
 ###### public [LoadingAnimation](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingAnimation) LoadingAnimationComponent { get; }
 
 ## Methods
-###### public void add_m_introLoaded([IntroLoadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.IntroLoadedHandler) value)
-
-###### public void remove_m_introLoaded([IntroLoadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.IntroLoadedHandler) value)
-
-###### public void add_m_levelLoaded([LevelLoadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.LevelLoadedHandler) value)
-
-###### public void remove_m_levelLoaded([LevelLoadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.LevelLoadedHandler) value)
-
-###### public void add_m_levelUnloaded([LevelUnloadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.LevelUnloadedHandler) value)
-
-###### public void remove_m_levelUnloaded([LevelUnloadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.LevelUnloadedHandler) value)
-
-###### public void add_m_levelPreLoaded([LevelPreLoadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.LevelPreLoadedHandler) value)
-
-###### public void remove_m_levelPreLoaded([LevelPreLoadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.LevelPreLoadedHandler) value)
-
-###### public void add_m_levelPreUnloaded([LevelPreUnloadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.LevelPreUnloadedHandler) value)
-
-###### public void remove_m_levelPreUnloaded([LevelPreUnloadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.LevelPreUnloadedHandler) value)
-
 ###### private void Awake()
 
 ###### private void OnDestroy()

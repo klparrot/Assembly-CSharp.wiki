@@ -22,10 +22,6 @@
 ###### private Action m_milestonesUpdated
 
 ## Methods
-###### public void add_m_milestonesUpdated(Action value)
-
-###### public void remove_m_milestonesUpdated(Action value)
-
 ###### public void RegisterUnlockingPanel([UnlockingPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockingPanel) panel)
 
 ###### protected void Awake()

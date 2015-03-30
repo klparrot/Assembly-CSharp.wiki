@@ -88,10 +88,6 @@
 ###### public float[] BrushData { get; }
 
 ## Methods
-###### public void add_eventEditPrefabChanged([EditPrefabChanged](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolController.EditPrefabChanged) value)
-
-###### public void remove_eventEditPrefabChanged([EditPrefabChanged](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolController.EditPrefabChanged) value)
-
 ###### private void Awake()
 
 ###### private void OnDestroy()
