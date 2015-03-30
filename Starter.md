@@ -18,12 +18,6 @@
 
 ###### private static string format
 
-###### private static Action\<string\> <>f__am$cache8
-
-###### private static Action\<string\> <>f__am$cache9
-
-###### private static Action\<string\> <>f__am$cacheA
-
 ## Methods
 ###### private void SetStartupResolution(bool windowed)
 

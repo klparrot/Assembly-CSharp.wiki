@@ -30,8 +30,6 @@
 
 ###### private static string kScrollableSubPanelTemplate
 
-###### private static PropertyChangedEventHandler\<int\> <>f__am$cacheE
-
 ## Methods
 ###### protected void Awake()
 

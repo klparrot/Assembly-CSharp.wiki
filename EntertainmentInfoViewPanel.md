@@ -4,8 +4,6 @@
 ## Fields
 ###### private bool m_initialized
 
-###### private static PropertyChangedEventHandler\<int\> <>f__am$cache1
-
 ## Methods
 ###### protected void Start()
 

@@ -6,8 +6,6 @@
 
 ###### private List\<[IAreasExtension](https://github.com/cities-skylines/ICities/wiki/ICities.IAreasExtension)\> m_AreasExtensions
 
-###### private static Action <>f__am$cache2
-
 ## Properties
 ###### public [IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
 

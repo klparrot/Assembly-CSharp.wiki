@@ -4,12 +4,6 @@
 ## Fields
 ###### private static string m_HeightmapsPath
 
-###### private static Comparison\<FileInfo\> <>f__am$cache1
-
-###### private static Comparison\<FileInfo\> <>f__am$cache2
-
-###### private static Comparison\<FileInfo\> <>f__am$cache3
-
 ## Properties
 ###### public static string heightMapsPath { get; }
 

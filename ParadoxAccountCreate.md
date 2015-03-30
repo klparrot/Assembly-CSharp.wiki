@@ -50,10 +50,6 @@
 
 ###### public static string landingUrl
 
-###### private static [MouseEventHandler](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.MouseEventHandler) <>f__am$cache18
-
-###### private static [MouseEventHandler](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.MouseEventHandler) <>f__am$cache19
-
 ## Methods
 ###### protected void Initialize()
 

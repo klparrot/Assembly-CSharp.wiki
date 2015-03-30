@@ -76,14 +76,6 @@
 
 ###### private static string sLODModelSignature
 
-###### private static Func\<Color32, Color32\> <>f__am$cache25
-
-###### private static Func\<Color32, Color32\> <>f__am$cache26
-
-###### private static Func\<Color32, Color32\> <>f__am$cache27
-
-###### private static Func\<Color32, Color32\> <>f__am$cache28
-
 ## Properties
 ###### private [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) selectedTemplate { get; }
 

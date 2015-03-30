@@ -100,12 +100,6 @@
 
 ###### private static string[] kMonumentCategories
 
-###### private static Action <>f__am$cache31
-
-###### private static Action <>f__am$cache32
-
-###### private static Action <>f__am$cache33
-
 ## Properties
 ###### public bool canPreviousMilestone { get; }
 

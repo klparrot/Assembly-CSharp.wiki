@@ -15,12 +15,6 @@
 
 ###### private [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) m_CachedBuildingInfo
 
-###### private Matrix4x4 <matrix>k__BackingField
-
-###### private float <burnedAmount>k__BackingField
-
-###### private bool <showGrid>k__BackingField
-
 ## Properties
 ###### private [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) buildingInfo { get; }
 

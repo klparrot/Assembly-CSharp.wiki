@@ -1,9 +1,6 @@
 # [PropsIndustrialGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropsIndustrialGroupPanel)
 **Base Class**: [GeneratedGroupPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel)  
 
-## Fields
-###### private static Dictionary\<string, int\> <>f__switch$map2
-
 ## Properties
 ###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service { get; }
 

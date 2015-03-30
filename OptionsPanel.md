@@ -118,8 +118,6 @@
 
 ###### private static float RESOLUTION_TRESHOLD
 
-###### private static [ModalPoppedReturnCallback](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIView.ModalPoppedReturnCallback) <>f__am$cache3A
-
 ## Properties
 ###### public bool edgeScrolling { get; set; }
 

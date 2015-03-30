@@ -26,8 +26,6 @@
 
 ###### private static string[] sHappinessLevels
 
-###### private static bool <keepThisWorldInfoPanel>k__BackingField
-
 ## Properties
 ###### public [UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) closeToolbarButton { get; }
 

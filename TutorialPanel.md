@@ -30,8 +30,6 @@
 
 ###### private static [TutorialPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialPanel) sInstance
 
-###### private static Action <>f__am$cacheE
-
 ## Properties
 ###### public static [TutorialPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialPanel) instance { get; }
 

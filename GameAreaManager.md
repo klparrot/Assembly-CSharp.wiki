@@ -58,8 +58,6 @@
 
 ###### public [AreasWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/AreasWrapper) m_AreasWrapper
 
-###### private static Action <>f__am$cache1B
-
 ###### public const float AREAGRID_CELL_SIZE = 1920
 
 ###### public const int AREAGRID_RESOLUTION = 5

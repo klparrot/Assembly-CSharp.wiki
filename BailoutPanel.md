@@ -4,10 +4,6 @@
 ## Fields
 ###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_InfoLabel
 
-###### private static Action <>f__am$cache1
-
-###### private static Action <>f__am$cache2
-
 ## Methods
 ###### private void Awake()
 

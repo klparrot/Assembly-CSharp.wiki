@@ -22,8 +22,6 @@
 
 ###### private int m_freneticPlayer
 
-###### private static Action <>f__am$cacheA
-
 ## Methods
 ###### protected void Awake()
 

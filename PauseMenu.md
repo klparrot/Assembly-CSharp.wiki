@@ -16,10 +16,6 @@
 
 ###### public GameObject m_MenuItemSeparatorPrefab
 
-###### private static Action <>f__am$cache7
-
-###### private static Action <>f__am$cache8
-
 ###### private const string kPauseMenuButtonTemplate = PauseMenuButtonTemplate
 
 ###### private const string kPauseMenuSeparatorTemplate = PauseMenuSeparatorTemplate

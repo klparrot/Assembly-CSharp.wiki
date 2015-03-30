@@ -78,12 +78,6 @@
 
 ###### private static string[] kCategories
 
-###### private static Action <>f__am$cache25
-
-###### private static Action <>f__am$cache26
-
-###### private static Action <>f__am$cache27
-
 ###### public const float DISTRICTGRID_CELL_SIZE = 19,2
 
 ###### public const int DISTRICTGRID_RESOLUTION = 512

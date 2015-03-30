@@ -2,8 +2,6 @@
 **Base Class**: [HumanAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HumanAI)  
 
 ## Fields
-###### private static Action <>f__am$cache0
-
 ###### public const int UNIVERSITY_DURATION = 15
 
 ###### public const int BREED_INTERVAL = 12

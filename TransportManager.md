@@ -42,10 +42,6 @@
 
 ###### private bool m_patchesDirty
 
-###### private static Action <>f__am$cache13
-
-###### private static Action <>f__am$cache14
-
 ###### public const int MAX_LINE_COUNT = 256
 
 ## Properties

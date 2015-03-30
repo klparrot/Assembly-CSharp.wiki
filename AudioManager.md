@@ -67,8 +67,6 @@
 
 ###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_musicAudioVolume
 
-###### private bool <isShowingCredits>k__BackingField
-
 ###### private static FastList\<[IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)\> m_audibles
 
 ###### public const int STREAM_BUFFER_SIZE = 65536
