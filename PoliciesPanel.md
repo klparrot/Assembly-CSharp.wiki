@@ -59,6 +59,9 @@
 
 ###### public bool isVisible { get; }
 
+## Constructors
+###### static PoliciesPanel()
+
 ## Methods
 ###### private void Awake()
 

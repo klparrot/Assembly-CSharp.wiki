@@ -24,6 +24,11 @@
 
 ###### public static Int32[,] candidateLookup
 
+## Constructors
+###### public SimplificationWedge(int thebase, Int32[,] data)
+
+###### static SimplificationWedge()
+
 ## Methods
 ###### public IEnumerable\<int[]\> Cells()
 

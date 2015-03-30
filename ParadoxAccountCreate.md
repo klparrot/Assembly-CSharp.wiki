@@ -50,6 +50,9 @@
 
 ###### public static string landingUrl
 
+## Constructors
+###### static ParadoxAccountCreate()
+
 ## Methods
 ###### protected void Initialize()
 

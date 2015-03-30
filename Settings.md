@@ -306,3 +306,6 @@
 
 ###### public static string moneyFormatNoCents { get; }
 
+## Constructors
+###### static Settings()
+

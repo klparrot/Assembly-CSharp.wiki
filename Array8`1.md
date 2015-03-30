@@ -9,6 +9,9 @@
 
 ###### private byte[] m_unusedItems
 
+## Constructors
+###### public Array8`1(uint arraySize)
+
 ## Methods
 ###### public bool CreateItem(out byte item)
 

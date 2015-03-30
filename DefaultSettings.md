@@ -259,3 +259,6 @@
 
 ###### public static [InputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.InputKey) decorationShortcutBulldozer
 
+## Constructors
+###### static DefaultSettings()
+

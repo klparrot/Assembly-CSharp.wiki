@@ -14,6 +14,9 @@
 
 ###### public int maxZ
 
+## Constructors
+###### public FixedBounds3D(bool reset)
+
 ## Methods
 ###### public void AddPoint([FixedVector3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/FixedVector3D) pos)
 

@@ -27,6 +27,9 @@
 
 ###### public TimeSpan timePerFrame { get; }
 
+## Constructors
+###### public ThreadingWrapper([SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager) simulationManager)
+
 ## Methods
 ###### private void GetImplementations()
 

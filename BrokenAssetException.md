@@ -3,3 +3,6 @@
 **Implements**: ISerializable  
 **Implements**: _Exception  
 
+## Constructors
+###### public BrokenAssetException(string message)
+

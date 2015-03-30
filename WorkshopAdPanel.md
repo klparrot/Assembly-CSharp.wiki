@@ -16,6 +16,9 @@
 
 ###### private static string kWorkshopAdTemplate
 
+## Constructors
+###### static WorkshopAdPanel()
+
 ## Methods
 ###### private void Awake()
 

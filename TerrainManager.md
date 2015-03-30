@@ -163,6 +163,9 @@
 
 ###### public bool TransparentWater { get; set; }
 
+## Constructors
+###### static TerrainManager()
+
 ## Methods
 ###### protected void Awake()
 

@@ -43,6 +43,9 @@
 
 ###### public static string lastLoadedAsset { set; }
 
+## Constructors
+###### static SaveAssetPanel()
+
 ## Methods
 ###### protected void Awake()
 

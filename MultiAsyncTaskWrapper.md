@@ -13,6 +13,9 @@
 
 ###### public bool isExecuting { get; }
 
+## Constructors
+###### public MultiAsyncTaskWrapper(List\<string\> taskNames, List\<Task[]\> tasks)
+
 ## Methods
 ###### public void SetTask(int index1, int index2, [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) task)
 

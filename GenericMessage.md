@@ -10,6 +10,9 @@
 
 ###### public uint m_randomID
 
+## Constructors
+###### public GenericMessage(string senderID, string messageID, uint randomID)
+
 ## Methods
 ###### public uint GetSenderID()
 

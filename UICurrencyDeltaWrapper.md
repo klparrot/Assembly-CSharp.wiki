@@ -10,6 +10,9 @@
 
 ###### private const string kFormat = {1}{0}</color>
 
+## Constructors
+###### public UICurrencyDeltaWrapper(long def)
+
 ## Methods
 ###### public void Check(long newVal)
 

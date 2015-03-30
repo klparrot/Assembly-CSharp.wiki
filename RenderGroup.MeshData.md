@@ -15,6 +15,11 @@
 
 ###### public int[] m_triangles
 
+## Constructors
+###### public MeshData([VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays, int vertexCount, int triangleCount)
+
+###### public MeshData(Mesh mesh)
+
 ## Methods
 ###### public void PopulateMesh(Mesh mesh)
 

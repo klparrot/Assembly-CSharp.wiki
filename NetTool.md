@@ -64,6 +64,9 @@
 
 ###### public static FastList\<[NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)\> m_nodePositionsSimulation
 
+## Constructors
+###### static NetTool()
+
 ## Methods
 ###### protected void Awake()
 

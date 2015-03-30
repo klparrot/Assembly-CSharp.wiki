@@ -22,3 +22,6 @@
 
 ###### public float m_blinkState
 
+## Constructors
+###### public Frame(Vector3 position, Quaternion rotation)
+

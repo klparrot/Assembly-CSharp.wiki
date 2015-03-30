@@ -12,6 +12,9 @@
 
 ###### private static List\<[Message](https://github.com/cities-skylines/Assembly-CSharp/wiki/DebugOutputPanel.Message)\> sPendingMessages
 
+## Constructors
+###### static DebugOutputPanel()
+
 ## Methods
 ###### private void OnApplicationQuit()
 

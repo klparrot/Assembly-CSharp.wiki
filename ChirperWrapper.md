@@ -11,6 +11,9 @@
 
 ###### public Vector2 builtinChirperPosition { get; set; }
 
+## Constructors
+###### public ChirperWrapper(MonoBehaviour behaviour)
+
 ## Methods
 ###### private void GetImplementations()
 

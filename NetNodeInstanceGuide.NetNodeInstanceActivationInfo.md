@@ -4,6 +4,9 @@
 ## Fields
 ###### protected ushort m_nodeID
 
+## Constructors
+###### public NetNodeInstanceActivationInfo([GuideInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo) guideInfo, ushort nodeID)
+
 ## Methods
 ###### public string GetName()
 

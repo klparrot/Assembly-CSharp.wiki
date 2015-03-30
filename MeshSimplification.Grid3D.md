@@ -23,6 +23,9 @@
 
 ###### private const int VOLUME_TYPES = 2
 
+## Constructors
+###### public Grid3D(int resolution, Vector3 mins, Vector3 maxes, bool useWedges)
+
 ## Methods
 ###### public float GetMaxCellSize()
 

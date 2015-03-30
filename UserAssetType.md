@@ -12,3 +12,6 @@
 
 ###### public static [AssetType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.AssetType) ColorCorrection
 
+## Constructors
+###### static UserAssetType()
+

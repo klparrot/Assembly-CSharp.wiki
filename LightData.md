@@ -20,3 +20,12 @@
 
 ###### public float m_fadeSpeed
 
+## Constructors
+###### public LightData([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, Vector3 position, Color color, float intensity, float range)
+
+###### public LightData([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, Vector3 position, Color color, float intensity, float range, float fadeSpeed)
+
+###### public LightData([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, LightType type, Vector3 position, Quaternion rotation, Color color, float intensity, float range, float spotAngle)
+
+###### public LightData([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, LightType type, Vector3 position, Quaternion rotation, Color color, float intensity, float range, float spotAngle, float fadeSpeed)
+

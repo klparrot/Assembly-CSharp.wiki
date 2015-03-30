@@ -23,6 +23,9 @@
 
 ###### public Comparison\<[GroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupInfo)\> sortingMethod { get; }
 
+## Constructors
+###### static GeneratedGroupPanel()
+
 ## Methods
 ###### protected bool IsServiceValid([PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) info)
 

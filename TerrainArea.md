@@ -21,6 +21,9 @@
 
 ###### public short[] m_limits
 
+## Constructors
+###### public TerrainArea(int x, int z, int resolution)
+
 ## Methods
 ###### public void Reset()
 

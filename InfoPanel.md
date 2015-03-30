@@ -35,6 +35,9 @@
 
 ###### public string happinessIcon { get; }
 
+## Constructors
+###### static InfoPanel()
+
 ## Methods
 ###### private void OnLevelLoaded([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 

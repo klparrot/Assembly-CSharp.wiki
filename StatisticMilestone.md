@@ -28,6 +28,9 @@
 
 ###### private static string[] m_buildingTypeStrings
 
+## Constructors
+###### static StatisticMilestone()
+
 ## Methods
 ###### public void GetLocalizedProgressImpl(int targetCount, ref [ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) totalProgress, FastList\<[ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo)\> subProgress)
 

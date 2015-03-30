@@ -84,6 +84,9 @@
 
 ###### private static PositionData`1[] kIndustryPolicies
 
+## Constructors
+###### static DistrictWorldInfoPanel()
+
 ## Methods
 ###### protected void Start()
 

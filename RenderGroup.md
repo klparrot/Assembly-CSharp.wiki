@@ -25,6 +25,9 @@
 
 ###### private bool m_boundsDirty2
 
+## Constructors
+###### public RenderGroup(int x, int z)
+
 ## Methods
 ###### public void ReleaseGroup()
 

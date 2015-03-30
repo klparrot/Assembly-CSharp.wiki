@@ -22,6 +22,9 @@
 
 ###### public Vector3 position { get; }
 
+## Constructors
+###### static MonoTutorialTag()
+
 ## Methods
 ###### protected void OnEnable()
 

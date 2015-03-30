@@ -12,6 +12,9 @@
 
 ###### private static float kLevelHeightInterval
 
+## Constructors
+###### static LevelHeightOptionPanel()
+
 ## Methods
 ###### public void Show()
 

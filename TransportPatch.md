@@ -17,6 +17,9 @@
 
 ###### public Bounds m_bounds
 
+## Constructors
+###### public TransportPatch(int x, int z, [TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) info)
+
 ## Methods
 ###### public void Release()
 

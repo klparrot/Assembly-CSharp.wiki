@@ -3,6 +3,9 @@
 **Implements**: ICloneable  
 **Implements**: ISerializable  
 
+## Constructors
+###### public ChangeAction(object object, IntPtr method)
+
 ## Methods
 ###### public void Invoke([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) oldId, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) newID)
 

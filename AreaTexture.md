@@ -7,3 +7,6 @@
 
 ###### private static byte[] areaTexBytes
 
+## Constructors
+###### static AreaTexture()
+

@@ -48,6 +48,9 @@
 
 ###### private const string kPreviewImage = PreviewImage.png
 
+## Constructors
+###### static WorkshopAssetUploadPanel()
+
 ## Methods
 ###### private void Awake()
 

@@ -9,6 +9,9 @@
 ## Properties
 ###### public T returnValue { get; }
 
+## Constructors
+###### public AsyncTask`1(IEnumerator\<T\> action, string taskName)
+
 ## Methods
 ###### public void Execute()
 

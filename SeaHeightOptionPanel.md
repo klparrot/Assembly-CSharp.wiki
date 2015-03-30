@@ -12,6 +12,9 @@
 
 ###### private static float kSeaHeightInterval
 
+## Constructors
+###### static SeaHeightOptionPanel()
+
 ## Methods
 ###### public void Show()
 

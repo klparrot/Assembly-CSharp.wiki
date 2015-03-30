@@ -36,6 +36,9 @@
 
 ###### private static string[] m_Extensions
 
+## Constructors
+###### static ImportHeightmapPanel()
+
 ## Methods
 ###### public void OpenFolder()
 

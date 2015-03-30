@@ -15,3 +15,6 @@
 
 ###### public Vector3 position { get; }
 
+## Constructors
+###### public NetSegmentTutorialTag(ushort id)
+

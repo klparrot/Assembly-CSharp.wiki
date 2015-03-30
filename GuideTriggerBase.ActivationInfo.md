@@ -3,6 +3,9 @@
 ## Fields
 ###### protected [GuideInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo) m_guideInfo
 
+## Constructors
+###### protected ActivationInfo([GuideInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo) guideInfo)
+
 ## Methods
 ###### public string GetName()
 

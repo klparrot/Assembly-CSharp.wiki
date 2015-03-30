@@ -9,6 +9,9 @@
 ## Properties
 ###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service { get; }
 
+## Constructors
+###### static ResourcePanel()
+
 ## Methods
 ###### protected void Start()
 

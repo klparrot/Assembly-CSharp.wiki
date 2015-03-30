@@ -13,3 +13,6 @@
 
 ###### public bool isUnlocked { get; }
 
+## Constructors
+###### public PTGroupInfo(string name, int order, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [Feature](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager.Feature) feature)
+

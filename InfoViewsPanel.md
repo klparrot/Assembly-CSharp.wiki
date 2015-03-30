@@ -21,6 +21,9 @@
 
 ###### public int selectedIndex { get; set; }
 
+## Constructors
+###### static InfoViewsPanel()
+
 ## Methods
 ###### protected void ShowSelectedIndex()
 

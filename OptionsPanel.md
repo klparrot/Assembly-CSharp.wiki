@@ -145,6 +145,9 @@
 
 ###### public float musicAudioVolume { get; set; }
 
+## Constructors
+###### static OptionsPanel()
+
 ## Methods
 ###### protected void Awake()
 

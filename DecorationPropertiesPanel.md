@@ -20,6 +20,9 @@
 
 ###### private static MatInfo[] matProps
 
+## Constructors
+###### static DecorationPropertiesPanel()
+
 ## Methods
 ###### private void Awake()
 

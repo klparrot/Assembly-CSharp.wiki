@@ -9,6 +9,9 @@
 ## Properties
 ###### public [IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
 
+## Constructors
+###### public MilestonesWrapper([UnlockManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager) unlockManager)
+
 ## Methods
 ###### private void GetImplementations()
 

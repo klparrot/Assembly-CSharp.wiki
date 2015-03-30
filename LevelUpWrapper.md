@@ -7,6 +7,9 @@
 ## Properties
 ###### public [IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
 
+## Constructors
+###### public LevelUpWrapper([BuildingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingManager) buildingManager)
+
 ## Methods
 ###### private void GetImplementations()
 

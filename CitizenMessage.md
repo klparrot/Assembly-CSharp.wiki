@@ -10,6 +10,9 @@
 
 ###### public uint m_senderID
 
+## Constructors
+###### public CitizenMessage(uint senderID, string messageID, string keyID)
+
 ## Methods
 ###### public uint GetSenderID()
 

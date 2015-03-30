@@ -23,6 +23,9 @@
 
 ###### protected [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) ToolCursor { get; set; }
 
+## Constructors
+###### static ToolBase()
+
 ## Methods
 ###### protected void OnGUI()
 

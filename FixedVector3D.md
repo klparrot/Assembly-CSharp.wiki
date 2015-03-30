@@ -8,6 +8,9 @@
 
 ###### public int z
 
+## Constructors
+###### public FixedVector3D(int x, int y, int z)
+
 ## Methods
 ###### public void Serialize24([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 

@@ -33,6 +33,9 @@
 ## Properties
 ###### public string buildingName { get; }
 
+## Constructors
+###### static BuildingWorldInfoPanel()
+
 ## Methods
 ###### protected void Start()
 

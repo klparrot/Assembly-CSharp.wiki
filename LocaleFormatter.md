@@ -33,6 +33,9 @@
 
 ###### public static string UnlockPopulationCurrent
 
+## Constructors
+###### static LocaleFormatter()
+
 ## Methods
 ###### public static string FormatCost(int inCost, int inDistanceCost)
 

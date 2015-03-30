@@ -11,3 +11,6 @@
 
 ###### public bool isUnlocked { get; }
 
+## Constructors
+###### public PTGroupInfo(string name, int order, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService)
+

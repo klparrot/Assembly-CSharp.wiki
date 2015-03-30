@@ -10,6 +10,9 @@
 
 ###### public static string MapExtension { get; }
 
+## Constructors
+###### static SaveHelper()
+
 ## Methods
 ###### public static [SaveGameMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SaveGameMetaData) GetLatestSaveGame()
 

@@ -14,6 +14,9 @@
 
 ###### private static PositionData`1[] kServices
 
+## Constructors
+###### static GameMainToolbar()
+
 ## Methods
 ###### protected void OnEnable()
 

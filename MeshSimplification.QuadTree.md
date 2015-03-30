@@ -11,6 +11,9 @@
 
 ###### public float space
 
+## Constructors
+###### public QuadTree(Vector2 min, Vector2 max)
+
 ## Methods
 ###### public void Split(Vector2 pos)
 

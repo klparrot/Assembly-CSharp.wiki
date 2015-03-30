@@ -13,6 +13,9 @@
 
 ###### public float cellSize { get; }
 
+## Constructors
+###### public TerrainWrapper([TerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager) terrainManager)
+
 ## Methods
 ###### private void GetImplementations()
 

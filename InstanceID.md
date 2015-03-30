@@ -64,6 +64,9 @@
 
 ###### public uint Tree { get; set; }
 
+## Constructors
+###### static InstanceID()
+
 ## Methods
 ###### public bool Equals(object obj)
 

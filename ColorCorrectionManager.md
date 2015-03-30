@@ -29,6 +29,9 @@
 
 ###### public string[] items { get; }
 
+## Constructors
+###### static ColorCorrectionManager()
+
 ## Methods
 ###### private void Awake()
 

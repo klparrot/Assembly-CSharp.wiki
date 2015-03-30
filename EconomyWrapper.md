@@ -13,6 +13,9 @@
 
 ###### public long internalMoneyAmount { get; }
 
+## Constructors
+###### public EconomyWrapper([EconomyManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager) economyManager)
+
 ## Methods
 ###### private void GetImplementations()
 

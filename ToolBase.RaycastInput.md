@@ -46,3 +46,6 @@
 
 ###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/District.Flags) m_ignoreDistrictFlags
 
+## Constructors
+###### public RaycastInput(Ray ray, float length)
+

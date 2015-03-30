@@ -29,6 +29,9 @@
 
 ###### public GameObject targetMesh { set; }
 
+## Constructors
+###### static PreviewCamera()
+
 ## Methods
 ###### public void SetPreview([UITextureSprite](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) sprite, Vector2 size)
 

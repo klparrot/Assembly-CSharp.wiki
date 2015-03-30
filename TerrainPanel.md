@@ -13,6 +13,9 @@
 ## Properties
 ###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service { get; }
 
+## Constructors
+###### static TerrainPanel()
+
 ## Methods
 ###### protected void Start()
 

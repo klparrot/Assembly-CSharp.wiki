@@ -13,6 +13,9 @@
 
 ###### private static Dictionary\<string, PrefabData\\<T\\>\> m_prefabDict
 
+## Constructors
+###### static PrefabCollection`1()
+
 ## Methods
 ###### public static int LoadedCount()
 

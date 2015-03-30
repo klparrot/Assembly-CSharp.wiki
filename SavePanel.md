@@ -39,6 +39,9 @@
 
 ###### public static bool isSaving { get; }
 
+## Constructors
+###### static SavePanel()
+
 ## Methods
 ###### protected void Awake()
 

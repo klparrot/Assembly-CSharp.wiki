@@ -18,6 +18,9 @@
 
 ###### private static string format
 
+## Constructors
+###### static Starter()
+
 ## Methods
 ###### private void SetStartupResolution(bool windowed)
 

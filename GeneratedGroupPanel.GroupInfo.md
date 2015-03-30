@@ -20,3 +20,8 @@
 
 ###### public int order { get; }
 
+## Constructors
+###### public GroupInfo(string name, int order, string subPanelType)
+
+###### public GroupInfo(string name, int order)
+

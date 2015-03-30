@@ -10,6 +10,9 @@
 
 ###### private const string kFormat = {1}{0:N0}</color>
 
+## Constructors
+###### public UIPopulationDeltaWrapper(int def)
+
 ## Methods
 ###### public void Check(int newVal)
 

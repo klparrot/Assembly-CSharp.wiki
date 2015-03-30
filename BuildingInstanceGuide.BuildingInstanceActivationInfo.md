@@ -4,6 +4,9 @@
 ## Fields
 ###### protected ushort m_buildingID
 
+## Constructors
+###### public BuildingInstanceActivationInfo([GuideInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo) guideInfo, ushort buildingID)
+
 ## Methods
 ###### public string GetName()
 

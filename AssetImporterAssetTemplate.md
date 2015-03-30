@@ -43,6 +43,9 @@
 
 ###### public bool loadExistingDecoration { get; }
 
+## Constructors
+###### static AssetImporterAssetTemplate()
+
 ## Methods
 ###### public void Reset()
 

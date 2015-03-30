@@ -4,6 +4,9 @@
 ## Fields
 ###### protected [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) m_netInfo
 
+## Constructors
+###### public NetTypeActivationInfo([GuideInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo) guideInfo, [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) netInfo)
+
 ## Methods
 ###### public string GetName()
 

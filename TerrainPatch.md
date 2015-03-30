@@ -51,6 +51,9 @@
 
 ###### public bool m_waterInitialized
 
+## Constructors
+###### public TerrainPatch(int x, int z)
+
 ## Methods
 ###### public void DestroyPatch()
 

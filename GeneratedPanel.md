@@ -23,6 +23,9 @@
 
 ###### public static [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) advancedDetailTooltipBox { get; }
 
+## Constructors
+###### static GeneratedPanel()
+
 ## Methods
 ###### public void CleanPanel()
 

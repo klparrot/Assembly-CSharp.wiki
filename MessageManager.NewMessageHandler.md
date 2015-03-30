@@ -3,6 +3,9 @@
 **Implements**: ICloneable  
 **Implements**: ISerializable  
 
+## Constructors
+###### public NewMessageHandler(object object, IntPtr method)
+
 ## Methods
 ###### public void Invoke([IChirperMessage](https://github.com/cities-skylines/ICities/wiki/ICities.IChirperMessage) message)
 

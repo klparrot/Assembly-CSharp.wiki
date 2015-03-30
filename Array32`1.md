@@ -9,6 +9,9 @@
 
 ###### private uint[] m_unusedItems
 
+## Constructors
+###### public Array32`1(uint arraySize)
+
 ## Methods
 ###### public bool CreateItem(out uint item)
 

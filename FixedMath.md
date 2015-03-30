@@ -5,6 +5,9 @@
 
 ###### private static long[] arcsinTable
 
+## Constructors
+###### static FixedMath()
+
 ## Methods
 ###### public static float FixedToFloat(int value)
 

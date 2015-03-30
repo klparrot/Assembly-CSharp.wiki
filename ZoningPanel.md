@@ -9,6 +9,9 @@
 
 ###### public [UIVerticalAlignment](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIVerticalAlignment) buttonsAlignment { get; }
 
+## Constructors
+###### static ZoningPanel()
+
 ## Methods
 ###### public static bool IsZoningPossible()
 

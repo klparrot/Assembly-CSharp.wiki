@@ -4,6 +4,9 @@
 ## Fields
 ###### protected [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) m_service
 
+## Constructors
+###### public ServiceTypeActivationInfo([GuideInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo) guideInfo, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
+
 ## Methods
 ###### public string GetName()
 

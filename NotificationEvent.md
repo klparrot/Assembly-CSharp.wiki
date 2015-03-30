@@ -14,6 +14,13 @@
 
 ###### public const int TypeCount = 22
 
+## Constructors
+###### public NotificationEvent([Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type, Vector3 position, float scale)
+
+###### public NotificationEvent([Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type, Vector3 position, float scale, float delay)
+
+###### public NotificationEvent([Type](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent.Type) type, [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) notifications, Vector3 position, float scale)
+
 ## Methods
 ###### public bool UpdateEvent(float deltaTime)
 

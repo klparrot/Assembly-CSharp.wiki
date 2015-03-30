@@ -4,6 +4,9 @@
 ## Fields
 ###### private const string kFormat = {0:N0}
 
+## Constructors
+###### public UIPopulationWrapper(uint def)
+
 ## Methods
 ###### public void Check(uint newVal)
 

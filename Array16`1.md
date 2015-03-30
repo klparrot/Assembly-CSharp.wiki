@@ -9,6 +9,9 @@
 
 ###### private ushort[] m_unusedItems
 
+## Constructors
+###### public Array16`1(uint arraySize)
+
 ## Methods
 ###### public bool CreateItem(out ushort item)
 

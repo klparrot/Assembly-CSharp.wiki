@@ -99,6 +99,9 @@
 
 ###### public static float LevelOfDetailFactor2 { get; }
 
+## Constructors
+###### static RenderManager()
+
 ## Methods
 ###### protected void Awake()
 

@@ -15,6 +15,9 @@
 
 ###### public string currentTheme { get; set; }
 
+## Constructors
+###### public LoadingWrapper([LoadingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager) loadingManager)
+
 ## Methods
 ###### private void GetImplementations()
 

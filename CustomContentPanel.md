@@ -14,6 +14,9 @@
 
 ###### private static string kAssetEntryTemplate
 
+## Constructors
+###### static CustomContentPanel()
+
 ## Methods
 ###### public void OpenWorkshopInSteam()
 

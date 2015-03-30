@@ -12,3 +12,8 @@
 
 ###### public string group { get; set; }
 
+## Constructors
+###### public CustomizablePropertyAttribute(string name)
+
+###### public CustomizablePropertyAttribute(string name, string group)
+

@@ -41,6 +41,9 @@
 
 ###### public string editorCategory { get; }
 
+## Constructors
+###### static PrefabInfo()
+
 ## Methods
 ###### public void InitializePrefab()
 

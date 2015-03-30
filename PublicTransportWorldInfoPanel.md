@@ -40,6 +40,9 @@
 
 ###### private static string[] sLineType
 
+## Constructors
+###### static PublicTransportWorldInfoPanel()
+
 ## Methods
 ###### protected void Start()
 

@@ -95,6 +95,9 @@
 
 ###### public [Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) HighlightPolicy { get; set; }
 
+## Constructors
+###### static DistrictManager()
+
 ## Methods
 ###### private void RequestCharacterInfo()
 

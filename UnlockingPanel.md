@@ -115,6 +115,9 @@
 
 ###### public float milestoneProgress { get; }
 
+## Constructors
+###### static UnlockingPanel()
+
 ## Methods
 ###### private void SetCurrentMilestone()
 

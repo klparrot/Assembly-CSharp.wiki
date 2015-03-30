@@ -67,6 +67,9 @@
 
 ###### public static bool lastPublished { set; }
 
+## Constructors
+###### static SaveMapPanel()
+
 ## Methods
 ###### protected void Awake()
 

@@ -3,6 +3,9 @@
 **Implements**: ICloneable  
 **Implements**: ISerializable  
 
+## Constructors
+###### public IntroLoadedHandler(object object, IntPtr method)
+
 ## Methods
 ###### public void Invoke()
 

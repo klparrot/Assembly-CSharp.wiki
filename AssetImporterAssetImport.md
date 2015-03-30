@@ -87,6 +87,9 @@
 
 ###### public int showGrid { get; set; }
 
+## Constructors
+###### static AssetImporterAssetImport()
+
 ## Methods
 ###### public void Reset()
 

@@ -12,6 +12,9 @@
 
 ###### public static int m_canCreateInstances
 
+## Constructors
+###### static PrefabPool()
+
 ## Methods
 ###### public void Initialize([PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) prefabInfo)
 

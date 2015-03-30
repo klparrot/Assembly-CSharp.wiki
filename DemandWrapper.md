@@ -7,6 +7,9 @@
 ## Properties
 ###### public [IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
 
+## Constructors
+###### public DemandWrapper([ZoneManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneManager) zoneManager)
+
 ## Methods
 ###### private void GetImplementations()
 

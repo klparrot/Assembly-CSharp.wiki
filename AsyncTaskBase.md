@@ -24,6 +24,9 @@
 
 ###### public bool failed { get; }
 
+## Constructors
+###### public AsyncTaskBase(string taskName)
+
 ## Methods
 ###### private IEnumerator WaitCoroutine()
 

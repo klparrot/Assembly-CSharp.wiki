@@ -41,6 +41,9 @@
 
 ###### public static [ChirpPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ChirpPanel) instance { get; }
 
+## Constructors
+###### static ChirpPanel()
+
 ## Methods
 ###### public void Expand()
 

@@ -9,6 +9,9 @@
 
 ###### public bool isExecuting { get; }
 
+## Constructors
+###### public AsyncTaskWrapper(string taskName, Task[] task)
+
 ## Methods
 ###### public void Execute()
 

@@ -9,6 +9,9 @@
 ## Properties
 ###### public [IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
 
+## Constructors
+###### public SerializableDataWrapper([SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager) simulationManager)
+
 ## Methods
 ###### private void GetImplementations()
 

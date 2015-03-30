@@ -36,6 +36,9 @@
 
 ###### private static FastList\<[ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo)\> m_subProgress
 
+## Constructors
+###### static MilestoneInfo()
+
 ## Methods
 ###### private void OnEnable()
 

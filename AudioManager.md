@@ -84,6 +84,9 @@
 
 ###### public bool MuteAll { get; set; }
 
+## Constructors
+###### static AudioManager()
+
 ## Methods
 ###### protected void Awake()
 

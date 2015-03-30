@@ -87,6 +87,9 @@
 
 ###### public bool isVisible { get; }
 
+## Constructors
+###### static CityInfoPanel()
+
 ## Methods
 ###### private void Awake()
 

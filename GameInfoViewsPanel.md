@@ -8,6 +8,9 @@
 
 ###### private static PositionData`1[] kResources
 
+## Constructors
+###### static GameInfoViewsPanel()
+
 ## Methods
 ###### public void RefreshPanel()
 

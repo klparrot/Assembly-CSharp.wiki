@@ -129,6 +129,9 @@
 
 ###### public int Length { get; set; }
 
+## Constructors
+###### static Building()
+
 ## Methods
 ###### public void RenderInstance([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort buildingID, int layerMask)
 

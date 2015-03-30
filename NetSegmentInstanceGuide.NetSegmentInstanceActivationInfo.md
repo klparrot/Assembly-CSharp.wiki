@@ -4,6 +4,9 @@
 ## Fields
 ###### protected ushort m_segmentID
 
+## Constructors
+###### public NetSegmentInstanceActivationInfo([GuideInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo) guideInfo, ushort segmentID)
+
 ## Methods
 ###### public string GetName()
 

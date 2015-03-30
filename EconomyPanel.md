@@ -171,6 +171,9 @@
 
 ###### public bool isVisible { get; }
 
+## Constructors
+###### static EconomyPanel()
+
 ## Methods
 ###### private void OnTooltipIndustrialTotal([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 

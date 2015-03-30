@@ -4,6 +4,9 @@
 ## Fields
 ###### protected [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) m_buildingInfo
 
+## Constructors
+###### public BuildingTypeActivationInfo([GuideInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo) guideInfo, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) buildingInfo)
+
 ## Methods
 ###### public string GetName()
 

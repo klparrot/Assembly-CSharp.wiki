@@ -17,6 +17,9 @@
 
 ###### public [ExportHeightmapPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ExportHeightmapPanel) exportHeightmapsPanel { get; }
 
+## Constructors
+###### static MapEditorMainToolbar()
+
 ## Methods
 ###### protected void OnEnable()
 

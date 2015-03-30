@@ -12,6 +12,9 @@
 
 ###### private static float kCapacityInterval
 
+## Constructors
+###### static WaterOptionPanel()
+
 ## Methods
 ###### public void Show()
 

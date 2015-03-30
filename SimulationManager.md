@@ -83,6 +83,9 @@
 
 ###### public int FinalSimulationSpeed { get; }
 
+## Constructors
+###### static SimulationManager()
+
 ## Methods
 ###### private void Awake()
 

@@ -34,6 +34,13 @@
 
 ###### public double expenses { get; }
 
+## Constructors
+###### public IncomeExpensesPoll([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, string incomeFieldName, string expensesFieldName)
+
+###### public IncomeExpensesPoll([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, string incomeFieldName, string expensesFieldName)
+
+###### public IncomeExpensesPoll([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level, string incomeFieldName, string expensesFieldName)
+
 ## Methods
 ###### public void Poll(string moneyFormat, CultureInfo moneyLocale)
 

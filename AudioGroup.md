@@ -15,6 +15,9 @@
 
 ###### public float m_totalVolume
 
+## Constructors
+###### public AudioGroup(int maxActiveCount, [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) volume)
+
 ## Methods
 ###### public void Reset()
 

@@ -10,6 +10,9 @@
 ## Properties
 ###### public string result { get; }
 
+## Constructors
+###### public UIWrapper`1(T def)
+
 ## Methods
 ###### public void Check(T newVal)
 

@@ -19,6 +19,9 @@
 
 ###### public [MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer) m_layers
 
+## Constructors
+###### public MegaRenderGroup(int x, int z)
+
 ## Methods
 ###### public void ReleaseGroup()
 

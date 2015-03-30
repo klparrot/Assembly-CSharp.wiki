@@ -6,6 +6,9 @@
 
 ###### private static Dictionary\<string, [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass)\> m_classDict
 
+## Constructors
+###### static ItemClassCollection()
+
 ## Methods
 ###### private void Awake()
 

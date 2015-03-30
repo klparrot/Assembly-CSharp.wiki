@@ -45,6 +45,9 @@
 
 ###### public static string brushesPath { get; }
 
+## Constructors
+###### static BrushOptionPanel()
+
 ## Methods
 ###### public void OpenFolder()
 

@@ -53,6 +53,9 @@
 
 ###### public int selectedIndex { get; set; }
 
+## Constructors
+###### static GeneratedScrollPanel()
+
 ## Methods
 ###### protected bool IsCategoryValid(string target, bool ignore)
 

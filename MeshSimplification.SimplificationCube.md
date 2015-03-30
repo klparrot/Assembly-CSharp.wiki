@@ -6,6 +6,11 @@
 
 ###### public static Int32[,] dirLookup
 
+## Constructors
+###### public SimplificationCube(Int32[,] data)
+
+###### static SimplificationCube()
+
 ## Methods
 ###### public int GetTypeID()
 

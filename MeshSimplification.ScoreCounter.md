@@ -3,6 +3,9 @@
 **Implements**: ICloneable  
 **Implements**: ISerializable  
 
+## Constructors
+###### public ScoreCounter(object object, IntPtr method)
+
 ## Methods
 ###### public int Invoke(int[] pos)
 

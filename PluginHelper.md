@@ -3,6 +3,9 @@
 ## Fields
 ###### private static PublishedFileId[] kDeprecatedIDs
 
+## Constructors
+###### static PluginHelper()
+
 ## Methods
 ###### public static void ValidatePlugins()
 

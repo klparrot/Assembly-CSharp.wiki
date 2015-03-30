@@ -30,6 +30,9 @@
 
 ###### private static string kScrollableSubPanelTemplate
 
+## Constructors
+###### static MainToolbar()
+
 ## Methods
 ###### protected void Awake()
 
