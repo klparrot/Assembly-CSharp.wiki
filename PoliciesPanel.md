@@ -92,17 +92,3 @@
 
 ###### private void SpawnPolicyEntry([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) container, string name, string unlockText, bool isEnabled)
 
-###### private void <UpdateColor>m__7D(float val)
-
-###### private void <UpdateColor>m__7E()
-
-###### private void <Show>m__80(float val)
-
-###### private void <Hide>m__81(float val)
-
-###### private void <Hide>m__82()
-
-###### private void <SpawnPolicyEntry>m__83([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) sender, [UITooltipEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITooltipEventParameter) p)
-
-###### private void <UpdateColor>m__84(float val)
-

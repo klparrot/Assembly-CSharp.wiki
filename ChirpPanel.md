@@ -90,21 +90,3 @@
 
 ###### public void AddEntry([IChirperMessage](https://github.com/cities-skylines/ICities/wiki/ICities.IChirperMessage) message, bool noAudio)
 
-###### private void <Show>m__6A(float val)
-
-###### private void <Show>m__6B()
-
-###### private void <Hide>m__6C(float val)
-
-###### private void <Hide>m__6D()
-
-###### private void <Hide>m__6E(float val)
-
-###### private void <Hide>m__6F()
-
-###### private void <Show>m__70(float val)
-
-###### private void <Hide>m__71(float val)
-
-###### private void <Hide>m__72()
-

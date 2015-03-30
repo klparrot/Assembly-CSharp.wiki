@@ -190,12 +190,6 @@
 
 ###### private string GenerateName(int district)
 
-###### private static void <SetDistrictPolicy>m__A()
-
-###### private static void <CreateDistrict>m__B()
-
-###### private static void <CheckUniquePolicies>m__C()
-
 ###### string ISimulationManager.GetName()
 
 ###### [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()

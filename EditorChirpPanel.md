@@ -79,35 +79,3 @@
 
 ###### private void UpdateHeader()
 
-###### private void <ShowHeader>m__F3(float val)
-
-###### private void <ShowHeader>m__F4(float val)
-
-###### private void <HideHeader>m__F5(float val)
-
-###### private void <HideHeader>m__F6()
-
-###### private void <HideHeader>m__F7(float val)
-
-###### private void <HideHeader>m__F8()
-
-###### private void <Show>m__F9(float val)
-
-###### private void <Show>m__FA(float val)
-
-###### private void <Show>m__FB()
-
-###### private void <Hide>m__FC(float val)
-
-###### private void <Hide>m__FD()
-
-###### private void <Hide>m__FE(float val)
-
-###### private void <Hide>m__FF()
-
-###### private void <Show>m__100(float val)
-
-###### private void <Hide>m__101(float val)
-
-###### private void <Hide>m__102()
-

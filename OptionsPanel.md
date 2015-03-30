@@ -234,17 +234,3 @@
 
 ###### private void RefreshColorCorrectionLUTs()
 
-###### private void <InitializeQualityOptions>m__BE([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
-
-###### private void <InitializeQualityOptions>m__BF([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
-
-###### private void <InitializeQualityOptions>m__C0([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
-
-###### private void <InitializeQualityOptions>m__C1([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
-
-###### private void <InitializeQualityOptions>m__C2([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
-
-###### private void <InitializeQualityOptions>m__C3([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int i)
-
-###### private static void <OnClearConfiguration>m__C6([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
-

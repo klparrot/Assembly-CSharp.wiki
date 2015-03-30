@@ -208,13 +208,3 @@
 
 ###### private void OnKeyDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
 
-###### private void <RefreshAssetList>m__27()
-
-###### private static Color32 <CreateThumbnails>m__2A(Color32 c)
-
-###### private static Color32 <CreateThumbnails>m__2B(Color32 c)
-
-###### private static Color32 <CreateThumbnails>m__2C(Color32 c)
-
-###### private static Color32 <CreateThumbnails>m__2D(Color32 c)
-

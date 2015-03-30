@@ -46,5 +46,3 @@
 
 ###### private void UnlockAreaImpl(int x, int z, bool requireMoney)
 
-###### private static void <set_maxAreaCount>m__145()
-

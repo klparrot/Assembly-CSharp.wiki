@@ -81,11 +81,3 @@
 
 ###### public void ShowEconomyPanel(int tabIndex)
 
-###### private static void <Awake>m__1F([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) p, int i)
-
-###### private void <OnBulldozerStateChanged>m__20(float val)
-
-###### private void <OnBulldozerStateChanged>m__21(float val)
-
-###### private void <OnBulldozerStateChanged>m__22()
-

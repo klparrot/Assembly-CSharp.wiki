@@ -69,15 +69,3 @@
 
 ###### private void InitTexts()
 
-###### private void <StopScrolling>m__60(float val)
-
-###### private void <StopScrolling>m__61()
-
-###### private void <StartScrolling>m__62(float val)
-
-###### private void <OnKeyDown>m__63(float val)
-
-###### private void <OnKeyDown>m__64(float val)
-
-###### private void <OnKeyDown>m__65(float val)
-

@@ -85,5 +85,3 @@
 
 ###### private void SetAssetInternal(string folder)
 
-###### private void <Refresh>m__EB()
-

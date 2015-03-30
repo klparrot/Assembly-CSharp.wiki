@@ -11,5 +11,3 @@
 
 ###### protected void UpdatePanel()
 
-###### private static void <Start>m__78([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) sender, int id)
-

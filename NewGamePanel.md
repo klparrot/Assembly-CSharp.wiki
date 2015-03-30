@@ -109,15 +109,3 @@
 
 ###### public void OnKeyDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
 
-###### private void <Awake>m__B6([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, string t)
-
-###### private void <OnMapSelectionChanged>m__B7(float val)
-
-###### private void <OnMapSelectionChanged>m__B8(float val)
-
-###### private void <OnMapSelectionChanged>m__B9(float val)
-
-###### private void <OnMapSelectionChanged>m__BA(float val)
-
-###### private void <OnMapSelectionChanged>m__BB(float val)
-

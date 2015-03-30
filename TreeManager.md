@@ -118,8 +118,6 @@
 
 ###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
-###### private void <UpdateData>m__14E()
-
 ###### string ISimulationManager.GetName()
 
 ###### [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()

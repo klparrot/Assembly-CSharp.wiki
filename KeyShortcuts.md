@@ -21,11 +21,3 @@
 
 ###### protected void SimulationSpeed3()
 
-###### private static void <SimulationPause>m__4F()
-
-###### private static void <SimulationSpeed1>m__50()
-
-###### private static void <SimulationSpeed2>m__51()
-
-###### private static void <SimulationSpeed3>m__52()
-

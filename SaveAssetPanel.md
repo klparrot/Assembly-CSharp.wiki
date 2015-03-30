@@ -86,7 +86,3 @@
 
 ###### public void OpenSnapshotFolders()
 
-###### private void <Refresh>m__5B()
-
-###### private void <OnSave>m__5C([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
-

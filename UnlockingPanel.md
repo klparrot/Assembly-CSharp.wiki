@@ -210,15 +210,3 @@
 
 ###### public void OnClosed()
 
-###### private static void <ShowModal>m__9A()
-
-###### private void <Show>m__9C(float val)
-
-###### private static void <Hide>m__9E()
-
-###### private static void <Hide>m__9F()
-
-###### private void <Hide>m__A0(float val)
-
-###### private void <Hide>m__A1()
-

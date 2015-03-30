@@ -18,9 +18,3 @@
 
 ###### protected string VerifyExtension(string fileName, string desiredExtension)
 
-###### private static int <Sort>m__113(FileInfo a, FileInfo b)
-
-###### private static int <Sort>m__114(FileInfo a, FileInfo b)
-
-###### private static int <Sort>m__115(FileInfo a, FileInfo b)
-

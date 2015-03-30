@@ -27,7 +27,3 @@
 
 ###### private void RefreshFeed()
 
-###### private void <SetFeed>m__BC([Request](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.HTTP.Request) request)
-
-###### private void <RefreshFeed>m__BD([Request](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.HTTP.Request) request)
-

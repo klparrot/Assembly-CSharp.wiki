@@ -17,5 +17,3 @@
 
 ###### protected void OnButtonClicked([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp)
 
-###### private void <Start>m__8B([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) sender, bool visible)
-

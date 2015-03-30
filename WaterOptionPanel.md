@@ -25,9 +25,3 @@
 
 ###### private void Awake()
 
-###### private void <Awake>m__12D([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) sender, float value)
-
-###### private void <Awake>m__12E([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) sender, string s)
-
-###### private void <Awake>m__12F([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) sender, string s)
-

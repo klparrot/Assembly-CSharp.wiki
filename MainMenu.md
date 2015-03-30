@@ -85,5 +85,3 @@
 
 ###### public void OnLoadPanelClosed([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
 
-###### private void <Exit>m__B2([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
-

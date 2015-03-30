@@ -23,7 +23,3 @@
 
 ###### public void OnReject()
 
-###### private static void <OnVisibilityChanged>m__A9()
-
-###### private static void <OnVisibilityChanged>m__AA()
-

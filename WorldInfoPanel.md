@@ -75,5 +75,3 @@
 
 ###### private void LateUpdate()
 
-###### private static bool <GetEnumerableOfType`1>m__A4(Type t)
-

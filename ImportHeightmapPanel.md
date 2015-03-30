@@ -75,23 +75,3 @@
 
 ###### private IEnumerator LoadHeightMap16(byte[] heightmap)
 
-###### private void <Refresh>m__11D()
-
-###### private void <Show>m__11E(float val)
-
-###### private void <Hide>m__11F(float val)
-
-###### private void <Hide>m__120()
-
-###### private void <AssignPreview>m__121(float val)
-
-###### private void <ShowError>m__124(float val)
-
-###### private void <LoadSelected>m__125(float val)
-
-###### private void <LoadSelected>m__126()
-
-###### private void <LoadSelected>m__127(float val)
-
-###### private void <LoadSelected>m__128()
-

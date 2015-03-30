@@ -33,9 +33,3 @@
 
 ###### private void Awake()
 
-###### private static void <Awake>m__5(string v)
-
-###### private static void <Awake>m__6(string v)
-
-###### private static void <Awake>m__7(string v)
-

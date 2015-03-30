@@ -104,10 +104,6 @@
 
 ###### private string GenerateName(ushort lineID)
 
-###### private static void <CreateLine>m__14C()
-
-###### private static void <CreateLine>m__14D()
-
 ###### string ISimulationManager.GetName()
 
 ###### [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()

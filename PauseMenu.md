@@ -69,27 +69,3 @@
 
 ###### private void Quit()
 
-###### private static void <OnVisibilityChanged>m__D7()
-
-###### private static void <OnVisibilityChanged>m__D8()
-
-###### private void <LoadAsset>m__D9([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
-
-###### private void <NewAsset>m__DA([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
-
-###### private void <SaveAsset>m__DB([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
-
-###### private void <LoadGame>m__DC([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
-
-###### private void <SaveGame>m__DD([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
-
-###### private void <NewMap>m__DE([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
-
-###### private void <LoadMap>m__DF([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
-
-###### private void <SaveMap>m__E0([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
-
-###### private void <Quit>m__E1([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
-
-###### private void <NewMap>m__E2([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp2, int ret2)
-

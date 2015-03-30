@@ -77,13 +77,3 @@
 
 ###### public void OnApply()
 
-###### private void <Refresh>m__116()
-
-###### private void <Show>m__117(float val)
-
-###### private void <Hide>m__118(float val)
-
-###### private void <Hide>m__119()
-
-###### private void <AssignPreview>m__11A(float val)
-

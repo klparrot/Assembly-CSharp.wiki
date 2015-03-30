@@ -28,9 +28,3 @@
 
 ###### private void Update()
 
-###### private void <set_internalActiveTask>m__AF(float val)
-
-###### private void <set_internalActiveTask>m__B0(float val)
-
-###### private void <set_internalActiveTask>m__B1()
-

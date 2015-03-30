@@ -101,5 +101,3 @@
 
 ###### private static bool IsTransportService([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
 
-###### private static void <OnToolGUI>m__146()
-

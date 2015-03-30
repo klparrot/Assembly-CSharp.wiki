@@ -208,12 +208,6 @@
 
 ###### private void Update()
 
-###### private void <Show>m__73(float val)
-
-###### private void <Hide>m__75(float val)
-
-###### private void <Hide>m__76()
-
 ###### private IEnumerator TakeLoanSim(int index, int amount, int interest, int length)
 
 ###### private IEnumerator PayLoanNow(int index)

@@ -152,8 +152,6 @@
 
 ###### private Bounds GetFreeBounds()
 
-###### private static void <UnlockArea>m__13B()
-
 ###### string ISimulationManager.GetName()
 
 ###### [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()

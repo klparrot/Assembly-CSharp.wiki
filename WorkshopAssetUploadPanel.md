@@ -91,5 +91,3 @@
 
 ###### private void SetAssetInternal([Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) asset)
 
-###### private void <Refresh>m__EA()
-

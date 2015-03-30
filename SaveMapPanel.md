@@ -112,7 +112,3 @@
 
 ###### private static string GetSavePathName(string saveName)
 
-###### private void <Refresh>m__10A()
-
-###### private void <OnSave>m__10B([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int ret)
-

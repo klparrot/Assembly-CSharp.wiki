@@ -97,5 +97,3 @@
 
 ###### private int GetCarProbability([AgeGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgeGroup) ageGroup)
 
-###### private static void <FinishSchoolOrWork>m__9()
-

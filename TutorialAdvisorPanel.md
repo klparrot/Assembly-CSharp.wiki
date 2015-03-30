@@ -86,11 +86,3 @@
 
 ###### private void OnKeyDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
 
-###### private void <Show>m__8D(float val)
-
-###### private void <Hide>m__8E(float val)
-
-###### private void <Hide>m__8F()
-
-###### private void <OnMouseHover>m__90(float val)
-

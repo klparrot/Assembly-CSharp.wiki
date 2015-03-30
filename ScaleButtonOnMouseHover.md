@@ -17,7 +17,3 @@
 
 ###### public void OnMouseLeave([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) component, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
-###### private void <OnMouseEnter>m__134(float val)
-
-###### private void <OnMouseLeave>m__135(float val)
-

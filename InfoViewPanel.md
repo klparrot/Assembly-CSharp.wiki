@@ -31,5 +31,3 @@
 
 ###### protected void UpdatePanel()
 
-###### private void <Start>m__77([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, bool v)
-

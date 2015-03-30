@@ -94,16 +94,6 @@
 
 ###### public bool Unlocked([InfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.InfoMode) infoMode)
 
-###### private void <UnlockAllProgressionMilestones>m__14F()
-
-###### private void <UnlockAllMonumentMilestones>m__150()
-
-###### private void <UnlockAllWonderMilestones>m__151()
-
-###### private void <CheckMilestone>m__152()
-
-###### private void <LateUpdateData>m__156()
-
 ###### string ISimulationManager.GetName()
 
 ###### [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()

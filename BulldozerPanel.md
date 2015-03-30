@@ -18,9 +18,3 @@
 
 ###### protected void OnHide()
 
-###### private void <OnShow>m__86(float val)
-
-###### private void <OnHide>m__87(float val)
-
-###### private void <OnHide>m__88()
-

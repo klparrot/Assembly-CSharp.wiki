@@ -54,5 +54,3 @@
 
 ###### public void OnCreate()
 
-###### private void <Refresh>m__5A([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
-

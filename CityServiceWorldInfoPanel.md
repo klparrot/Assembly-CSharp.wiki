@@ -62,9 +62,3 @@
 
 ###### public void OnRelocateBuilding()
 
-###### private void <TempHide>m__A5(float val)
-
-###### private void <TempHide>m__A6()
-
-###### private void <TempShow>m__A7(float val)
-

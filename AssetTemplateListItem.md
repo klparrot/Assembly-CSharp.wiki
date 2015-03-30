@@ -57,5 +57,3 @@
 
 ###### private void UpdateState([ButtonState](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton.ButtonState) s)
 
-###### private void <Awake>m__4E([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, [ButtonState](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton.ButtonState) s)
-

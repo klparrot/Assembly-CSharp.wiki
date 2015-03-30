@@ -47,17 +47,3 @@
 
 ###### public void OnKeyDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
 
-###### private void <Awake>m__CD([Account](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.HTTP.Paradox.Account) account, string unused)
-
-###### private void <Show>m__CE(float val)
-
-###### private void <Hide>m__CF(float val)
-
-###### private void <Hide>m__D0()
-
-###### private void <Collapse>m__D1(float val)
-
-###### private void <Collapse>m__D2(float val)
-
-###### private void <OnCreate>m__D5([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) c, int r)
-
