@@ -9,14 +9,17 @@
 ###### public bool m_fullDemand
 
 ###### public [Array16](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array16`1)\<[ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock)\> m_blocks
+All actual zone blocks.
 
 ###### public [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock)\> m_cachedBlocks
 
 ###### public ulong[] m_updatedBlocks
+Bitmask of updated zone blocks. The size of this array is ```MAX_BLOCK_COUNT / 64```.
 
 ###### public bool m_blocksUpdated
 
 ###### public ushort[] m_zoneGrid
+A lookup table used to map a position to ```m_blocks```. One grid location can hold multiple zone blocks, using ```ZoneBlock.m_nextGridBlock``` until the function returns ```0``` will get you all block ids.
 
 ###### public int[] m_tmpXBuffer
 
@@ -51,16 +54,39 @@
 ###### public [GenericGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericGuide) m_zonesNotUsed
 
 ###### public [DemandWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/DemandWrapper) m_DemandWrapper
+Wrapper for demand calculation in a zone, allows mods to implement [IDemandExtension](https://github.com/cities-skylines/ICities/wiki/ICities.IDemandExtension) to manage custom demands.
 
 ###### public const int MAX_BLOCK_COUNT = 32768
+The maximum amount of zones that can be created at any single time.
 
 ###### public const int MAX_MAP_BLOCKS = 16384
+The maximum number of zone blocks usable in the map editor.
 
 ###### public const int MAX_ASSET_BLOCKS = 4096
+The maximum number of zone blocks usable in the asset editor.
 
 ###### public const float ZONEGRID_CELL_SIZE = 64
+The size of an individual element in ```m_zoneGrid```, see below for calculations.
 
 ###### public const int ZONEGRID_RESOLUTION = 150
+The width and height of ```m_zoneGrid```, the position of a single zone block can be calculated with 
+
+```
+int x = (int)(((double)vector.x - 46.0) / ZONEGRID_CELL_SIZE + ZONEGRID_RESOLUTION / 2.0f);
+int y = (int)(((double)vector.y - 46.0) / ZONEGRID_CELL_SIZE + ZONEGRID_RESOLUTION / 2.0f);
+ushort cellId = ZoneManager.instance1.m_zoneGrid[y * ZONEGRID_RESOLUTION + x];
+```
+
+Since multiple zone blocks can exist within one grid cell, this is typically used in a pattern:
+
+```
+while(cellId != 0)
+{
+	ZoneBlock block = m_blocks.m_buffer[cellId];
+	// ... some more
+	cellId = block.m_nextGridBlock;
+}
+```
 
 ## Methods
 ###### protected void Awake()
