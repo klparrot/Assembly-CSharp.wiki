@@ -1,5 +1,5 @@
 # public class [MessageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager)
-**Base Class**: SimulationManagerBase\<[MessageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager), [MessageController](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageController)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[MessageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageManager), [MessageController](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageController)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
@@ -78,7 +78,7 @@
 
 ###### private bool CheckRandomMessage(int index, out string id, out int delay, out [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) problem)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 

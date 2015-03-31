@@ -1,5 +1,5 @@
 # public class [PathManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathManager)
-**Base Class**: SimulationManagerBase\<[PathManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathManager), [PathProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[PathManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathManager), [PathProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
@@ -7,7 +7,7 @@
 
 ###### public int m_renderPathGizmo
 
-###### public Array32\<[PathUnit](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit)\> m_pathUnits
+###### public [Array32](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array32`1)\<[PathUnit](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit)\> m_pathUnits
 
 ###### public object m_bufferLock
 
@@ -50,7 +50,7 @@
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### string ISimulationManager.GetName()
 

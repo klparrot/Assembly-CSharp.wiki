@@ -125,7 +125,7 @@
 
 ###### private bool FilterWonders([AssetFilter](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel.AssetFilter) filter, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info)
 
-###### private PoolList\<[PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)\> CollectAssets([AssetFilter](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel.AssetFilter) filter, Comparison\<[PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)\> comparison, bool ignoreCategories)
+###### private [PoolList](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PoolList`1)\<[PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)\> CollectAssets([AssetFilter](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedScrollPanel.AssetFilter) filter, Comparison\<[PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)\> comparison, bool ignoreCategories)
 
 ###### private void CreateAssetItem([PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) info)
 

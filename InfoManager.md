@@ -1,5 +1,5 @@
 # public class [InfoManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager)
-**Base Class**: SimulationManagerBase\<[InfoManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager), [InfoProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[InfoManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager), [InfoProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
@@ -43,7 +43,7 @@
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### string ISimulationManager.GetName()
 

@@ -47,9 +47,9 @@
 
 ###### protected int GetCategoryOrder(string name)
 
-###### private void AddGroup(PoolList\<[GroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupInfo)\> groupItems, [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) info)
+###### private void AddGroup([PoolList](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PoolList`1)\<[GroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupInfo)\> groupItems, [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) info)
 
-###### private PoolList\<[GroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupInfo)\> CollectAssets([GroupFilter](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupFilter) filter, Comparison\<[GroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupInfo)\> comparison)
+###### private [PoolList](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PoolList`1)\<[GroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupInfo)\> CollectAssets([GroupFilter](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupFilter) filter, Comparison\<[GroupInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GeneratedGroupPanel.GroupInfo)\> comparison)
 
 ###### public void PopulateGroups()
 

@@ -22,13 +22,13 @@
 
 ###### private static string kProblemIconTemplate
 
-###### private static PositionData`1[] kNotificationsNormal
+###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kNotificationsNormal
 
-###### private static PositionData`1[] kNotificationsMajor
+###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kNotificationsMajor
 
-###### private static PositionData`1[] kNotificationsFatal
+###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kNotificationsFatal
 
-###### private static PositionData`1[] kNotifications
+###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kNotifications
 
 ## Properties
 ###### public string buildingName { get; }

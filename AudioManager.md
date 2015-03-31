@@ -1,5 +1,5 @@
 # public class [AudioManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager)
-**Base Class**: SimulationManagerBase\<[AudioManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager), [AudioProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[AudioManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager), [AudioProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioProperties)\>  
 **Implements**: [IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)  
 
 ## Fields
@@ -27,7 +27,7 @@
 
 ###### private float[] m_subServiceProximity
 
-###### private FastList\<[SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.SimulationEvent)\> m_eventBuffer
+###### private [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.SimulationEvent)\> m_eventBuffer
 
 ###### private string m_audioLocation
 
@@ -67,7 +67,7 @@
 
 ###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_musicAudioVolume
 
-###### private static FastList\<[IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)\> m_audibles
+###### private static [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)\> m_audibles
 
 ###### public const int STREAM_BUFFER_SIZE = 65536
 

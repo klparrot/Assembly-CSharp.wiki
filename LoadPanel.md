@@ -1,5 +1,5 @@
 # public class [LoadPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadPanel)
-**Base Class**: LoadSavePanelBase\<[SaveGameMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SaveGameMetaData)\>  
+**Base Class**: [LoadSavePanelBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadSavePanelBase`1)\<[SaveGameMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SaveGameMetaData)\>  
 
 ## Fields
 ###### public string m_forceEnvironment

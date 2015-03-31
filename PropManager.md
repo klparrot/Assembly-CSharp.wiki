@@ -1,5 +1,5 @@
 # public class [PropManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropManager)
-**Base Class**: SimulationManagerBase\<[PropManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropManager), [PropProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[PropManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropManager), [PropProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 **Implements**: [ITerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ITerrainManager)  
@@ -9,7 +9,7 @@
 
 ###### public int m_infoCount
 
-###### public Array16\<[PropInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInstance)\> m_props
+###### public [Array16](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array16`1)\<[PropInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInstance)\> m_props
 
 ###### public ulong[] m_updatedProps
 
@@ -133,7 +133,7 @@
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### string ISimulationManager.GetName()
 

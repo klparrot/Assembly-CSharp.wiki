@@ -1,5 +1,5 @@
 # public class [BuildingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingManager)
-**Base Class**: SimulationManagerBase\<[BuildingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingManager), [BuildingProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[BuildingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingManager), [BuildingProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingProperties)\>  
 **Implements**: [IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
@@ -14,7 +14,7 @@
 
 ###### public bool m_firesDisabled
 
-###### public Array16\<[Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building)\> m_buildings
+###### public [Array16](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array16`1)\<[Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building)\> m_buildings
 
 ###### public ulong[] m_updatedBuildings
 
@@ -106,9 +106,9 @@
 
 ###### private bool m_areaBuildingsDirty
 
-###### private FastList`1[] m_serviceBuildings
+###### private [FastList`1[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1) m_serviceBuildings
 
-###### private FastList\<ushort\> m_outsideConnections
+###### private [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<ushort\> m_outsideConnections
 
 ###### private [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_highlightMesh
 
@@ -183,13 +183,13 @@
 
 ###### public void RemoveServiceBuilding(ushort building, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
 
-###### public FastList\<ushort\> GetServiceBuildings([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
+###### public [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<ushort\> GetServiceBuildings([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
 
 ###### public void AddOutsideConnection(ushort buildingID)
 
 ###### public void RemoveOutsideConnection(ushort buildingID)
 
-###### public FastList\<ushort\> GetOutsideConnections()
+###### public [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<ushort\> GetOutsideConnections()
 
 ###### private void InitializeBuilding(ushort building, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
 
@@ -263,7 +263,7 @@
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public void UpdateBuildingColors(ushort building)
 

@@ -80,9 +80,9 @@
 
 ###### private static string kPolicyEntryTemplate
 
-###### private static PositionData`1[] kPolicies
+###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kPolicies
 
-###### private static PositionData`1[] kIndustryPolicies
+###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kIndustryPolicies
 
 ## Constructors
 ###### static DistrictWorldInfoPanel()

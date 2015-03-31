@@ -2,25 +2,25 @@
 **Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields
-###### private PositionData`1[] kFeatures
+###### private [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kFeatures
 
-###### private PositionData`1[] kMonumentsFeatures
+###### private [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kMonumentsFeatures
 
-###### private PositionData`1[] kServices
+###### private [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kServices
 
-###### private PositionData`1[] kSubServices
+###### private [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kSubServices
 
-###### private PositionData`1[] kZones
+###### private [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kZones
 
-###### private PositionData`1[] kIndustryPolicies
+###### private [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kIndustryPolicies
 
-###### private PositionData`1[] kServicesPolicies
+###### private [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kServicesPolicies
 
-###### private PositionData`1[] kTaxationPolicies
+###### private [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kTaxationPolicies
 
-###### private PositionData`1[] kCityPlanningPolicies
+###### private [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kCityPlanningPolicies
 
-###### private PositionData`1[] kPolicyTypes
+###### private [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kPolicyTypes
 
 ###### private int m_CurrentMonumentCategory
 
@@ -169,15 +169,15 @@
 
 ###### private void AddUnlockItem(string template, [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) prefabInfo)
 
-###### private void AddUnlockService(string template, PositionData\<[Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies)\> policy)
+###### private void AddUnlockService(string template, [PositionData](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1)\<[Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies)\> policy)
 
-###### private void AddUnlockService(string template, PositionData\<[Types](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Types)\> type)
+###### private void AddUnlockService(string template, [PositionData](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1)\<[Types](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Types)\> type)
 
-###### private void AddUnlockService(string template, PositionData\<[Feature](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager.Feature)\> feature)
+###### private void AddUnlockService(string template, [PositionData](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1)\<[Feature](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager.Feature)\> feature)
 
-###### private void AddUnlockService(string template, PositionData\<[Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service)\> service)
+###### private void AddUnlockService(string template, [PositionData](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1)\<[Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service)\> service)
 
-###### private void AddUnlockService(string template, PositionData\<[SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService)\> service)
+###### private void AddUnlockService(string template, [PositionData](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1)\<[SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService)\> service)
 
 ###### private void AddUnlockItem(string template, string name, string localizedName, [UITextureAtlas](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureAtlas) atlas, string thumbnail, string group, string tooltip)
 

@@ -40,7 +40,7 @@
 
 ###### private ulong[] m_fillBuffer3
 
-###### private FastList\<[FillPos](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTool.FillPos)\> m_fillPositions
+###### private [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[FillPos](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTool.FillPos)\> m_fillPositions
 
 ###### private bool m_mouseRayValid
 

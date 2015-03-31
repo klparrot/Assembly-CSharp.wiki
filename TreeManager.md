@@ -1,5 +1,5 @@
 # public class [TreeManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeManager)
-**Base Class**: SimulationManagerBase\<[TreeManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeManager), [TreeProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[TreeManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeManager), [TreeProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 **Implements**: [ITerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ITerrainManager)  
@@ -15,7 +15,7 @@
 
 ###### public [RenderTexture](http://docs.unity3d.com/ScriptReference/RenderTexture.html) m_renderShadowTexture
 
-###### public Array32\<[TreeInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInstance)\> m_trees
+###### public [Array32](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array32`1)\<[TreeInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInstance)\> m_trees
 
 ###### public ulong[] m_updatedTrees
 
@@ -116,7 +116,7 @@
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### string ISimulationManager.GetName()
 

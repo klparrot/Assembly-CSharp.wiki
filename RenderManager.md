@@ -1,5 +1,5 @@
 # public class [RenderManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager)
-**Base Class**: SimulationManagerBase\<[RenderManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager), [RenderProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[RenderManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager), [RenderProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
@@ -16,7 +16,7 @@
 
 ###### public [MegaRenderGroup[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup) m_megaGroups
 
-###### public FastList\<[RenderGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup)\> m_renderedGroups
+###### public [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[RenderGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup)\> m_renderedGroups
 
 ###### public [Material[]](http://docs.unity3d.com/ScriptReference/Material.html) m_groupLayerMaterials
 
@@ -54,7 +54,7 @@
 
 ###### private [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) m_cameraInfo
 
-###### private FastList\<[LightData](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightData)\> m_lightEvents
+###### private [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[LightData](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightData)\> m_lightEvents
 
 ###### private [OverlayEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/OverlayEffect) m_overlay
 
@@ -64,7 +64,7 @@
 
 ###### public static [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) DefaultColorLocation
 
-###### private static FastList\<[IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)\> m_renderables
+###### private static [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)\> m_renderables
 
 ###### private static int m_levelOfDetail
 

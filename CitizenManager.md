@@ -1,5 +1,5 @@
 # public class [CitizenManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenManager)
-**Base Class**: SimulationManagerBase\<[CitizenManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenManager), [CitizenProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[CitizenManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenManager), [CitizenProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenProperties)\>  
 **Implements**: [IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
@@ -13,11 +13,11 @@
 
 ###### public int m_infoCount
 
-###### public Array32\<[Citizen](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen)\> m_citizens
+###### public [Array32](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array32`1)\<[Citizen](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen)\> m_citizens
 
-###### public Array32\<[CitizenUnit](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenUnit)\> m_units
+###### public [Array32](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array32`1)\<[CitizenUnit](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenUnit)\> m_units
 
-###### public Array16\<[CitizenInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance)\> m_instances
+###### public [Array16](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array16`1)\<[CitizenInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance)\> m_instances
 
 ###### public ushort[] m_citizenGrid
 
@@ -126,7 +126,7 @@
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public string GetDefaultCitizenName(uint citizenID)
 

@@ -1,5 +1,5 @@
 # public class [TransferManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager)
-**Base Class**: SimulationManagerBase\<[TransferManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager), [TransferProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[TransferManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager), [TransferProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
@@ -52,7 +52,7 @@
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### string ISimulationManager.GetName()
 

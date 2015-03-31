@@ -1,5 +1,5 @@
 # public class [NaturalResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager)
-**Base Class**: SimulationManagerBase\<[NaturalResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager), [NaturalResourceProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[NaturalResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager), [NaturalResourceProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
@@ -81,7 +81,7 @@
 
 ###### public void CalculateUsedResources(out uint ore, out uint oil, out uint forest, out uint fertility)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### string ISimulationManager.GetName()
 

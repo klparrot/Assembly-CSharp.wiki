@@ -1,5 +1,5 @@
 # public class [TransportManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportManager)
-**Base Class**: SimulationManagerBase\<[TransportManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportManager), [TransportProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[TransportManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportManager), [TransportProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
@@ -8,7 +8,7 @@
 
 ###### public int m_infoCount
 
-###### public Array16\<[TransportLine](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLine)\> m_lines
+###### public [Array16](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array16`1)\<[TransportLine](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLine)\> m_lines
 
 ###### public [Mesh[]](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lineMeshes
 
@@ -92,7 +92,7 @@
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public string GetLineName(ushort lineID)
 

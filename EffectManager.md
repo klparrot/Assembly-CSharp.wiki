@@ -1,13 +1,13 @@
 # public class [EffectManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectManager)
-**Base Class**: SimulationManagerBase\<[EffectManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectManager), [EffectProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[EffectManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectManager), [EffectProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectProperties)\>  
 **Implements**: [IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
-###### private FastList\<[SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectManager.SimulationEvent)\> m_renderEventBuffer
+###### private [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectManager.SimulationEvent)\> m_renderEventBuffer
 
-###### private FastList\<[SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectManager.SimulationEvent)\> m_audioEventBuffer
+###### private [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectManager.SimulationEvent)\> m_audioEventBuffer
 
 ## Methods
 ###### protected void Awake()

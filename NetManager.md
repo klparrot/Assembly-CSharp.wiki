@@ -1,5 +1,5 @@
 # public class [NetManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetManager)
-**Base Class**: SimulationManagerBase\<[NetManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetManager), [NetProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[NetManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetManager), [NetProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 **Implements**: [ITerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ITerrainManager)  
@@ -13,11 +13,11 @@
 
 ###### public int m_infoCount
 
-###### public Array16\<[NetNode](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode)\> m_nodes
+###### public [Array16](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array16`1)\<[NetNode](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode)\> m_nodes
 
-###### public Array16\<[NetSegment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment)\> m_segments
+###### public [Array16](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array16`1)\<[NetSegment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment)\> m_segments
 
-###### public Array32\<[NetLane](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetLane)\> m_lanes
+###### public [Array32](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array32`1)\<[NetLane](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetLane)\> m_lanes
 
 ###### public ulong[] m_updatedNodes
 
@@ -101,9 +101,9 @@
 
 ###### public [GenericGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericGuide) m_onewayRoadPlacement
 
-###### public FastList\<ushort\> m_tempNodeBuffer
+###### public [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<ushort\> m_tempNodeBuffer
 
-###### public FastList\<ushort\> m_tempSegmentBuffer
+###### public [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<ushort\> m_tempSegmentBuffer
 
 ###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_lodRgbAtlas
 
@@ -111,7 +111,7 @@
 
 ###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_lodAprAtlas
 
-###### private FastList`1[] m_serviceSegments
+###### private [FastList`1[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1) m_serviceSegments
 
 ###### private int m_roadLayer
 
@@ -260,7 +260,7 @@
 
 ###### public void RemoveServiceSegment(ushort segment, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService)
 
-###### public FastList\<ushort\> GetServiceSegments([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService)
+###### public [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<ushort\> GetServiceSegments([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService)
 
 ###### protected void SimulationStepImpl(int subStep)
 
@@ -272,7 +272,7 @@
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public void UpdateSegmentColors(ushort segment)
 

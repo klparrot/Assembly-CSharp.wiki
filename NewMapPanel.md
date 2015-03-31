@@ -1,5 +1,5 @@
 # public class [NewMapPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/NewMapPanel)
-**Base Class**: LoadSavePanelBase\<[SystemMapMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SystemMapMetaData)\>  
+**Base Class**: [LoadSavePanelBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadSavePanelBase`1)\<[SystemMapMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SystemMapMetaData)\>  
 
 ## Fields
 ###### public float m_InterpSpeed

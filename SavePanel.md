@@ -1,5 +1,5 @@
 # public class [SavePanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/SavePanel)
-**Base Class**: LoadSavePanelBase\<[SaveGameMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SaveGameMetaData)\>  
+**Base Class**: [LoadSavePanelBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadSavePanelBase`1)\<[SaveGameMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SaveGameMetaData)\>  
 
 ## Fields
 ###### public [UIComponent[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_TabFocusList

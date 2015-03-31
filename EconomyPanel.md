@@ -86,11 +86,11 @@
 
 ###### private static string kTaxesItemTemplate
 
-###### private static PositionData`1[] kServices
+###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kServices
 
-###### private static PositionData`1[] kSubServices
+###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kSubServices
 
-###### private static PositionData`1[] kZones
+###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kZones
 
 ## Properties
 ###### public float taxRateResidentialLow { get; set; }

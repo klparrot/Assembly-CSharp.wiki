@@ -1,5 +1,5 @@
 # public class [InstanceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceManager)
-**Base Class**: SimulationManagerBase\<[InstanceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceManager), [InstanceProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[InstanceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceManager), [InstanceProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
@@ -24,7 +24,7 @@
 
 ###### public void ResetNames()
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public bool SelectInstance([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id)
 

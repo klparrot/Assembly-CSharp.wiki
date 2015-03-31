@@ -1,5 +1,5 @@
 # public class [EconomyManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager)
-**Base Class**: SimulationManagerBase\<[EconomyManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager), [EconomyProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[EconomyManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager), [EconomyProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
@@ -135,7 +135,7 @@
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 

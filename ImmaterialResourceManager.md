@@ -1,5 +1,5 @@
 # public class [ImmaterialResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager)
-**Base Class**: SimulationManagerBase\<[ImmaterialResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager), [ImmaterialResourceProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[ImmaterialResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager), [ImmaterialResourceProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
@@ -75,7 +75,7 @@
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### string ISimulationManager.GetName()
 

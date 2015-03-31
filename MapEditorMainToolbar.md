@@ -10,7 +10,7 @@
 
 ###### private [ExportHeightmapPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ExportHeightmapPanel) m_ExportHeightmapsPanel
 
-###### private static PositionData`1[] kServices
+###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kServices
 
 ## Properties
 ###### public [ImportHeightmapPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImportHeightmapPanel) importHeightmapsPanel { get; }

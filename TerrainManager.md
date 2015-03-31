@@ -1,5 +1,5 @@
 # public class [TerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager)
-**Base Class**: SimulationManagerBase\<[TerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager), [TerrainProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[TerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager), [TerrainProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
@@ -116,7 +116,7 @@
 
 ###### public [TerrainWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainWrapper) m_TerrainWrapper
 
-###### private static FastList\<[ITerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ITerrainManager)\> m_managers
+###### private static [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[ITerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ITerrainManager)\> m_managers
 
 ###### public const float RAW_CELL_SIZE = 16
 
@@ -289,7 +289,7 @@
 
 ###### public void LateUpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### string ISimulationManager.GetName()
 

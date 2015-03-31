@@ -6,7 +6,7 @@
 
 ###### public Dictionary\<[InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID), [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)\> m_buffer
 
-###### public FastList\<[PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)\> m_freeInstances
+###### public [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)\> m_freeInstances
 
 ###### public int m_targetCount
 

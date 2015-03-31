@@ -46,7 +46,7 @@
 
 ###### private HashSet\<ushort\> m_upgradedSegments
 
-###### private FastList\<ushort\> m_tempUpgraded
+###### private [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<ushort\> m_tempUpgraded
 
 ###### private int m_constructionCost
 
@@ -60,9 +60,9 @@
 
 ###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_buildElevationDown
 
-###### public static FastList\<[NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)\> m_nodePositionsMain
+###### public static [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)\> m_nodePositionsMain
 
-###### public static FastList\<[NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)\> m_nodePositionsSimulation
+###### public static [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)\> m_nodePositionsSimulation
 
 ## Constructors
 ###### static NetTool()
@@ -142,11 +142,11 @@
 
 ###### private static ushort GetIgnoredBuilding([ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) point)
 
-###### private static [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CheckNodeHeights([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, FastList\<[NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)\> nodeBuffer)
+###### private static [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CheckNodeHeights([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)\> nodeBuffer)
 
-###### public static [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CreateNode([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) startPoint, [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) middlePoint, [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) endPoint, FastList\<[NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)\> nodeBuffer, int maxSegments, bool test, bool visualize, bool autoFix, bool needMoney, bool invert, bool switchDir, ushort relocateBuildingID, out ushort node, out ushort segment, out int cost, out int productionRate)
+###### public static [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CreateNode([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) startPoint, [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) middlePoint, [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) endPoint, [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)\> nodeBuffer, int maxSegments, bool test, bool visualize, bool autoFix, bool needMoney, bool invert, bool switchDir, ushort relocateBuildingID, out ushort node, out ushort segment, out int cost, out int productionRate)
 
-###### public static [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CreateNode([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) startPoint, [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) middlePoint, [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) endPoint, FastList\<[NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)\> nodeBuffer, int maxSegments, bool test, bool visualize, bool autoFix, bool needMoney, bool invert, bool switchDir, ushort relocateBuildingID, out ushort firstNode, out ushort lastNode, out ushort segment, out int cost, out int productionRate)
+###### public static [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CreateNode([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) info, [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) startPoint, [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) middlePoint, [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint) endPoint, [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)\> nodeBuffer, int maxSegments, bool test, bool visualize, bool autoFix, bool needMoney, bool invert, bool switchDir, ushort relocateBuildingID, out ushort firstNode, out ushort lastNode, out ushort segment, out int cost, out int productionRate)
 
 ###### public static bool CheckCollidingSegments(ulong[] segmentMask, ulong[] buildingMask, ushort upgrading)
 

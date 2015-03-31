@@ -1,5 +1,5 @@
 # public class [UnlockManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager)
-**Base Class**: SimulationManagerBase\<[UnlockManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager), [UnlockController](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockController)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[UnlockManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockManager), [UnlockController](https://github.com/cities-skylines/Assembly-CSharp/wiki/UnlockController)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
@@ -13,7 +13,7 @@
 
 ###### public [GenericGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericGuide) m_milestonesNotUsedGuide
 
-###### public FastList\<[MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo)\> m_checkMilestones
+###### public [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo)\> m_checkMilestones
 
 ###### public Dictionary\<string, [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo)\> m_allMilestones
 
@@ -58,7 +58,7 @@
 
 ###### private void CheckMilestones([MilestoneInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) infos)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 

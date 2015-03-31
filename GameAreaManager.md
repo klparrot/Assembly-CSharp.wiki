@@ -1,5 +1,5 @@
 # public class [GameAreaManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaManager)
-**Base Class**: SimulationManagerBase\<[GameAreaManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaManager), [GameAreaProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[GameAreaManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaManager), [GameAreaProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
@@ -114,7 +114,7 @@
 
 ###### private float CalculateBuildableArea(int tileX, int tileZ)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public bool UnlockArea(int index)
 

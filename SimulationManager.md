@@ -1,5 +1,5 @@
 # public class [SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager)
-**Base Class**: Singleton\<[SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager)\>  
+**Base Class**: [Singleton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Singleton`1)\<[SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager)\>  
 
 ## Fields
 ###### public [SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData) m_metaData
@@ -70,7 +70,7 @@
 
 ###### public static int SYNCHRONIZE_TIMEOUT
 
-###### private static FastList\<[ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)\> m_managers
+###### private static [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)\> m_managers
 
 ## Properties
 ###### public bool Terminated { get; }

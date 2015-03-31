@@ -1,12 +1,12 @@
 # public class [DistrictManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager)
-**Base Class**: SimulationManagerBase\<[DistrictManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager), [DistrictProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[DistrictManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager), [DistrictProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
 ###### public int m_districtCount
 
-###### public Array8\<[District](https://github.com/cities-skylines/Assembly-CSharp/wiki/District)\> m_districts
+###### public [Array8](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array8`1)\<[District](https://github.com/cities-skylines/Assembly-CSharp/wiki/District)\> m_districts
 
 ###### public [Cell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.Cell) m_districtGrid
 
@@ -181,7 +181,7 @@
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public string GetDistrictName(int district)
 

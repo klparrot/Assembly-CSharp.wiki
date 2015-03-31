@@ -6,7 +6,7 @@
 
 ###### private int m_cachedIndex
 
-###### private static PositionData`1[] kResources
+###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kResources
 
 ## Constructors
 ###### static MapEditorInfoViewsPanel()

@@ -44,7 +44,7 @@
 
 ###### public [Color32[][]](http://docs.unity3d.com/ScriptReference/Color32[].html) m_surfaceMapsB
 
-###### public FastList\<[WaterSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSource)\> m_waterSources
+###### public [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[WaterSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSource)\> m_waterSources
 
 ###### public float m_currentSeaLevel
 

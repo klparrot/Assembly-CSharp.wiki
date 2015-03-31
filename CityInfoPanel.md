@@ -80,7 +80,7 @@
 
 ###### private static string kPolicyEntryTemplate
 
-###### private static PositionData`1[] kPolicies
+###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kPolicies
 
 ## Properties
 ###### public static [CityInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/CityInfoPanel) instance { get; }

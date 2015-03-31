@@ -1,5 +1,5 @@
 # public class [SaveMapPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/SaveMapPanel)
-**Base Class**: LoadSavePanelBase\<[MapMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/MapMetaData)\>  
+**Base Class**: [LoadSavePanelBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadSavePanelBase`1)\<[MapMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/MapMetaData)\>  
 
 ## Fields
 ###### public [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_DefaultMapPreviewTexture

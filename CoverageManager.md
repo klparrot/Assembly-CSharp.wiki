@@ -1,5 +1,5 @@
 # public class [CoverageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/CoverageManager)
-**Base Class**: SimulationManagerBase\<[CoverageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/CoverageManager), [CoverageProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/CoverageProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[CoverageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/CoverageManager), [CoverageProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/CoverageProperties)\>  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields

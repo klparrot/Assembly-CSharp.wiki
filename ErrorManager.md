@@ -1,5 +1,5 @@
 # public class [ErrorManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ErrorManager)
-**Base Class**: Singleton\<[ErrorManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ErrorManager)\>  
+**Base Class**: [Singleton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Singleton`1)\<[ErrorManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ErrorManager)\>  
 
 ## Fields
 ###### public string m_lastError

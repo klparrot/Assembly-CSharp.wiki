@@ -1,5 +1,5 @@
 # public class [TelemetryManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TelemetryManager)
-**Base Class**: Singleton\<[TelemetryManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TelemetryManager)\>  
+**Base Class**: [Singleton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Singleton`1)\<[TelemetryManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TelemetryManager)\>  
 
 ## Methods
 ###### private void Awake()

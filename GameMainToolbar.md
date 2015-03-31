@@ -12,7 +12,7 @@
 
 ###### private bool m_EventsRegistered
 
-###### private static PositionData`1[] kServices
+###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kServices
 
 ## Constructors
 ###### static GameMainToolbar()

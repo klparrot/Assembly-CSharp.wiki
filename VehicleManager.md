@@ -1,5 +1,5 @@
 # public class [VehicleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleManager)
-**Base Class**: SimulationManagerBase\<[VehicleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleManager), [VehicleProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[VehicleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleManager), [VehicleProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleProperties)\>  
 **Implements**: [IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
@@ -11,9 +11,9 @@
 
 ###### public int m_infoCount
 
-###### public Array16\<[Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle)\> m_vehicles
+###### public [Array16](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array16`1)\<[Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle)\> m_vehicles
 
-###### public Array16\<[VehicleParked](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleParked)\> m_parkedVehicles
+###### public [Array16](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array16`1)\<[VehicleParked](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleParked)\> m_parkedVehicles
 
 ###### public ulong[] m_updatedParked
 
@@ -138,7 +138,7 @@
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public string GetVehicleName(ushort vehicleID)
 

@@ -32,7 +32,7 @@
 
 ###### private static string kImporterGroupSeparatorTemplate
 
-###### private static PositionData`1[] kServices
+###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kServices
 
 ## Properties
 ###### [TemplateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetImporterAssetTemplate.TemplateMode) templateMode { public get; internal set; }

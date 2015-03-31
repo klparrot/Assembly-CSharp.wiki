@@ -1,5 +1,5 @@
 # public class [ToolManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolManager)
-**Base Class**: SimulationManagerBase\<[ToolManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolManager), [ToolController](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolController)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[ToolManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolManager), [ToolController](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolController)\>  
 **Implements**: [IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  

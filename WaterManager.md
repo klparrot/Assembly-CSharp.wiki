@@ -1,5 +1,5 @@
 # public class [WaterManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager)
-**Base Class**: SimulationManagerBase\<[WaterManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager), [WaterProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[WaterManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager), [WaterProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 **Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
 
@@ -124,7 +124,7 @@
 
 ###### public void UpdateGrid(float minX, float minZ, float maxX, float maxZ)
 
-###### public void GetData(FastList\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 

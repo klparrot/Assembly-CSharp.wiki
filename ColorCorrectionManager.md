@@ -1,5 +1,5 @@
 # public class [ColorCorrectionManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ColorCorrectionManager)
-**Base Class**: SingletonResource\<[ColorCorrectionManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ColorCorrectionManager)\>  
+**Base Class**: [SingletonResource](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SingletonResource`1)\<[ColorCorrectionManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ColorCorrectionManager)\>  
 
 ## Fields
 ###### public [Texture3DWrapper[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Texture3DWrapper) m_BuiltinLUTs

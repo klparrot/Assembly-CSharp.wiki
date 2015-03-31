@@ -1,5 +1,5 @@
 # public class [NotificationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager)
-**Base Class**: SimulationManagerBase\<[NotificationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager), [NotificationProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationProperties)\>  
+**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[NotificationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager), [NotificationProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationProperties)\>  
 **Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
 
 ## Fields
@@ -11,7 +11,7 @@
 
 ###### public [Vector4[]](http://docs.unity3d.com/ScriptReference/Vector4.html) m_spriteAtlasRegions
 
-###### public FastList\<[BufferedItem](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager.BufferedItem)\> m_bufferedItems
+###### public [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[BufferedItem](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager.BufferedItem)\> m_bufferedItems
 
 ###### public [ItemComparer](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationManager.ItemComparer) m_itemComparer
 
@@ -31,7 +31,7 @@
 
 ###### private float m_notificationAlpha
 
-###### private FastList\<[NotificationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent)\> m_events
+###### private [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[NotificationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/NotificationEvent)\> m_events
 
 ###### private [CameraController](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController) m_cameraController
 

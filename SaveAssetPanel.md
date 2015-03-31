@@ -1,5 +1,5 @@
 # public class [SaveAssetPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/SaveAssetPanel)
-**Base Class**: LoadSavePanelBase\<[CustomAssetMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/CustomAssetMetaData)\>  
+**Base Class**: [LoadSavePanelBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadSavePanelBase`1)\<[CustomAssetMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/CustomAssetMetaData)\>  
 
 ## Fields
 ###### public [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_DefaultAssetPreviewTexture

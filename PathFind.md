@@ -6,7 +6,7 @@
 
 ###### public int m_queuedPathFindCount
 
-###### private Array32\<[PathUnit](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit)\> m_pathUnits
+###### private [Array32](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array32`1)\<[PathUnit](https://github.com/cities-skylines/Assembly-CSharp/wiki/PathUnit)\> m_pathUnits
 
 ###### private uint m_queueFirst
 
