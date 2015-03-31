@@ -26,10 +26,13 @@ A lookup table used to map a position to ```m_blocks```. One grid location can h
 ###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_zoneMaterial
 
 ###### public int m_residentialDemand
+Global residential demand.
 
 ###### public int m_commercialDemand
+Global commercial demand.
 
 ###### public int m_workplaceDemand
+Global industrial/office demand.
 
 ###### public int m_actualResidentialDemand
 
@@ -94,14 +97,17 @@ while(cellId != 0)
 ###### private void OnDestroy()
 
 ###### private void CreateRelay()
+Creates an instance of [DemandWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/DemandWrapper) if none exists.
 
 ###### private void ReleaseRelay()
+Destroys the instance of [DemandWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/DemandWrapper) if any exists.
 
 ###### public void InitializeProperties([ZoneProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneProperties) properties)
 
 ###### public void DestroyProperties([ZoneProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneProperties) properties)
 
 ###### public bool CheckLimits()
+Returns ```true``` if the amount of zone blocks is under the maximum amount for the respective game type (either ```MAX_BLOCK_COUNT```, ```MAX_MAP_BLOCKS``` or ```MAX_ASSET_BLOCKS```).
 
 ###### public bool CreateBlock(out ushort block, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int rows, uint buildIndex)
 
@@ -140,6 +146,7 @@ while(cellId != 0)
 ###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### string ISimulationManager.GetName()
+Returns the name of the ```GameObject``` associated with this instance.
 
 ###### [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
 
