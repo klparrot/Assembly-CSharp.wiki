@@ -1,6 +1,15 @@
 # public class [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
+**Subclasses**: 
+* [BuildingInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoBase)
+* [CitizenInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInfo)
+* [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo)
+* [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo)
+* [TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo)
+* [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo)
+* [VehicleInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfoBase)
+
 ## Fields
 ###### public int m_prefabDataIndex
 
@@ -126,4 +135,3 @@
 ###### public int GetConstructionCost()
 
 ###### public int GetMaintenanceCost()
-
