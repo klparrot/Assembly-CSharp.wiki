@@ -1,4 +1,7 @@
 # public class [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo)
+
+This class represents segments in the transport network of Cities Skylines. E.g. roads, rail, power lines, bus lines, water pipes.
+
 **Base Class**: [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)  
 
 ## Fields
