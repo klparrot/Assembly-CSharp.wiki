@@ -1,4 +1,4 @@
-# public interface [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag)
+# public interface [IUITag](https://github.com/klparrot/Assembly-CSharp/wiki/IUITag)
 
 ## Properties
 ###### public bool locationLess { get; }

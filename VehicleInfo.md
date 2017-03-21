@@ -1,14 +1,14 @@
-# public class [VehicleInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo)
-**Base Class**: [VehicleInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfoBase)  
+# public class [VehicleInfo](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleInfo)
+**Base Class**: [VehicleInfoBase](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleInfoBase)  
 
 ## Fields
-###### public [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass) m_class
+###### public [ItemClass](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass) m_class
 
-###### public [Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
+###### public [Placement](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
 
-###### public [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
+###### public [Availability](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
 
-###### public [VehicleType](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleType) m_vehicleType
+###### public [VehicleType](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleInfo.VehicleType) m_vehicleType
 
 ###### public float m_acceleration
 
@@ -32,15 +32,15 @@
 
 ###### public bool m_useColorVariations
 
-###### public [VehicleDoor[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleDoor) m_doors
+###### public [VehicleDoor[]](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleInfo.VehicleDoor) m_doors
 
-###### public [VehicleTrailer[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.VehicleTrailer) m_trailers
+###### public [VehicleTrailer[]](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleInfo.VehicleTrailer) m_trailers
 
-###### public [MeshInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.MeshInfo) m_subMeshes
+###### public [MeshInfo[]](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleInfo.MeshInfo) m_subMeshes
 
-###### public [Effect[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo.Effect) m_effects
+###### public [Effect[]](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleInfo.Effect) m_effects
 
-###### public [VehicleAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleAI) m_vehicleAI
+###### public [VehicleAI](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleAI) m_vehicleAI
 
 ###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color0
 
@@ -69,11 +69,11 @@
 
 ###### private void OnDrawGizmosSelected()
 
-###### public [PrefabAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabAI) GetAI()
+###### public [PrefabAI](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabAI) GetAI()
 
-###### public void RenderMesh([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderMesh([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
+###### public [Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) GetService()
 
-###### public [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
+###### public [SubService](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
 

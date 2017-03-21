@@ -1,11 +1,11 @@
-# class [MeshInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.MeshInfo)
+# class [MeshInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo.MeshInfo)
 
 ## Fields
-###### public [BuildingInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoBase) m_subInfo
+###### public [BuildingInfoBase](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfoBase) m_subInfo
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) m_flagsRequired
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Flags) m_flagsRequired
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) m_flagsForbidden
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Flags) m_flagsForbidden
 
 ###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_position
 

@@ -1,11 +1,11 @@
-# public class [WindManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindManager)
-**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[WindManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindManager), [WindProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindProperties)\>  
-**Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
-**Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
-**Implements**: [ITerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ITerrainManager)  
+# public class [WindManager](https://github.com/klparrot/Assembly-CSharp/wiki/WindManager)
+**Base Class**: [SimulationManagerBase](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[WindManager](https://github.com/klparrot/Assembly-CSharp/wiki/WindManager), [WindProperties](https://github.com/klparrot/Assembly-CSharp/wiki/WindProperties)\>  
+**Implements**: [IRenderableManager](https://github.com/klparrot/Assembly-CSharp/wiki/IRenderableManager)  
+**Implements**: [ISimulationManager](https://github.com/klparrot/Assembly-CSharp/wiki/ISimulationManager)  
+**Implements**: [ITerrainManager](https://github.com/klparrot/Assembly-CSharp/wiki/ITerrainManager)  
 
 ## Fields
-###### public [WindCell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindManager.WindCell) m_windGrid
+###### public [WindCell[]](https://github.com/klparrot/Assembly-CSharp/wiki/WindManager.WindCell) m_windGrid
 
 ###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_windTexture
 
@@ -35,15 +35,15 @@
 ## Methods
 ###### protected void Awake()
 
-###### public void InitializeProperties([WindProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindProperties) properties)
+###### public void InitializeProperties([WindProperties](https://github.com/klparrot/Assembly-CSharp/wiki/WindProperties) properties)
 
-###### public void DestroyProperties([WindProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindProperties) properties)
+###### public void DestroyProperties([WindProperties](https://github.com/klparrot/Assembly-CSharp/wiki/WindProperties) properties)
 
 ###### private void OnDestroy()
 
 ###### private void Update()
 
-###### protected void EndRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void EndRenderingImpl([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### private void UpdateTexture()
 
@@ -59,27 +59,27 @@
 
 ###### private ushort CalculateTotalHeight(int x, int z)
 
-###### public void AfterTerrainUpdate([TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) heightArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) surfaceArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) zoneArea)
+###### public void AfterTerrainUpdate([TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) heightArea, [TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) surfaceArea, [TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) zoneArea)
 
-###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/klparrot/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### string ISimulationManager.GetName()
 
-###### [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
+###### [ThreadProfiler](https://github.com/klparrot/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
 
 ###### void ISimulationManager.SimulationStep(int subStep)
 
 ###### string IRenderableManager.GetName()
 
-###### [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
+###### [DrawCallData](https://github.com/klparrot/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
 
-###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

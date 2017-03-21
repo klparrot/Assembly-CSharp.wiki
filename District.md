@@ -1,4 +1,4 @@
-# public struct [District](https://github.com/cities-skylines/Assembly-CSharp/wiki/District)
+# public struct [District](https://github.com/klparrot/Assembly-CSharp/wiki/District)
 **Base Class**: ValueType  
 
 ## Fields
@@ -10,126 +10,126 @@
 
 ###### public uint m_totalAlpha
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/District.Flags) m_flags
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/District.Flags) m_flags
 
-###### public [Industry](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Industry) m_industryPolicies
+###### public [Industry](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Industry) m_industryPolicies
 
-###### public [Industry](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Industry) m_industryPoliciesEffect
+###### public [Industry](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Industry) m_industryPoliciesEffect
 
-###### public [Services](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Services) m_servicePolicies
+###### public [Services](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Services) m_servicePolicies
 
-###### public [Services](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Services) m_servicePoliciesEffect
+###### public [Services](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Services) m_servicePoliciesEffect
 
-###### public [Taxation](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Taxation) m_taxationPolicies
+###### public [Taxation](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Taxation) m_taxationPolicies
 
-###### public [Taxation](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Taxation) m_taxationPoliciesEffect
+###### public [Taxation](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Taxation) m_taxationPoliciesEffect
 
-###### public [CityPlanning](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.CityPlanning) m_cityPlanningPolicies
+###### public [CityPlanning](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.CityPlanning) m_cityPlanningPolicies
 
-###### public [CityPlanning](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.CityPlanning) m_cityPlanningPoliciesEffect
+###### public [CityPlanning](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.CityPlanning) m_cityPlanningPoliciesEffect
 
-###### public [Special](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Special) m_specialPolicies
+###### public [Special](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Special) m_specialPolicies
 
-###### public [Special](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Special) m_specialPoliciesEffect
+###### public [Special](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Special) m_specialPoliciesEffect
 
-###### public [DistrictPopulationData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPopulationData) m_populationData
+###### public [DistrictPopulationData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPopulationData) m_populationData
 
-###### public [DistrictProductionData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictProductionData) m_productionData
+###### public [DistrictProductionData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictProductionData) m_productionData
 
-###### public [DistrictGroundData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictGroundData) m_groundData
+###### public [DistrictGroundData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictGroundData) m_groundData
 
-###### public [DistrictAgeData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictAgeData) m_childData
+###### public [DistrictAgeData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictAgeData) m_childData
 
-###### public [DistrictAgeData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictAgeData) m_teenData
+###### public [DistrictAgeData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictAgeData) m_teenData
 
-###### public [DistrictAgeData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictAgeData) m_youngData
+###### public [DistrictAgeData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictAgeData) m_youngData
 
-###### public [DistrictAgeData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictAgeData) m_adultData
+###### public [DistrictAgeData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictAgeData) m_adultData
 
-###### public [DistrictAgeData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictAgeData) m_seniorData
+###### public [DistrictAgeData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictAgeData) m_seniorData
 
-###### public [DistrictAgeData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictAgeData) m_birthData
+###### public [DistrictAgeData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictAgeData) m_birthData
 
-###### public [DistrictAgeData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictAgeData) m_deathData
+###### public [DistrictAgeData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictAgeData) m_deathData
 
-###### public [DistrictEducationData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictEducationData) m_educated0Data
+###### public [DistrictEducationData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictEducationData) m_educated0Data
 
-###### public [DistrictEducationData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictEducationData) m_educated1Data
+###### public [DistrictEducationData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictEducationData) m_educated1Data
 
-###### public [DistrictEducationData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictEducationData) m_educated2Data
+###### public [DistrictEducationData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictEducationData) m_educated2Data
 
-###### public [DistrictEducationData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictEducationData) m_educated3Data
+###### public [DistrictEducationData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictEducationData) m_educated3Data
 
-###### public [DistrictAgeData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictAgeData) m_education1Data
+###### public [DistrictAgeData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictAgeData) m_education1Data
 
-###### public [DistrictAgeData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictAgeData) m_education2Data
+###### public [DistrictAgeData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictAgeData) m_education2Data
 
-###### public [DistrictAgeData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictAgeData) m_education3Data
+###### public [DistrictAgeData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictAgeData) m_education3Data
 
-###### public [DistrictAgeData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictAgeData) m_student1Data
+###### public [DistrictAgeData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictAgeData) m_student1Data
 
-###### public [DistrictAgeData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictAgeData) m_student2Data
+###### public [DistrictAgeData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictAgeData) m_student2Data
 
-###### public [DistrictAgeData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictAgeData) m_student3Data
+###### public [DistrictAgeData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictAgeData) m_student3Data
 
-###### public [DistrictTouristData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictTouristData) m_tourist1Data
+###### public [DistrictTouristData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictTouristData) m_tourist1Data
 
-###### public [DistrictTouristData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictTouristData) m_tourist2Data
+###### public [DistrictTouristData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictTouristData) m_tourist2Data
 
-###### public [DistrictTouristData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictTouristData) m_tourist3Data
+###### public [DistrictTouristData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictTouristData) m_tourist3Data
 
-###### public [DistrictPrivateData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPrivateData) m_residentialData
+###### public [DistrictPrivateData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPrivateData) m_residentialData
 
-###### public [DistrictPrivateData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPrivateData) m_commercialData
+###### public [DistrictPrivateData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPrivateData) m_commercialData
 
-###### public [DistrictPrivateData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPrivateData) m_visitorData
+###### public [DistrictPrivateData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPrivateData) m_visitorData
 
-###### public [DistrictPrivateData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPrivateData) m_industrialData
+###### public [DistrictPrivateData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPrivateData) m_industrialData
 
-###### public [DistrictPrivateData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPrivateData) m_officeData
+###### public [DistrictPrivateData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPrivateData) m_officeData
 
-###### public [DistrictPrivateData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPrivateData) m_playerData
+###### public [DistrictPrivateData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPrivateData) m_playerData
 
-###### public [DistrictConsumptionData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictConsumptionData) m_playerConsumption
+###### public [DistrictConsumptionData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictConsumptionData) m_playerConsumption
 
-###### public [DistrictConsumptionData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictConsumptionData) m_residentialConsumption
+###### public [DistrictConsumptionData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictConsumptionData) m_residentialConsumption
 
-###### public [DistrictConsumptionData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictConsumptionData) m_commercialConsumption
+###### public [DistrictConsumptionData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictConsumptionData) m_commercialConsumption
 
-###### public [DistrictConsumptionData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictConsumptionData) m_industrialConsumption
+###### public [DistrictConsumptionData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictConsumptionData) m_industrialConsumption
 
-###### public [DistrictConsumptionData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictConsumptionData) m_officeConsumption
+###### public [DistrictConsumptionData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictConsumptionData) m_officeConsumption
 
-###### public [DistrictResourceData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictResourceData) m_importData
+###### public [DistrictResourceData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictResourceData) m_importData
 
-###### public [DistrictResourceData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictResourceData) m_exportData
+###### public [DistrictResourceData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictResourceData) m_exportData
 
 ###### public byte m_finalHappiness
 
 ###### public byte m_finalCrimeRate
 
 ## Methods
-###### public bool IsPolicySet([Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
+###### public bool IsPolicySet([Policies](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
 
-###### public void SetPolicy([Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
+###### public void SetPolicy([Policies](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
 
-###### public void UnsetPolicy([Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
+###### public void UnsetPolicy([Policies](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
 
 ###### public void SimulationStep(byte districtID)
 
-###### private void AddDistrictData(ref [District](https://github.com/cities-skylines/Assembly-CSharp/wiki/District) source, bool lastFrame)
+###### private void AddDistrictData(ref [District](https://github.com/klparrot/Assembly-CSharp/wiki/District) source, bool lastFrame)
 
-###### public void AddPlayerData(ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int visitCount, int aliveVisitCount, int emptyVisitCount, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution)
+###### public void AddPlayerData(ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int visitCount, int aliveVisitCount, int emptyVisitCount, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution)
 
 ###### public void AddGroundData(int landvalue, int pollution, int coverage)
 
-###### public void AddResidentialData(ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int citizenCount, int health, int happiness, int crimeRate, int homeCount, int aliveHomeCount, int emptyHomeCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution)
+###### public void AddResidentialData(ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int citizenCount, int health, int happiness, int crimeRate, int homeCount, int aliveHomeCount, int emptyHomeCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution)
 
-###### public void AddCommercialData(ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int health, int happiness, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int visitCount, int aliveVisitCount, int emptyVisitCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution, int import, int export)
+###### public void AddCommercialData(ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int health, int happiness, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int visitCount, int aliveVisitCount, int emptyVisitCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution, int import, int export)
 
-###### public void AddIndustrialData(ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int health, int happiness, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution, int import, int export)
+###### public void AddIndustrialData(ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int health, int happiness, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution, int import, int export)
 
-###### public void AddOfficeData(ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int health, int happiness, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution)
+###### public void AddOfficeData(ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int health, int happiness, int crimeRate, int workCount, int aliveWorkCount, int emptyWorkCount, int level, int electricityConsumption, int waterConsumption, int sewageAccumulation, int garbageAccumulation, int incomeAccumulation, int garbagePiles, int waterPollution)
 
 ###### public int GetElectricityCapacity()
 
@@ -219,5 +219,5 @@
 
 ###### public int CalculateOfficeDemandOffset()
 
-###### private void AddTaxEffect([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level, int limit, byte count, ref int result, ref int divider)
+###### private void AddTaxEffect([Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Level](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Level) level, int limit, byte count, ref int result, ref int divider)
 

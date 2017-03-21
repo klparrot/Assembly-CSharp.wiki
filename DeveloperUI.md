@@ -1,8 +1,8 @@
-# public class [DeveloperUI](https://github.com/cities-skylines/Assembly-CSharp/wiki/DeveloperUI)
+# public class [DeveloperUI](https://github.com/klparrot/Assembly-CSharp/wiki/DeveloperUI)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
-###### private [CameraController](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController) m_cameraController
+###### private [CameraController](https://github.com/klparrot/Assembly-CSharp/wiki/CameraController) m_cameraController
 
 ## Methods
 ###### private void Awake()

@@ -1,8 +1,8 @@
-# public struct [Citizen](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen)
+# public struct [Citizen](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen)
 **Base Class**: ValueType  
 
 ## Fields
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Flags) m_flags
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Flags) m_flags
 
 ###### public ushort m_homeBuilding
 
@@ -55,11 +55,11 @@
 
 ###### public bool Education3 { get; set; }
 
-###### public [Education](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Education) EducationLevel { get; }
+###### public [Education](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Education) EducationLevel { get; }
 
-###### public [Location](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Location) CurrentLocation { get; set; }
+###### public [Location](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Location) CurrentLocation { get; set; }
 
-###### public [Wealth](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Wealth) WealthLevel { get; set; }
+###### public [Wealth](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Wealth) WealthLevel { get; set; }
 
 ###### public int NoElectricity { get; set; }
 
@@ -72,11 +72,11 @@
 ###### public int Unemployed { get; set; }
 
 ## Methods
-###### public [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) GetCurrentSchoolLevel(uint citizenID)
+###### public [Level](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Level) GetCurrentSchoolLevel(uint citizenID)
 
-###### public static [Gender](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Gender) GetGender(uint citizenID)
+###### public static [Gender](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Gender) GetGender(uint citizenID)
 
-###### public [CitizenInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInfo) GetCitizenInfo(uint citizenID)
+###### public [CitizenInfo](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenInfo) GetCitizenInfo(uint citizenID)
 
 ###### public void SetLocationByBuilding(uint citizenID, ushort buildingID)
 
@@ -94,69 +94,69 @@
 
 ###### public void SetParkedVehicle(uint citizenID, ushort parkedVehicleID)
 
-###### public uint GetContainingUnit(uint citizenID, uint units, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenUnit.Flags) flag)
+###### public uint GetContainingUnit(uint citizenID, uint units, [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenUnit.Flags) flag)
 
-###### public bool AddToUnits(uint citizenID, uint units, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenUnit.Flags) flag)
+###### public bool AddToUnits(uint citizenID, uint units, [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenUnit.Flags) flag)
 
-###### public bool AddToUnit(uint citizenID, ref [CitizenUnit](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenUnit) data)
+###### public bool AddToUnit(uint citizenID, ref [CitizenUnit](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenUnit) data)
 
-###### public bool RemoveFromUnits(uint citizenID, uint units, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenUnit.Flags) flag)
+###### public bool RemoveFromUnits(uint citizenID, uint units, [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenUnit.Flags) flag)
 
-###### public bool RemoveFromUnit(uint citizenID, ref [CitizenUnit](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenUnit) data)
+###### public bool RemoveFromUnit(uint citizenID, ref [CitizenUnit](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenUnit) data)
 
-###### public static [Health](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Health) GetHealthLevel(int health)
+###### public static [Health](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Health) GetHealthLevel(int health)
 
-###### public static [Wellbeing](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Wellbeing) GetWellbeingLevel([Education](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Education) education, int wellbeing)
+###### public static [Wellbeing](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Wellbeing) GetWellbeingLevel([Education](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Education) education, int wellbeing)
 
 ###### public static int GetHappiness(int health, int wellbeing)
 
-###### public static [Happiness](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Happiness) GetHappinessLevel(int happiness)
+###### public static [Happiness](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Happiness) GetHappinessLevel(int happiness)
 
-###### public static [AgeGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgeGroup) GetAgeGroup(int age)
+###### public static [AgeGroup](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.AgeGroup) GetAgeGroup(int age)
 
-###### public static [AgePhase](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgePhase) GetAgePhase([Education](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Education) education, int age)
+###### public static [AgePhase](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.AgePhase) GetAgePhase([Education](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Education) education, int age)
 
-###### public static [Wealth](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Wealth) GetWealthLevel([Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) homeLevel)
+###### public static [Wealth](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Wealth) GetWealthLevel([Level](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Level) homeLevel)
 
-###### public static int GetWorkProbability([Wellbeing](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Wellbeing) wellbeingLevel, [Wealth](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Wealth) wealthLevel)
+###### public static int GetWorkProbability([Wellbeing](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Wellbeing) wellbeingLevel, [Wealth](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Wealth) wealthLevel)
 
-###### public static int GetWorkEfficiency([Health](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Health) healthLevel)
+###### public static int GetWorkEfficiency([Health](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Health) healthLevel)
 
 ###### public static int GetCrimeRate(int unemploymentLength)
 
-###### public static int GetIncomeRate([AgePhase](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase, int unemploymentLength)
+###### public static int GetIncomeRate([AgePhase](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase, int unemploymentLength)
 
-###### public static int GetHealthCareRequirement([AgePhase](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
+###### public static int GetHealthCareRequirement([AgePhase](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
 
-###### public static int GetDeathCareRequirement([AgePhase](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
+###### public static int GetDeathCareRequirement([AgePhase](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
 
-###### public static int GetPoliceDepartmentRequirement([AgePhase](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
+###### public static int GetPoliceDepartmentRequirement([AgePhase](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
 
-###### public static int GetFireDepartmentRequirement([AgePhase](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
+###### public static int GetFireDepartmentRequirement([AgePhase](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
 
-###### public static int GetEducationRequirement([AgePhase](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
+###### public static int GetEducationRequirement([AgePhase](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
 
-###### public static int GetEntertainmentRequirement([AgePhase](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
+###### public static int GetEntertainmentRequirement([AgePhase](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
 
-###### public static int GetTransportRequirement([AgePhase](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
+###### public static int GetTransportRequirement([AgePhase](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
 
-###### public static int GetWorkRequirement([AgePhase](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
+###### public static int GetWorkRequirement([AgePhase](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.AgePhase) agePhase)
 
-###### public static int GetMaxCrimeRate([Wellbeing](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Wellbeing) happinessLevel)
+###### public static int GetMaxCrimeRate([Wellbeing](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Wellbeing) happinessLevel)
 
-###### public static int GetElectricityConsumption([Education](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Education) educationLevel)
+###### public static int GetElectricityConsumption([Education](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Education) educationLevel)
 
-###### public static int GetWaterConsumption([Education](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Education) educationLevel)
+###### public static int GetWaterConsumption([Education](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Education) educationLevel)
 
-###### public static int GetSewageAccumulation([Education](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Education) educationLevel)
+###### public static int GetSewageAccumulation([Education](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Education) educationLevel)
 
-###### public static int GetGarbageAccumulation([Education](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Education) educationLevel)
+###### public static int GetGarbageAccumulation([Education](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Education) educationLevel)
 
-###### public void GetCitizenHomeBehaviour(ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount)
+###### public void GetCitizenHomeBehaviour(ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount)
 
-###### public void GetCitizenWorkBehaviour(ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount)
+###### public void GetCitizenWorkBehaviour(ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount)
 
-###### public void GetCitizenStudentBehaviour(ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount)
+###### public void GetCitizenStudentBehaviour(ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount)
 
-###### public void GetCitizenVisitBehaviour(ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount)
+###### public void GetCitizenVisitBehaviour(ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount)
 

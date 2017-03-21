@@ -1,4 +1,4 @@
-# public class [GameAreaProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaProperties)
+# public class [GameAreaProperties](https://github.com/klparrot/Assembly-CSharp/wiki/GameAreaProperties)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
@@ -10,7 +10,7 @@
 
 ###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_directionArrow
 
-###### public [MessageInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageInfo) m_unlockMessage
+###### public [MessageInfo](https://github.com/klparrot/Assembly-CSharp/wiki/MessageInfo) m_unlockMessage
 
 ###### public int[] m_baseAreaPrices
 

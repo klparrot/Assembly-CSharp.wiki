@@ -1,4 +1,4 @@
-# struct [ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo)
+# struct [ProgressInfo](https://github.com/klparrot/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo)
 **Base Class**: ValueType  
 
 ## Fields
@@ -14,5 +14,5 @@
 
 ###### public string m_progress
 
-###### public [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)\> m_prefabs
+###### public [FastList](https://github.com/klparrot/Assembly-CSharp/wiki/FastList`1)\<[PrefabInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabInfo)\> m_prefabs
 

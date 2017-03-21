@@ -1,5 +1,5 @@
-# public abstract class [KeyShortcuts](https://github.com/cities-skylines/Assembly-CSharp/wiki/KeyShortcuts)
-**Base Class**: [UIKeyShortcuts](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyShortcuts)  
+# public abstract class [KeyShortcuts](https://github.com/klparrot/Assembly-CSharp/wiki/KeyShortcuts)
+**Base Class**: [UIKeyShortcuts](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIKeyShortcuts)  
 
 ## Methods
 ###### protected void SelectUIButton(string tagString)

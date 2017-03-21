@@ -1,9 +1,9 @@
-# class [Prop](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.Prop)
+# class [Prop](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo.Prop)
 
 ## Fields
-###### public [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) m_prop
+###### public [PropInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo) m_prop
 
-###### public [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) m_tree
+###### public [TreeInfo](https://github.com/klparrot/Assembly-CSharp/wiki/TreeInfo) m_tree
 
 ###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_position
 
@@ -13,9 +13,9 @@
 
 ###### public bool m_fixedHeight
 
-###### public [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) m_finalProp
+###### public [PropInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo) m_finalProp
 
-###### public [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) m_finalTree
+###### public [TreeInfo](https://github.com/klparrot/Assembly-CSharp/wiki/TreeInfo) m_finalTree
 
 ###### public int m_requiredLength
 

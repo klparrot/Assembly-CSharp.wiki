@@ -1,8 +1,8 @@
-# public struct [LightData](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightData)
+# public struct [LightData](https://github.com/klparrot/Assembly-CSharp/wiki/LightData)
 **Base Class**: ValueType  
 
 ## Fields
-###### public [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) m_id
+###### public [InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) m_id
 
 ###### public [LightType](http://docs.unity3d.com/ScriptReference/LightType.html) m_type
 
@@ -21,11 +21,11 @@
 ###### public float m_fadeSpeed
 
 ## Constructors
-###### public LightData([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, float intensity, float range)
+###### public LightData([InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) id, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, float intensity, float range)
 
-###### public LightData([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, float intensity, float range, float fadeSpeed)
+###### public LightData([InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) id, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, float intensity, float range, float fadeSpeed)
 
-###### public LightData([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [LightType](http://docs.unity3d.com/ScriptReference/LightType.html) type, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, float intensity, float range, float spotAngle)
+###### public LightData([InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) id, [LightType](http://docs.unity3d.com/ScriptReference/LightType.html) type, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, float intensity, float range, float spotAngle)
 
-###### public LightData([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [LightType](http://docs.unity3d.com/ScriptReference/LightType.html) type, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, float intensity, float range, float spotAngle, float fadeSpeed)
+###### public LightData([InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) id, [LightType](http://docs.unity3d.com/ScriptReference/LightType.html) type, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, float intensity, float range, float spotAngle, float fadeSpeed)
 

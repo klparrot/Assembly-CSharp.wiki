@@ -1,4 +1,4 @@
-# public class [RenderProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderProperties)
+# public class [RenderProperties](https://github.com/klparrot/Assembly-CSharp/wiki/RenderProperties)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
@@ -42,7 +42,7 @@
 
 ###### public float m_inscatteringTransitionSoftness
 
-###### public [Texture3DWrapper](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Texture3DWrapper) m_ColorCorrectionLUT
+###### public [Texture3DWrapper](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Texture3DWrapper) m_ColorCorrectionLUT
 
 ## Methods
 ###### private void Awake()

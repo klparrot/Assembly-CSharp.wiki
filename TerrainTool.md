@@ -1,8 +1,8 @@
-# public class [TerrainTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool)
-**Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
+# public class [TerrainTool](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainTool)
+**Base Class**: [ToolBase](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields
-###### public [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode) m_mode
+###### public [Mode](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainTool.Mode) m_mode
 
 ###### public float m_brushSize
 
@@ -10,13 +10,13 @@
 
 ###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_brush
 
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_shiftCursor
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_shiftCursor
 
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_levelCursor
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_levelCursor
 
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_softenCursor
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_softenCursor
 
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_slopeCursor
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_slopeCursor
 
 ###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mousePosition
 
@@ -46,13 +46,13 @@
 
 ###### private int m_undoBufferFreePointer
 
-###### private List\<[UndoStroke](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.UndoStroke)\> m_undoList
+###### private List\<[UndoStroke](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainTool.UndoStroke)\> m_undoList
 
 ###### private bool m_strokeInProgress
 
 ###### private bool m_undoRequest
 
-###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_UndoKey
+###### private [SavedInputKey](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_UndoKey
 
 ## Methods
 ###### public bool IsUndoAvailable()
@@ -67,7 +67,7 @@
 
 ###### protected void OnEnable()
 
-###### private void OnLevelLoaded([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### private void OnLevelLoaded([UpdateMode](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### protected void OnDisable()
 

@@ -1,4 +1,4 @@
-# class [InfoRenderer](https://github.com/cities-skylines/Assembly-CSharp/wiki/PreviewCamera.InfoRenderer)
+# class [InfoRenderer](https://github.com/klparrot/Assembly-CSharp/wiki/PreviewCamera.InfoRenderer)
 
 ## Fields
 ###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_PreviewCubeMaterial
@@ -13,10 +13,10 @@
 
 ###### private [Bounds](http://docs.unity3d.com/ScriptReference/Bounds.html) m_Bounds
 
-###### private [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) m_CachedBuildingInfo
+###### private [BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo) m_CachedBuildingInfo
 
 ## Properties
-###### private [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) buildingInfo { get; }
+###### private [BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo) buildingInfo { get; }
 
 ###### public [Matrix4x4](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) matrix { get; set; }
 

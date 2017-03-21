@@ -1,8 +1,8 @@
-# public sealed class [TouristVehicleWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TouristVehicleWorldInfoPanel)
-**Base Class**: [VehicleWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleWorldInfoPanel)  
+# public sealed class [TouristVehicleWorldInfoPanel](https://github.com/klparrot/Assembly-CSharp/wiki/TouristVehicleWorldInfoPanel)
+**Base Class**: [VehicleWorldInfoPanel](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleWorldInfoPanel)  
 
 ## Fields
-###### private [TouristWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TouristWorldInfoPanel) m_TouristOwner
+###### private [TouristWorldInfoPanel](https://github.com/klparrot/Assembly-CSharp/wiki/TouristWorldInfoPanel) m_TouristOwner
 
 ## Methods
 ###### protected void Start()

@@ -1,5 +1,5 @@
-# public class [MapMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/MapMetaData)
-**Base Class**: [MetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/MetaData)  
+# public class [MapMetaData](https://github.com/klparrot/Assembly-CSharp/wiki/MapMetaData)
+**Base Class**: [MetaData](https://github.com/klparrot/Assembly-CSharp/wiki/MetaData)  
 
 ## Fields
 ###### public bool builtin
@@ -10,9 +10,9 @@
 
 ###### public DateTime timeStamp
 
-###### public [Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) imageRef
+###### public [Asset](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) imageRef
 
-###### public [Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) steamPreviewRef
+###### public [Asset](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) steamPreviewRef
 
 ###### public int publishedHash
 

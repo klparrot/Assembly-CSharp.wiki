@@ -1,4 +1,4 @@
-# struct [PulseGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.PulseGroup)
+# struct [PulseGroup](https://github.com/klparrot/Assembly-CSharp/wiki/WaterManager.PulseGroup)
 **Base Class**: ValueType  
 
 ## Fields

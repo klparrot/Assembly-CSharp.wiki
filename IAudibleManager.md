@@ -1,5 +1,5 @@
-# public interface [IAudibleManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IAudibleManager)
+# public interface [IAudibleManager](https://github.com/klparrot/Assembly-CSharp/wiki/IAudibleManager)
 
 ## Methods
-###### public void PlayAudio([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo)
+###### public void PlayAudio([ListenerInfo](https://github.com/klparrot/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo)
 

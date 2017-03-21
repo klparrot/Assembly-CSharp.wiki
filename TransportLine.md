@@ -1,12 +1,12 @@
-# public struct [TransportLine](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLine)
+# public struct [TransportLine](https://github.com/klparrot/Assembly-CSharp/wiki/TransportLine)
 **Base Class**: ValueType  
 
 ## Fields
-###### public [TransportPassengerData](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportPassengerData) m_passengers
+###### public [TransportPassengerData](https://github.com/klparrot/Assembly-CSharp/wiki/TransportPassengerData) m_passengers
 
 ###### public [Bounds](http://docs.unity3d.com/ScriptReference/Bounds.html) m_bounds
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLine.Flags) m_flags
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/TransportLine.Flags) m_flags
 
 ###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_color
 
@@ -19,16 +19,16 @@
 ###### public ushort m_infoIndex
 
 ## Properties
-###### public [TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo) Info { get; set; }
+###### public [TransportInfo](https://github.com/klparrot/Assembly-CSharp/wiki/TransportInfo) Info { get; set; }
 
 ###### public bool Complete { get; }
 
 ## Methods
-###### public void RenderLine([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, int layerMask, ushort lineID)
+###### public void RenderLine([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, int layerMask, ushort lineID)
 
-###### public void AddVehicle(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data, bool findTargetStop)
+###### public void AddVehicle(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data, bool findTargetStop)
 
-###### public void RemoveVehicle(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data)
+###### public void RemoveVehicle(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data)
 
 ###### public int CountStops(ushort lineID)
 
@@ -82,23 +82,23 @@
 
 ###### public bool UpdatePaths(ushort lineID)
 
-###### private bool UpdateSegment(ushort lineID, ushort segmentID, ref [NetSegment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment) data)
+###### private bool UpdateSegment(ushort lineID, ushort segmentID, ref [NetSegment](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment) data)
 
-###### private bool StartPathFind(ushort lineID, ushort segmentID, ref [NetSegment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment) data)
+###### private bool StartPathFind(ushort lineID, ushort segmentID, ref [NetSegment](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment) data)
 
 ###### public bool UpdateMeshData(ushort lineID)
 
 ###### public static bool CalculatePathSegmentCount(uint path, ref int segmentCount, ref int curveCount, ref float totalLength)
 
-###### public static void FillPathSegments(uint path, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, [Bezier3[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) curves, ref int segmentIndex, ref int curveIndex, ref float currentLength, float lengthScale, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) minPos, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) maxPos)
+###### public static void FillPathSegments(uint path, [MeshData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, [Bezier3[]](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) curves, ref int segmentIndex, ref int curveIndex, ref float currentLength, float lengthScale, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) minPos, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) maxPos)
 
 ###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetColor()
 
-###### private static [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) CalculateVertexColor([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) vertex, [Bezier3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) bezier)
+###### private static [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) CalculateVertexColor([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) vertex, [Bezier3](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) bezier)
 
 ###### private static [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) CalculateVertexColor([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) vertex, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
-###### public static void FillPathSegment([Bezier3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) bezier, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, [Bezier3[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) curves, int segmentIndex, int curveIndex, float startOffset, float endOffset, float halfWidth, float halfHeight)
+###### public static void FillPathSegment([Bezier3](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) bezier, [MeshData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, [Bezier3[]](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Bezier3) curves, int segmentIndex, int curveIndex, float startOffset, float endOffset, float halfWidth, float halfHeight)
 
-###### public static void FillPathNode([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, int segmentIndex)
+###### public static void FillPathNode([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, [MeshData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.MeshData) meshData, int segmentIndex)
 

@@ -1,5 +1,5 @@
-# public class [SpaceElevatorAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/SpaceElevatorAI)
-**Base Class**: [PlayerBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerBuildingAI)  
+# public class [SpaceElevatorAI](https://github.com/klparrot/Assembly-CSharp/wiki/SpaceElevatorAI)
+**Base Class**: [PlayerBuildingAI](https://github.com/klparrot/Assembly-CSharp/wiki/PlayerBuildingAI)  
 
 ## Fields
 ###### public int m_workPlaceCount0
@@ -27,35 +27,35 @@
 ###### public int m_touristFactor2
 
 ## Methods
-###### public void GetImmaterialResourceRadius(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, out [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource1, out float radius1, out [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource2, out float radius2)
+###### public void GetImmaterialResourceRadius(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, out [Resource](https://github.com/klparrot/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource1, out float radius1, out [Resource](https://github.com/klparrot/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource2, out float radius2)
 
-###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetColor(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [InfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.InfoMode) infoMode)
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetColor(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [InfoMode](https://github.com/klparrot/Assembly-CSharp/wiki/InfoManager.InfoMode) infoMode)
 
-###### public int GetResourceRate(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource)
+###### public int GetResourceRate(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [Resource](https://github.com/klparrot/Assembly-CSharp/wiki/ImmaterialResourceManager.Resource) resource)
 
-###### public void CreateBuilding(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void CreateBuilding(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public void BuildingLoaded(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, uint version)
+###### public void BuildingLoaded(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, uint version)
 
-###### public void ReleaseBuilding(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void ReleaseBuilding(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### protected void ManualActivation(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData)
+###### protected void ManualActivation(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData)
 
-###### protected void ManualDeactivation(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData)
+###### protected void ManualDeactivation(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData)
 
-###### public void PathfindSuccess(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [PathFindType](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI.PathFindType) type)
+###### public void PathfindSuccess(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [PathFindType](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingAI.PathFindType) type)
 
-###### public void PathfindFailure(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [PathFindType](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI.PathFindType) type)
+###### public void PathfindFailure(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [PathFindType](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingAI.PathFindType) type)
 
-###### public void StartTransfer(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
+###### public void StartTransfer(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
 
-###### public void BuildingDeactivated(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void BuildingDeactivated(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### protected void HandleWorkAndVisitPlaces(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveWorkerCount, ref int totalWorkerCount, ref int workPlaceCount, ref int aliveVisitorCount, ref int totalVisitorCount, ref int visitPlaceCount)
+###### protected void HandleWorkAndVisitPlaces(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveWorkerCount, ref int totalWorkerCount, ref int workPlaceCount, ref int aliveVisitorCount, ref int totalVisitorCount, ref int visitPlaceCount)
 
-###### public void SimulationStep(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) frameData)
+###### public void SimulationStep(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) frameData)
 
-###### protected void ProduceGoods(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) frameData, int productionRate, ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int aliveWorkerCount, int totalWorkerCount, int workPlaceCount, int aliveVisitorCount, int totalVisitorCount, int visitPlaceCount)
+###### protected void ProduceGoods(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) frameData, int productionRate, ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int aliveWorkerCount, int totalWorkerCount, int workPlaceCount, int aliveVisitorCount, int totalVisitorCount, int visitPlaceCount)
 
 ###### public void GetPollutionAccumulation(out int ground, out int noise)
 
@@ -65,5 +65,5 @@
 
 ###### public string GetLocalizedTooltip()
 
-###### public string GetLocalizedStats(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public string GetLocalizedStats(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 

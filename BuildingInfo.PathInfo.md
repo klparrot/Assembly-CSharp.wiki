@@ -1,7 +1,7 @@
-# class [PathInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.PathInfo)
+# class [PathInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo.PathInfo)
 
 ## Fields
-###### public [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) m_netInfo
+###### public [NetInfo](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo) m_netInfo
 
 ###### public [Vector3[]](http://docs.unity3d.com/ScriptReference/Vector3.html) m_nodes
 

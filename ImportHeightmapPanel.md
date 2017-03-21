@@ -1,14 +1,14 @@
-# public class [ImportHeightmapPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImportHeightmapPanel)
-**Base Class**: [HeightmapPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/HeightmapPanel)  
+# public class [ImportHeightmapPanel](https://github.com/klparrot/Assembly-CSharp/wiki/ImportHeightmapPanel)
+**Base Class**: [HeightmapPanel](https://github.com/klparrot/Assembly-CSharp/wiki/HeightmapPanel)  
 
 ## Fields
 ###### public float m_SafeMargin
 
 ###### public float m_ShowHideTime
 
-###### public [EasingType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.EasingType) m_ShowEasingType
+###### public [EasingType](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.EasingType) m_ShowEasingType
 
-###### public [EasingType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.EasingType) m_HideEasingType
+###### public [EasingType](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.EasingType) m_HideEasingType
 
 ###### private bool m_Rescaled
 
@@ -18,21 +18,21 @@
 
 ###### public float m_RotationSpeed
 
-###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_LoadingLabel
+###### private [UILabel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_LoadingLabel
 
-###### private [UIListBox](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIListBox) m_FileList
+###### private [UIListBox](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIListBox) m_FileList
 
-###### private [UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_ApplyButton
+###### private [UIButton](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_ApplyButton
 
-###### private [UITextureSprite](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) m_PreviewSprite
+###### private [UITextureSprite](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) m_PreviewSprite
 
-###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_ErrorLabel
+###### private [UILabel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_ErrorLabel
 
-###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_InfoLabel
+###### private [UILabel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_InfoLabel
 
 ###### private [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_LoadingProgress
 
-###### private [FileSystemReporter[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.FileSystemReporter) m_FileSystemReporter
+###### private [FileSystemReporter[]](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.FileSystemReporter) m_FileSystemReporter
 
 ###### private static string[] m_Extensions
 
@@ -44,11 +44,11 @@
 
 ###### private void OnDestroy()
 
-###### private void OnVisibilityChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
+###### private void OnVisibilityChanged([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
 
-###### private void OnFileListVisibilityChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
+###### private void OnFileListVisibilityChanged([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
 
-###### private void Refresh(object sender, [ReporterEventArgs](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.ReporterEventArgs) e)
+###### private void Refresh(object sender, [ReporterEventArgs](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.ReporterEventArgs) e)
 
 ###### private void Awake()
 
@@ -60,7 +60,7 @@
 
 ###### private void Refresh()
 
-###### private void AssignPreview([Image](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Importers.Image) image)
+###### private void AssignPreview([Image](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Importers.Image) image)
 
 ###### private void LoadImageThreaded(string path, uint flags)
 
@@ -68,7 +68,7 @@
 
 ###### public void LoadSelected()
 
-###### public void OnHeightmapSelectionChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int index)
+###### public void OnHeightmapSelectionChanged([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int index)
 
 ###### private void Update()
 

@@ -1,4 +1,4 @@
-# public class [ElectricityProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityProperties)
+# public class [ElectricityProperties](https://github.com/klparrot/Assembly-CSharp/wiki/ElectricityProperties)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Methods

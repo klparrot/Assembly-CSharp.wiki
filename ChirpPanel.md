@@ -1,30 +1,30 @@
-# public class [ChirpPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ChirpPanel)
-**Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
+# public class [ChirpPanel](https://github.com/klparrot/Assembly-CSharp/wiki/ChirpPanel)
+**Base Class**: [ToolsModifierControl](https://github.com/klparrot/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields
 ###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_NotificationSound
 
 ###### public int m_MessageBufferSize
 
-###### private [SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_AutoExpand
+###### private [SavedBool](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedBool) m_AutoExpand
 
-###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_ChirperAudioVolume
+###### private [SavedFloat](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_ChirperAudioVolume
 
 ###### public float m_MessageTimeout
 
 ###### public float m_ShowHideTime
 
-###### public [EasingType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.EasingType) m_ShowEasingType
+###### public [EasingType](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.EasingType) m_ShowEasingType
 
-###### public [EasingType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.EasingType) m_HideEasingType
+###### public [EasingType](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.EasingType) m_HideEasingType
 
 ###### private int m_NewMessageCount
 
-###### private [UIScrollablePanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) m_Container
+###### private [UIScrollablePanel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIScrollablePanel) m_Container
 
-###### private [UIPanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_Chirps
+###### private [UIPanel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_Chirps
 
-###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Counter
+###### private [UILabel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Counter
 
 ###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_DefaultSize
 
@@ -34,12 +34,12 @@
 
 ###### private static string kChirpTemplate
 
-###### private static [ChirpPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ChirpPanel) sInstance
+###### private static [ChirpPanel](https://github.com/klparrot/Assembly-CSharp/wiki/ChirpPanel) sInstance
 
 ## Properties
 ###### public bool isShowing { get; }
 
-###### public static [ChirpPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ChirpPanel) instance { get; }
+###### public static [ChirpPanel](https://github.com/klparrot/Assembly-CSharp/wiki/ChirpPanel) instance { get; }
 
 ## Constructors
 ###### static ChirpPanel()
@@ -51,13 +51,13 @@
 
 ###### public void Collapse()
 
-###### public void AddMessage([IChirperMessage](https://github.com/cities-skylines/ICities/wiki/ICities.IChirperMessage) message)
+###### public void AddMessage([IChirperMessage](https://github.com/klparrot/ICities/wiki/ICities.IChirperMessage) message)
 
-###### public void AddMessage([IChirperMessage](https://github.com/cities-skylines/ICities/wiki/ICities.IChirperMessage) message, bool show)
+###### public void AddMessage([IChirperMessage](https://github.com/klparrot/ICities/wiki/ICities.IChirperMessage) message, bool show)
 
 ###### public void ClearMessages()
 
-###### private IEnumerator\<[MessageBase[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageBase)\> SimulationGetMessages()
+###### private IEnumerator\<[MessageBase[]](https://github.com/klparrot/Assembly-CSharp/wiki/MessageBase)\> SimulationGetMessages()
 
 ###### private IEnumerator SynchronizeMessagesCoroutine()
 
@@ -75,11 +75,11 @@
 
 ###### public void Hide()
 
-###### public void OnMouseDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) component, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### public void OnMouseDown([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) component, [UIMouseEventParameter](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
-###### private IEnumerator SimulationDeleteMessage([MessageBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageBase) message)
+###### private IEnumerator SimulationDeleteMessage([MessageBase](https://github.com/klparrot/Assembly-CSharp/wiki/MessageBase) message)
 
-###### public void OnClick([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### public void OnClick([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
 ###### public static float Integrate(float src, float dst, float speed, float time)
 
@@ -89,7 +89,7 @@
 
 ###### public void Toggle()
 
-###### protected void OnTargetClick([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### protected void OnTargetClick([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
-###### public void AddEntry([IChirperMessage](https://github.com/cities-skylines/ICities/wiki/ICities.IChirperMessage) message, bool noAudio)
+###### public void AddEntry([IChirperMessage](https://github.com/klparrot/ICities/wiki/ICities.IChirperMessage) message, bool noAudio)
 

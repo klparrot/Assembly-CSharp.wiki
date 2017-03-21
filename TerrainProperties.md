@@ -1,4 +1,4 @@
-# public class [TerrainProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainProperties)
+# public class [TerrainProperties](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainProperties)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
@@ -12,11 +12,11 @@
 
 ###### public [Shader](http://docs.unity3d.com/ScriptReference/Shader.html) m_waterTransparentShader
 
-###### public [DecorationInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationInfo) m_grassDecorations
+###### public [DecorationInfo[]](https://github.com/klparrot/Assembly-CSharp/wiki/DecorationInfo) m_grassDecorations
 
-###### public [DecorationInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationInfo) m_fertileDecorations
+###### public [DecorationInfo[]](https://github.com/klparrot/Assembly-CSharp/wiki/DecorationInfo) m_fertileDecorations
 
-###### public [DecorationInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationInfo) m_cliffDecorations
+###### public [DecorationInfo[]](https://github.com/klparrot/Assembly-CSharp/wiki/DecorationInfo) m_cliffDecorations
 
 ###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_grassDiffuse
 

@@ -1,7 +1,7 @@
-# public class [GameAreaManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaManager)
-**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[GameAreaManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaManager), [GameAreaProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaProperties)\>  
-**Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
-**Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
+# public class [GameAreaManager](https://github.com/klparrot/Assembly-CSharp/wiki/GameAreaManager)
+**Base Class**: [SimulationManagerBase](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[GameAreaManager](https://github.com/klparrot/Assembly-CSharp/wiki/GameAreaManager), [GameAreaProperties](https://github.com/klparrot/Assembly-CSharp/wiki/GameAreaProperties)\>  
+**Implements**: [IRenderableManager](https://github.com/klparrot/Assembly-CSharp/wiki/IRenderableManager)  
+**Implements**: [ISimulationManager](https://github.com/klparrot/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
 ###### public int m_areaCount
@@ -38,7 +38,7 @@
 
 ###### private int m_highlightAreaIndex
 
-###### private [CameraController](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController) m_cameraController
+###### private [CameraController](https://github.com/klparrot/Assembly-CSharp/wiki/CameraController) m_cameraController
 
 ###### private float m_borderAlpha
 
@@ -54,9 +54,9 @@
 
 ###### private float m_buildableArea3
 
-###### public [GenericGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericGuide) m_areaNotUnlocked
+###### public [GenericGuide](https://github.com/klparrot/Assembly-CSharp/wiki/GenericGuide) m_areaNotUnlocked
 
-###### public [AreasWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/AreasWrapper) m_AreasWrapper
+###### public [AreasWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/AreasWrapper) m_AreasWrapper
 
 ###### public const float AREAGRID_CELL_SIZE = 1920
 
@@ -88,21 +88,21 @@
 
 ###### private void ReleaseRelay()
 
-###### public void InitializeProperties([GameAreaProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaProperties) properties)
+###### public void InitializeProperties([GameAreaProperties](https://github.com/klparrot/Assembly-CSharp/wiki/GameAreaProperties) properties)
 
-###### public void DestroyProperties([GameAreaProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaProperties) properties)
+###### public void DestroyProperties([GameAreaProperties](https://github.com/klparrot/Assembly-CSharp/wiki/GameAreaProperties) properties)
 
-###### private void OnLevelLoaded([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### private void OnLevelLoaded([UpdateMode](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### private void UpdateAreaMapping()
 
 ###### private void UpdateAreaTexture()
 
-###### protected void BeginRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void BeginRenderingImpl([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### private void Update()
 
-###### protected void BeginOverlayImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void BeginOverlayImpl([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### private void GenerateBorderMesh()
 
@@ -110,17 +110,17 @@
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### private float CalculateBuildableArea(int tileX, int tileZ)
 
-###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/klparrot/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### public bool UnlockArea(int index)
 
 ###### public bool ClampPoint(ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
-###### public bool QuadOutOfArea([Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad)
+###### public bool QuadOutOfArea([Quad2](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad)
 
 ###### public bool PointOutOfArea([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) p)
 
@@ -152,21 +152,21 @@
 
 ###### string ISimulationManager.GetName()
 
-###### [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
+###### [ThreadProfiler](https://github.com/klparrot/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
 
 ###### void ISimulationManager.SimulationStep(int subStep)
 
 ###### string IRenderableManager.GetName()
 
-###### [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
+###### [DrawCallData](https://github.com/klparrot/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
 
-###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

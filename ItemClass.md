@@ -1,14 +1,14 @@
-# public class [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass)
+# public class [ItemClass](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass)
 **Base Class**: [ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html)  
 
 ## Fields
-###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) m_service
+###### public [Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) m_service
 
-###### public [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) m_subService
+###### public [SubService](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.SubService) m_subService
 
-###### public [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) m_level
+###### public [Level](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Level) m_level
 
-###### public [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) m_layer
+###### public [Layer](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Layer) m_layer
 
 ###### public const int PrivateServiceCount = 8
 
@@ -23,5 +23,5 @@
 ###### public const int ZoneCount = 8
 
 ## Methods
-###### public [Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) GetZone()
+###### public [Zone](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Zone) GetZone()
 

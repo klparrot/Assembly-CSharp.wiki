@@ -1,4 +1,4 @@
-# public class [Bindings](https://github.com/cities-skylines/Assembly-CSharp/wiki/Bindings)
+# public class [Bindings](https://github.com/klparrot/Assembly-CSharp/wiki/Bindings)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
@@ -6,15 +6,15 @@
 
 ###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_PlayingColor
 
-###### private [UIPopulationWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIPopulationWrapper) m_Population
+###### private [UIPopulationWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/UIPopulationWrapper) m_Population
 
-###### private [UIPopulationDeltaWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIPopulationDeltaWrapper) m_PopulationDelta
+###### private [UIPopulationDeltaWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/UIPopulationDeltaWrapper) m_PopulationDelta
 
-###### private [UICurrencyWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UICurrencyWrapper) m_Cash
+###### private [UICurrencyWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/UICurrencyWrapper) m_Cash
 
-###### private [UICurrencyDeltaWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UICurrencyDeltaWrapper) m_CashDelta
+###### private [UICurrencyDeltaWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/UICurrencyDeltaWrapper) m_CashDelta
 
-###### private [UIDateTimeWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIDateTimeWrapper) m_GameTime
+###### private [UIDateTimeWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/UIDateTimeWrapper) m_GameTime
 
 ## Properties
 ###### public string population { get; }

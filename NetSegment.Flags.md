@@ -1,43 +1,43 @@
-# enum [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags)
+# enum [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags)
 
 ## Fields
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) None = 0
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) None = 0
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) Created = 1
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) Created = 1
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) Deleted = 2
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) Deleted = 2
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) Original = 4
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) Original = 4
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) Invert = 16
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) Invert = 16
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) Untouchable = 32
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) Untouchable = 32
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) End = 64
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) End = 64
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) WaitingPath = 256
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) WaitingPath = 256
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) PathFailed = 512
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) PathFailed = 512
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) TrafficStart = 4096
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) TrafficStart = 4096
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) TrafficEnd = 8192
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) TrafficEnd = 8192
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) CrossingStart = 16384
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) CrossingStart = 16384
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) CrossingEnd = 32768
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) CrossingEnd = 32768
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) StopRight = 65536
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) StopRight = 65536
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) StopLeft = 131072
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) StopLeft = 131072
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) StopBoth = 196608
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) StopBoth = 196608
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) HeavyBan = 1048576
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) HeavyBan = 1048576
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) Blocked = 2097152
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) Blocked = 2097152
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) Flooded = 4194304
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) Flooded = 4194304
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) All = -1
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) All = -1
 

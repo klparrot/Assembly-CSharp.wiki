@@ -1,5 +1,5 @@
-# public class [GenericTutorialTag](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericTutorialTag)
-**Implements**: [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag)  
+# public class [GenericTutorialTag](https://github.com/klparrot/Assembly-CSharp/wiki/GenericTutorialTag)
+**Implements**: [IUITag](https://github.com/klparrot/Assembly-CSharp/wiki/IUITag)  
 
 ## Properties
 ###### public bool isValid { get; }

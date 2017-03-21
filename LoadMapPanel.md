@@ -1,33 +1,33 @@
-# public class [LoadMapPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadMapPanel)
-**Base Class**: [LoadSavePanelBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadSavePanelBase`1)\<[MapMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/MapMetaData)\>  
+# public class [LoadMapPanel](https://github.com/klparrot/Assembly-CSharp/wiki/LoadMapPanel)
+**Base Class**: [LoadSavePanelBase](https://github.com/klparrot/Assembly-CSharp/wiki/LoadSavePanelBase`1)\<[MapMetaData](https://github.com/klparrot/Assembly-CSharp/wiki/MapMetaData)\>  
 
 ## Fields
 ###### public string m_forceEnvironment
 
-###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_MapName
+###### private [UILabel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_MapName
 
-###### private [UITextureSprite](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) m_SnapShot
+###### private [UITextureSprite](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) m_SnapShot
 
-###### private [UIListBox](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIListBox) m_SaveList
+###### private [UIListBox](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIListBox) m_SaveList
 
-###### private [UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_LoadButton
+###### private [UIButton](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_LoadButton
 
 ###### private static string m_LastSaveName
 
 ## Methods
 ###### protected void Awake()
 
-###### private void OnListingSelectionChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int sel)
+###### private void OnListingSelectionChanged([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int sel)
 
-###### private void OnVisibilityChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
+###### private void OnVisibilityChanged([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
 
-###### private void OnResolutionChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) previousResolution, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) currentResolution)
+###### private void OnResolutionChanged([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) previousResolution, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) currentResolution)
 
-###### private void OnEnterFocus([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIFocusEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIFocusEventParameter) p)
+###### private void OnEnterFocus([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIFocusEventParameter](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIFocusEventParameter) p)
 
-###### public void OnKeyDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
+###### public void OnKeyDown([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
 
-###### private void OnItemDoubleClick([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int sel)
+###### private void OnItemDoubleClick([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, int sel)
 
 ###### protected void Refresh()
 

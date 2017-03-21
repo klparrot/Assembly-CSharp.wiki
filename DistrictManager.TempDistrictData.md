@@ -1,4 +1,4 @@
-# struct [TempDistrictData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.TempDistrictData)
+# struct [TempDistrictData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictManager.TempDistrictData)
 **Base Class**: ValueType  
 
 ## Fields

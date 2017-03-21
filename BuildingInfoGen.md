@@ -1,4 +1,4 @@
-# public class [BuildingInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoGen)
+# public class [BuildingInfoGen](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfoGen)
 **Base Class**: [ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html)  
 
 ## Fields
@@ -24,5 +24,5 @@
 
 ###### public float m_uvmapArea
 
-###### public [BuildingInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoBase) m_buildingInfo
+###### public [BuildingInfoBase](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfoBase) m_buildingInfo
 

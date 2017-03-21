@@ -1,13 +1,13 @@
-# public abstract class [MonoTutorialTag](https://github.com/cities-skylines/Assembly-CSharp/wiki/MonoTutorialTag)
+# public abstract class [MonoTutorialTag](https://github.com/klparrot/Assembly-CSharp/wiki/MonoTutorialTag)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
-**Implements**: [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag)  
+**Implements**: [IUITag](https://github.com/klparrot/Assembly-CSharp/wiki/IUITag)  
 
 ## Fields
 ###### public string m_Tag
 
 ###### public bool m_LocationLess
 
-###### private static Dictionary\<string, [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag)\> m_TutorialTags
+###### private static Dictionary\<string, [IUITag](https://github.com/klparrot/Assembly-CSharp/wiki/IUITag)\> m_TutorialTags
 
 ## Properties
 ###### public bool isDynamic { get; }
@@ -30,5 +30,5 @@
 
 ###### protected void OnDisable()
 
-###### public static [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag) Find(string tag)
+###### public static [IUITag](https://github.com/klparrot/Assembly-CSharp/wiki/IUITag) Find(string tag)
 

@@ -1,14 +1,14 @@
-# public class [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo)
-**Base Class**: [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)  
+# public class [PropInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo)
+**Base Class**: [PrefabInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabInfo)  
 
 ## Fields
-###### public [PropInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfoGen) m_generatedInfo
+###### public [PropInfoGen](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfoGen) m_generatedInfo
 
-###### public [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass) m_class
+###### public [ItemClass](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass) m_class
 
-###### public [Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
+###### public [Placement](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
 
-###### public [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
+###### public [Availability](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
 
 ###### public float m_minScale
 
@@ -24,15 +24,15 @@
 
 ###### public [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_lodObject
 
-###### public [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.DoorType) m_doorType
+###### public [DoorType](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo.DoorType) m_doorType
 
-###### public [Variation[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.Variation) m_variations
+###### public [Variation[]](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo.Variation) m_variations
 
-###### public [ParkingSpace[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.ParkingSpace) m_parkingSpaces
+###### public [ParkingSpace[]](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo.ParkingSpace) m_parkingSpaces
 
-###### public [SpecialPlace[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.SpecialPlace) m_specialPlaces
+###### public [SpecialPlace[]](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo.SpecialPlace) m_specialPlaces
 
-###### public [Effect[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.Effect) m_effects
+###### public [Effect[]](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo.Effect) m_effects
 
 ###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_mesh
 
@@ -103,9 +103,9 @@
 
 ###### public void CheckReferences()
 
-###### public [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) GetVariation(ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
+###### public [PropInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo) GetVariation(ref [Randomizer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
 
-###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetColor(ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetColor(ref [Randomizer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
 
 ###### public void CalculateGeneratedInfo()
 
@@ -115,7 +115,7 @@
 
 ###### public void InitMeshData([Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) rgbAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) xysAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) aciAtlas)
 
-###### public void RenderMesh([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderMesh([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### public string GetLocalizedTitle()
 
@@ -125,7 +125,7 @@
 
 ###### public string GetLocalizedDescriptionShort()
 
-###### public void TerrainUpdated([TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) heightArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) surfaceArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) zoneArea)
+###### public void TerrainUpdated([TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) heightArea, [TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) surfaceArea, [TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) zoneArea)
 
 ###### public int GetConstructionCost()
 

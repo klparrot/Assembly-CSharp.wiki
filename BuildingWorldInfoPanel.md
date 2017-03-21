@@ -1,12 +1,12 @@
-# public abstract class [BuildingWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingWorldInfoPanel)
-**Base Class**: [WorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/WorldInfoPanel)  
+# public abstract class [BuildingWorldInfoPanel](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingWorldInfoPanel)
+**Base Class**: [WorldInfoPanel](https://github.com/klparrot/Assembly-CSharp/wiki/WorldInfoPanel)  
 
 ## Fields
-###### private [UITextField](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextField) m_NameField
+###### private [UITextField](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UITextField) m_NameField
 
-###### private [UIPanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_IconsContainer
+###### private [UIPanel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_IconsContainer
 
-###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_AllGood
+###### private [UILabel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_AllGood
 
 ###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_NoProblemoColor
 
@@ -22,13 +22,13 @@
 
 ###### private static string kProblemIconTemplate
 
-###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kNotificationsNormal
+###### private static [PositionData`1[]](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.PositionData`1) kNotificationsNormal
 
-###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kNotificationsMajor
+###### private static [PositionData`1[]](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.PositionData`1) kNotificationsMajor
 
-###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kNotificationsFatal
+###### private static [PositionData`1[]](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.PositionData`1) kNotificationsFatal
 
-###### private static [PositionData`1[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PositionData`1) kNotifications
+###### private static [PositionData`1[]](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.PositionData`1) kNotifications
 
 ## Properties
 ###### public string buildingName { get; }
@@ -43,7 +43,7 @@
 
 ###### protected void OnSetTarget()
 
-###### private void OnRename([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, string text)
+###### private void OnRename([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, string text)
 
 ###### private IEnumerator SetName(string newName)
 

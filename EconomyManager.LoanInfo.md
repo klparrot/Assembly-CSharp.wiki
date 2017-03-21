@@ -1,4 +1,4 @@
-# struct [LoanInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager.LoanInfo)
+# struct [LoanInfo](https://github.com/klparrot/Assembly-CSharp/wiki/EconomyManager.LoanInfo)
 **Base Class**: ValueType  
 
 ## Fields

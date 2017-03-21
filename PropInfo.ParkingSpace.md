@@ -1,4 +1,4 @@
-# struct [ParkingSpace](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.ParkingSpace)
+# struct [ParkingSpace](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo.ParkingSpace)
 **Base Class**: ValueType  
 
 ## Fields

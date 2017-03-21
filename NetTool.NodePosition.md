@@ -1,8 +1,8 @@
-# struct [NodePosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.NodePosition)
+# struct [NodePosition](https://github.com/klparrot/Assembly-CSharp/wiki/NetTool.NodePosition)
 **Base Class**: ValueType  
 
 ## Fields
-###### public [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) m_nodeInfo
+###### public [NetInfo](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo) m_nodeInfo
 
 ###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_position
 

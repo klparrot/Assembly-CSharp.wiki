@@ -1,4 +1,4 @@
-# public class [CameraController](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController)
+# public class [CameraController](https://github.com/klparrot/Assembly-CSharp/wiki/CameraController)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
@@ -50,7 +50,7 @@
 
 ###### private float m_originalHeight
 
-###### public [ColorCorrectionLut](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.ColorCorrectionLut) m_MainLUT
+###### public [ColorCorrectionLut](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.ColorCorrectionLut) m_MainLUT
 
 ###### public [MonoBehaviour[]](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html) m_NormalPostChain
 
@@ -72,11 +72,11 @@
 
 ###### private float m_DefaultMaxBlurSize
 
-###### private [TiltShiftEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/TiltShiftEffect) m_TiltShift
+###### private [TiltShiftEffect](https://github.com/klparrot/Assembly-CSharp/wiki/TiltShiftEffect) m_TiltShift
 
-###### private [FilmGrainEffect](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.FilmGrainEffect) m_FilmGrain
+###### private [FilmGrainEffect](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.FilmGrainEffect) m_FilmGrain
 
-###### private [SMAA](https://github.com/cities-skylines/Assembly-CSharp/wiki/SMAA) m_SMAA
+###### private [SMAA](https://github.com/klparrot/Assembly-CSharp/wiki/SMAA) m_SMAA
 
 ###### private [Light](http://docs.unity3d.com/ScriptReference/Light.html) m_Mainlight
 
@@ -104,9 +104,9 @@
 
 ###### private float m_originalFarPlane
 
-###### private [ViewMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController.ViewMode) m_viewmode
+###### private [ViewMode](https://github.com/klparrot/Assembly-CSharp/wiki/CameraController.ViewMode) m_viewmode
 
-###### private [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) m_targetInstance
+###### private [InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) m_targetInstance
 
 ###### private [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) m_previousTargetRotation
 
@@ -126,45 +126,45 @@
 
 ###### private float m_cachedHeight
 
-###### private [SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_edgeScrolling
+###### private [SavedBool](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedBool) m_edgeScrolling
 
-###### private [SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_mouseWheelZoom
+###### private [SavedBool](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedBool) m_mouseWheelZoom
 
-###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_mouseSensitivity
+###### private [SavedFloat](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_mouseSensitivity
 
-###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_edgeScrollSensitivity
+###### private [SavedFloat](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_edgeScrollSensitivity
 
-###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraMoveLeft
+###### private [SavedInputKey](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraMoveLeft
 
-###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraMoveRight
+###### private [SavedInputKey](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraMoveRight
 
-###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraMoveForward
+###### private [SavedInputKey](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraMoveForward
 
-###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraMoveBackward
+###### private [SavedInputKey](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraMoveBackward
 
-###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraMouseRotate
+###### private [SavedInputKey](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraMouseRotate
 
-###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraRotateLeft
+###### private [SavedInputKey](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraRotateLeft
 
-###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraRotateRight
+###### private [SavedInputKey](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraRotateRight
 
-###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraRotateUp
+###### private [SavedInputKey](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraRotateUp
 
-###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraRotateDown
+###### private [SavedInputKey](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraRotateDown
 
-###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraZoomCloser
+###### private [SavedInputKey](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraZoomCloser
 
-###### private [SavedInputKey](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraZoomAway
+###### private [SavedInputKey](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedInputKey) m_cameraZoomAway
 
-###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_TiltShiftAmount
+###### private [SavedFloat](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_TiltShiftAmount
 
-###### private [SavedFloat](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_FilmGrainAmount
+###### private [SavedFloat](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedFloat) m_FilmGrainAmount
 
-###### private [SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_Antialiasing
+###### private [SavedInt](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedInt) m_Antialiasing
 
-###### private [SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_ShadowsDistance
+###### private [SavedInt](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedInt) m_ShadowsDistance
 
-###### private [SavedInt](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedInt) m_ShadowsQuality
+###### private [SavedInt](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedInt) m_ShadowsQuality
 
 ## Properties
 ###### public bool isTiltShiftDisabled { get; }
@@ -178,7 +178,7 @@
 
 ###### private void OnDestroy()
 
-###### public void SetViewMode([ViewMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/CameraController.ViewMode) viewmode)
+###### public void SetViewMode([ViewMode](https://github.com/klparrot/Assembly-CSharp/wiki/CameraController.ViewMode) viewmode)
 
 ###### public void SetOverrideModeOn([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) angle, float zoom)
 
@@ -188,13 +188,13 @@
 
 ###### public void ClearTarget()
 
-###### public void SetTarget([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, bool zoomIn)
+###### public void SetTarget([InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) id, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, bool zoomIn)
 
-###### public void ChangeTarget([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) oldID, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) newID)
+###### public void ChangeTarget([InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) oldID, [InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) newID)
 
-###### public [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) GetTarget()
+###### public [InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) GetTarget()
 
-###### public bool HasTarget([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id)
+###### public bool HasTarget([InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) id)
 
 ###### private bool FollowTarget(bool zoomIn)
 

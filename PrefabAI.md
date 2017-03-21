@@ -1,4 +1,4 @@
-# public class [PrefabAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabAI)
+# public class [PrefabAI](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabAI)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Methods

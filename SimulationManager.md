@@ -1,14 +1,14 @@
-# public class [SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager)
-**Base Class**: [Singleton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Singleton`1)\<[SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager)\>  
+# public class [SimulationManager](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager)
+**Base Class**: [Singleton](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Singleton`1)\<[SimulationManager](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager)\>  
 
 ## Fields
-###### public [SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData) m_metaData
+###### public [SimulationMetaData](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationMetaData) m_metaData
 
-###### public [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) m_simulationProfiler
+###### public [ThreadProfiler](https://github.com/klparrot/Assembly-CSharp/wiki/ThreadProfiler) m_simulationProfiler
 
 ###### public DateTime m_currentGameTime
 
-###### public [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) m_randomizer
+###### public [Randomizer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) m_randomizer
 
 ###### public uint m_currentTickIndex
 
@@ -28,7 +28,7 @@
 
 ###### public float m_referenceTimer
 
-###### public [ViewData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.ViewData) m_simulationView
+###### public [ViewData](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.ViewData) m_simulationView
 
 ###### public Dictionary\<string, byte[]\> m_serializableDataStorage
 
@@ -38,11 +38,11 @@
 
 ###### public long m_timeOffsetTicks
 
-###### public [ManagersWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/ManagersWrapper) m_ManagersWrapper
+###### public [ManagersWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/ManagersWrapper) m_ManagersWrapper
 
-###### public [SerializableDataWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/SerializableDataWrapper) m_SerializableDataWrapper
+###### public [SerializableDataWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/SerializableDataWrapper) m_SerializableDataWrapper
 
-###### public [ThreadingWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadingWrapper) m_ThreadingWrapper
+###### public [ThreadingWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/ThreadingWrapper) m_ThreadingWrapper
 
 ###### private bool m_simulationPaused
 
@@ -58,11 +58,11 @@
 
 ###### private bool m_inSimulationStep
 
-###### private Queue\<[AsyncTaskBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTaskBase)\> m_simulationActions
+###### private Queue\<[AsyncTaskBase](https://github.com/klparrot/Assembly-CSharp/wiki/AsyncTaskBase)\> m_simulationActions
 
 ###### private bool m_hasActions
 
-###### private [ViewData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.ViewData) m_tempView
+###### private [ViewData](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.ViewData) m_tempView
 
 ###### private object m_viewLock
 
@@ -70,7 +70,7 @@
 
 ###### public static int SYNCHRONIZE_TIMEOUT
 
-###### private static [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)\> m_managers
+###### private static [FastList](https://github.com/klparrot/Assembly-CSharp/wiki/FastList`1)\<[ISimulationManager](https://github.com/klparrot/Assembly-CSharp/wiki/ISimulationManager)\> m_managers
 
 ## Properties
 ###### public bool Terminated { get; }
@@ -97,23 +97,23 @@
 
 ###### public static void RegisterManager([Object](http://docs.unity3d.com/ScriptReference/Object.html) manager)
 
-###### public static void RegisterSimulationManager([ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager) manager)
+###### public static void RegisterSimulationManager([ISimulationManager](https://github.com/klparrot/Assembly-CSharp/wiki/ISimulationManager) manager)
 
-###### public static void GetManagers(out [ISimulationManager[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager) managers, out int count)
+###### public static void GetManagers(out [ISimulationManager[]](https://github.com/klparrot/Assembly-CSharp/wiki/ISimulationManager) managers, out int count)
 
-###### public void SetView([ViewData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.ViewData) viewData)
+###### public void SetView([ViewData](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.ViewData) viewData)
 
 ###### private void Update()
 
 ###### public DateTime FrameToTime(uint frame)
 
-###### public [AsyncAction](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncAction) AddAction(string name, Action action)
+###### public [AsyncAction](https://github.com/klparrot/Assembly-CSharp/wiki/AsyncAction) AddAction(string name, Action action)
 
-###### public [AsyncAction](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncAction) AddAction(Action action)
+###### public [AsyncAction](https://github.com/klparrot/Assembly-CSharp/wiki/AsyncAction) AddAction(Action action)
 
-###### public [AsyncTask](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTask) AddAction(string name, IEnumerator action)
+###### public [AsyncTask](https://github.com/klparrot/Assembly-CSharp/wiki/AsyncTask) AddAction(string name, IEnumerator action)
 
-###### public [AsyncTask](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTask) AddAction(IEnumerator action)
+###### public [AsyncTask](https://github.com/klparrot/Assembly-CSharp/wiki/AsyncTask) AddAction(IEnumerator action)
 
 ###### public AsyncTask\<T\> AddAction(string name, IEnumerator\<T\> action)
 
@@ -127,9 +127,9 @@
 
 ###### private void SimulationStep()
 
-###### public static void Managers_UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, float minProgress, float maxProgress)
+###### public static void Managers_UpdateData([UpdateMode](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, float minProgress, float maxProgress)
 
-###### public static void Managers_LateUpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, float minProgress, float maxProgress)
+###### public static void Managers_LateUpdateData([UpdateMode](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, float minProgress, float maxProgress)
 
-###### private void LateUpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, float minProgress, float maxProgress)
+###### private void LateUpdateData([UpdateMode](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, float minProgress, float maxProgress)
 

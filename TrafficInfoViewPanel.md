@@ -1,5 +1,5 @@
-# public class [TrafficInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TrafficInfoViewPanel)
-**Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
+# public class [TrafficInfoViewPanel](https://github.com/klparrot/Assembly-CSharp/wiki/TrafficInfoViewPanel)
+**Base Class**: [InfoViewPanel](https://github.com/klparrot/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields
 ###### private bool m_initialized

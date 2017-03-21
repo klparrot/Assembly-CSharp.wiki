@@ -1,4 +1,4 @@
-# struct [Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterManager.Node)
+# struct [Node](https://github.com/klparrot/Assembly-CSharp/wiki/WaterManager.Node)
 **Base Class**: ValueType  
 
 ## Fields

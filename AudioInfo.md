@@ -1,4 +1,4 @@
-# public class [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo)
+# public class [AudioInfo](https://github.com/klparrot/Assembly-CSharp/wiki/AudioInfo)
 **Base Class**: [ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html)  
 
 ## Fields
@@ -16,7 +16,7 @@
 
 ###### public bool m_randomTime
 
-###### public [Variation[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo.Variation) m_variations
+###### public [Variation[]](https://github.com/klparrot/Assembly-CSharp/wiki/AudioInfo.Variation) m_variations
 
 ## Methods
 ###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) ObtainClip()
@@ -25,5 +25,5 @@
 
 ###### public void ReleaseClip()
 
-###### public [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) GetVariation(ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
+###### public [AudioInfo](https://github.com/klparrot/Assembly-CSharp/wiki/AudioInfo) GetVariation(ref [Randomizer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
 

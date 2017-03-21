@@ -1,8 +1,8 @@
-# public class [ResourceTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/ResourceTool)
-**Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
+# public class [ResourceTool](https://github.com/klparrot/Assembly-CSharp/wiki/ResourceTool)
+**Base Class**: [ToolBase](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields
-###### public [Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) m_resource
+###### public [Resource](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceManager.Resource) m_resource
 
 ###### public float m_brushSize
 
@@ -10,7 +10,7 @@
 
 ###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_brush
 
-###### public [CursorInfo[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_resourceCursors
+###### public [CursorInfo[]](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_resourceCursors
 
 ###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mousePosition
 

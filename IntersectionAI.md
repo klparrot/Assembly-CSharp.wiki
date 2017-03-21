@@ -1,12 +1,12 @@
-# public class [IntersectionAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/IntersectionAI)
-**Base Class**: [BuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI)  
+# public class [IntersectionAI](https://github.com/klparrot/Assembly-CSharp/wiki/IntersectionAI)
+**Base Class**: [BuildingAI](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingAI)  
 
 ## Fields
 ###### private int m_cachedConstructionCost
 
 ###### private int m_cachedMaintenanceCost
 
-###### private [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_cachedUnlockMilestone
+###### private [MilestoneInfo](https://github.com/klparrot/Assembly-CSharp/wiki/MilestoneInfo) m_cachedUnlockMilestone
 
 ## Methods
 ###### public void InitializePrefab()
@@ -27,7 +27,7 @@
 
 ###### public void GetDecorationArea(out int width, out int length, out float offset)
 
-###### public [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) GetUnlockMilestone()
+###### public [MilestoneInfo](https://github.com/klparrot/Assembly-CSharp/wiki/MilestoneInfo) GetUnlockMilestone()
 
 ###### public bool WorksAsBuilding()
 

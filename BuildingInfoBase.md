@@ -1,8 +1,8 @@
-# public class [BuildingInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoBase)
-**Base Class**: [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)  
+# public class [BuildingInfoBase](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfoBase)
+**Base Class**: [PrefabInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabInfo)  
 
 ## Fields
-###### public [BuildingInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoGen) m_generatedInfo
+###### public [BuildingInfoGen](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfoGen) m_generatedInfo
 
 ###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_overrideMainMesh
 
@@ -22,9 +22,9 @@
 
 ###### public float m_maxLodDistance
 
-###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData
+###### public [MeshData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData
 
-###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshBase
+###### public [MeshData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshBase
 
 ###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMeshCombined1
 

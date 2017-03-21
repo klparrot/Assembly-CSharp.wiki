@@ -1,11 +1,11 @@
-# class [ServiceTypeActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/ServiceTypeGuide.ServiceTypeActivationInfo)
-**Base Class**: [ActivationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
+# class [ServiceTypeActivationInfo](https://github.com/klparrot/Assembly-CSharp/wiki/ServiceTypeGuide.ServiceTypeActivationInfo)
+**Base Class**: [ActivationInfo](https://github.com/klparrot/Assembly-CSharp/wiki/GuideTriggerBase.ActivationInfo)  
 
 ## Fields
-###### protected [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) m_service
+###### protected [Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) m_service
 
 ## Constructors
-###### public ServiceTypeActivationInfo([GuideInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo) guideInfo, [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service)
+###### public ServiceTypeActivationInfo([GuideInfo](https://github.com/klparrot/Assembly-CSharp/wiki/GuideInfo) guideInfo, [Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) service)
 
 ## Methods
 ###### public string GetName()
@@ -14,5 +14,5 @@
 
 ###### public string FormatText(string pattern)
 
-###### public [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag) GetTag()
+###### public [IUITag](https://github.com/klparrot/Assembly-CSharp/wiki/IUITag) GetTag()
 

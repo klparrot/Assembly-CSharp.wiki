@@ -1,18 +1,18 @@
-# public class [InfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoPanel)
-**Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
+# public class [InfoPanel](https://github.com/klparrot/Assembly-CSharp/wiki/InfoPanel)
+**Base Class**: [ToolsModifierControl](https://github.com/klparrot/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields
-###### private [UITextComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextComponent) m_MapName
+###### private [UITextComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UITextComponent) m_MapName
 
 ###### private [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_Light
 
-###### private [UIHappinessWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIHappinessWrapper) m_HappinessIcon
+###### private [UIHappinessWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/UIHappinessWrapper) m_HappinessIcon
 
-###### private [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase) m_LastTool
+###### private [ToolBase](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase) m_LastTool
 
-###### private [InfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.InfoMode) m_LastInfoMode
+###### private [InfoMode](https://github.com/klparrot/Assembly-CSharp/wiki/InfoManager.InfoMode) m_LastInfoMode
 
-###### private [SubInfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.SubInfoMode) m_LastSubInfoMode
+###### private [SubInfoMode](https://github.com/klparrot/Assembly-CSharp/wiki/InfoManager.SubInfoMode) m_LastSubInfoMode
 
 ###### private static string[] sDemandIndexes
 
@@ -39,7 +39,7 @@
 ###### static InfoPanel()
 
 ## Methods
-###### private void OnLevelLoaded([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### private void OnLevelLoaded([UpdateMode](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### private void SetName()
 
@@ -53,5 +53,5 @@
 
 ###### public void OnFreeCameraClick()
 
-###### public void OnCityInfoClicked([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### public void OnCityInfoClicked([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 

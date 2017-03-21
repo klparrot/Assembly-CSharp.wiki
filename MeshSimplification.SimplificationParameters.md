@@ -1,4 +1,4 @@
-# class [SimplificationParameters](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationParameters)
+# class [SimplificationParameters](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationParameters)
 
 ## Fields
 ###### public int resolution

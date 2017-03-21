@@ -1,5 +1,5 @@
-# public abstract class [HeightmapPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/HeightmapPanel)
-**Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
+# public abstract class [HeightmapPanel](https://github.com/klparrot/Assembly-CSharp/wiki/HeightmapPanel)
+**Base Class**: [ToolsModifierControl](https://github.com/klparrot/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields
 ###### private static string m_HeightmapsPath
@@ -8,7 +8,7 @@
 ###### public static string heightMapsPath { get; }
 
 ## Methods
-###### protected void Sort(FileInfo[] files, [SortingType](https://github.com/cities-skylines/Assembly-CSharp/wiki/HeightmapPanel.SortingType) type)
+###### protected void Sort(FileInfo[] files, [SortingType](https://github.com/klparrot/Assembly-CSharp/wiki/HeightmapPanel.SortingType) type)
 
 ###### protected string VerifyExtension(string fileName, string desiredExtension)
 

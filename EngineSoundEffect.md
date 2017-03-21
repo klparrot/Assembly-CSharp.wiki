@@ -1,5 +1,5 @@
-# public class [EngineSoundEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/EngineSoundEffect)
-**Base Class**: [SoundEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/SoundEffect)  
+# public class [EngineSoundEffect](https://github.com/klparrot/Assembly-CSharp/wiki/EngineSoundEffect)
+**Base Class**: [SoundEffect](https://github.com/klparrot/Assembly-CSharp/wiki/SoundEffect)  
 
 ## Fields
 ###### public float m_minPitch
@@ -15,5 +15,5 @@
 ###### public float m_rangeAccelerationMultiplier
 
 ## Methods
-###### public void PlayEffect([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, [SpawnArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo.SpawnArea) area, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) velocity, float acceleration, float magnitude, [ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, [AudioGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup) audioGroup)
+###### public void PlayEffect([InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) id, [SpawnArea](https://github.com/klparrot/Assembly-CSharp/wiki/EffectInfo.SpawnArea) area, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) velocity, float acceleration, float magnitude, [ListenerInfo](https://github.com/klparrot/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, [AudioGroup](https://github.com/klparrot/Assembly-CSharp/wiki/AudioGroup) audioGroup)
 

@@ -1,20 +1,20 @@
-# public class [SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData)
-**Implements**: [IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)  
+# public class [SimulationMetaData](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationMetaData)
+**Implements**: [IDataContainer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)  
 
 ## Fields
 ###### public bool m_SystemMap
 
 ###### public bool m_BuiltinAsset
 
-###### public [PublishedFileId](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Steamworks.PublishedFileId) m_WorkshopPublishedFileId
+###### public [PublishedFileId](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Steamworks.PublishedFileId) m_WorkshopPublishedFileId
 
 ###### public string m_gameInstanceIdentifier
 
 ###### public string m_environment
 
-###### public [MetaBool](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData.MetaBool) m_invertTraffic
+###### public [MetaBool](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationMetaData.MetaBool) m_invertTraffic
 
-###### public [MetaBool](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData.MetaBool) m_disableAchievements
+###### public [MetaBool](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationMetaData.MetaBool) m_disableAchievements
 
 ###### public DateTime m_currentDateTime
 
@@ -30,14 +30,14 @@
 
 ###### public uint m_dataFormatVersion
 
-###### public [UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) m_updateMode
+###### public [UpdateMode](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.UpdateMode) m_updateMode
 
 ## Methods
-###### public void Merge([SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData) source)
+###### public void Merge([SimulationMetaData](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationMetaData) source)
 
-###### public void Serialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Serialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public void Deserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Deserialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public void AfterDeserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void AfterDeserialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 

@@ -1,8 +1,8 @@
-# public class [VehicleInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfoBase)
-**Base Class**: [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)  
+# public class [VehicleInfoBase](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleInfoBase)
+**Base Class**: [PrefabInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabInfo)  
 
 ## Fields
-###### public [VehicleInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfoGen) m_generatedInfo
+###### public [VehicleInfoGen](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleInfoGen) m_generatedInfo
 
 ###### public [GameObject](http://docs.unity3d.com/ScriptReference/GameObject.html) m_lodObject
 
@@ -18,7 +18,7 @@
 
 ###### public float m_maxRenderDistance
 
-###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData
+###### public [MeshData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData
 
 ###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMeshCombined1
 

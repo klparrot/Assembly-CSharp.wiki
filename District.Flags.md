@@ -1,11 +1,11 @@
-# enum [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/District.Flags)
+# enum [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/District.Flags)
 
 ## Fields
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/District.Flags) None = 0
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/District.Flags) None = 0
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/District.Flags) Created = 1
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/District.Flags) Created = 1
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/District.Flags) CustomName = 4
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/District.Flags) CustomName = 4
 
-###### public const [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/District.Flags) All = -1
+###### public const [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/District.Flags) All = -1
 

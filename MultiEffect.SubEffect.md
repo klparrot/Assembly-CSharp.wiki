@@ -1,8 +1,8 @@
-# struct [SubEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/MultiEffect.SubEffect)
+# struct [SubEffect](https://github.com/klparrot/Assembly-CSharp/wiki/MultiEffect.SubEffect)
 **Base Class**: ValueType  
 
 ## Fields
-###### public [EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo) m_effect
+###### public [EffectInfo](https://github.com/klparrot/Assembly-CSharp/wiki/EffectInfo) m_effect
 
 ###### public float m_probability
 

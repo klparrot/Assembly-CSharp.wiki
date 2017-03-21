@@ -1,10 +1,10 @@
-# public class [PropTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropTool)
-**Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
+# public class [PropTool](https://github.com/klparrot/Assembly-CSharp/wiki/PropTool)
+**Base Class**: [ToolBase](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields
-###### public [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) m_prefab
+###### public [PropInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo) m_prefab
 
-###### public [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropTool.Mode) m_mode
+###### public [Mode](https://github.com/klparrot/Assembly-CSharp/wiki/PropTool.Mode) m_mode
 
 ###### public float m_brushSize
 
@@ -14,11 +14,11 @@
 
 ###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_brush
 
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_buildCursor
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_buildCursor
 
-###### private [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) m_wasPrefab
+###### private [PropInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo) m_wasPrefab
 
-###### private [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) m_propInfo
+###### private [PropInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo) m_propInfo
 
 ###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_mousePosition
 
@@ -30,7 +30,7 @@
 
 ###### private bool m_mouseRightDown
 
-###### private [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) m_placementErrors
+###### private [ToolErrors](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase.ToolErrors) m_placementErrors
 
 ###### private bool m_angleChanged
 
@@ -42,7 +42,7 @@
 
 ###### private bool m_mouseRayValid
 
-###### private [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) m_randomizer
+###### private [Randomizer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) m_randomizer
 
 ## Methods
 ###### protected void Awake()
@@ -53,13 +53,13 @@
 
 ###### protected void OnDisable()
 
-###### public void RenderGeometry([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderGeometry([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public static void RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float scale, float angle, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
+###### public static void RenderOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [PropInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float scale, float angle, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color)
 
-###### public static void CheckOverlayAlpha([PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) info, float scale, ref float alpha)
+###### public static void CheckOverlayAlpha([PropInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo) info, float scale, ref float alpha)
 
 ###### protected void OnToolUpdate()
 
@@ -77,5 +77,5 @@
 
 ###### private void ApplyBrush()
 
-###### public [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) GetErrors()
+###### public [ToolErrors](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase.ToolErrors) GetErrors()
 

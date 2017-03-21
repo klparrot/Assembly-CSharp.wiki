@@ -1,4 +1,4 @@
-# public class [TransferProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferProperties)
+# public class [TransferProperties](https://github.com/klparrot/Assembly-CSharp/wiki/TransferProperties)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields

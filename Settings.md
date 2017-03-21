@@ -1,4 +1,4 @@
-# public static class [Settings](https://github.com/cities-skylines/Assembly-CSharp/wiki/Settings)
+# public static class [Settings](https://github.com/klparrot/Assembly-CSharp/wiki/Settings)
 
 ## Fields
 ###### private static bool m_Initialized

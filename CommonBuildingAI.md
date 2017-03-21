@@ -1,107 +1,107 @@
-# public class [CommonBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CommonBuildingAI)
-**Base Class**: [BuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI)  
+# public class [CommonBuildingAI](https://github.com/klparrot/Assembly-CSharp/wiki/CommonBuildingAI)
+**Base Class**: [BuildingAI](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingAI)  
 
 ## Fields
 ###### public bool m_ignoreNoPropsWarning
 
 ## Methods
-###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetColor(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [InfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.InfoMode) infoMode)
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetColor(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [InfoMode](https://github.com/klparrot/Assembly-CSharp/wiki/InfoManager.InfoMode) infoMode)
 
 ###### public static [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetNoisePollutionColor(float amount)
 
-###### protected bool ShowConsumption(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### protected bool ShowConsumption(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public int GetGarbageAmount(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public int GetGarbageAmount(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public string GetDebugString(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public string GetDebugString(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public void RefreshInstance([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, int layerMask, ref [Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance) instance)
+###### public void RefreshInstance([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, int layerMask, ref [Instance](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.Instance) instance)
 
-###### public void RenderInstance([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, int layerMask, ref [Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance) instance)
+###### public void RenderInstance([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, int layerMask, ref [Instance](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.Instance) instance)
 
-###### public void PlayAudio([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void PlayAudio([ListenerInfo](https://github.com/klparrot/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public void RenderFireEffect([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, float fireDamage)
+###### public void RenderFireEffect([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, float fireDamage)
 
-###### public void PlayFireEffect([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, float fireDamage)
+###### public void PlayFireEffect([ListenerInfo](https://github.com/klparrot/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, float fireDamage)
 
 ###### public void InitializePrefab()
 
 ###### public void DestroyPrefab()
 
-###### public void CreateBuilding(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void CreateBuilding(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public void ReleaseBuilding(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void ReleaseBuilding(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public void BeginRelocating(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void BeginRelocating(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public void EndRelocating(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void EndRelocating(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public void SimulationStep(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void SimulationStep(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public void SimulationStep(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) frameData)
+###### public void SimulationStep(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) frameData)
 
 ###### protected int GetConstructionTime()
 
-###### protected void BuildingCompleted(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData)
+###### protected void BuildingCompleted(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData)
 
-###### public bool CanUseGroupMesh(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData)
+###### public bool CanUseGroupMesh(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData)
 
-###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) GetBuildingGroupState(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData)
+###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) GetBuildingGroupState(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData)
 
-###### public [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CheckBulldozing(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public [ToolErrors](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase.ToolErrors) CheckBulldozing(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CheckBuildPosition(ushort relocateID, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, ref float angle, float waterHeight, ref [Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) connectionSegment, out int productionRate, out int constructionCost)
+###### public [ToolErrors](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase.ToolErrors) CheckBuildPosition(ushort relocateID, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, ref float angle, float waterHeight, ref [Segment3](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Segment3) connectionSegment, out int productionRate, out int constructionCost)
 
-###### public void StartTransfer(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
+###### public void StartTransfer(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
 
-###### public void ModifyMaterialBuffer(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, ref int amountDelta)
+###### public void ModifyMaterialBuffer(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, ref int amountDelta)
 
-###### public void GetMaterialAmount(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, out int amount, out int max)
+###### public void GetMaterialAmount(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, out int amount, out int max)
 
 ###### public float ElectricityGridRadius()
 
-###### public void BuildingDeactivated(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void BuildingDeactivated(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### protected void SimulationStepActive(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) frameData)
+###### protected void SimulationStepActive(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) frameData)
 
-###### protected int HandleCommonConsumption(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, ref int electricityConsumption, ref int waterConsumption, ref int sewageAccumulation, ref int garbageAccumulation, [Services](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Services) policies)
+###### protected int HandleCommonConsumption(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, ref int electricityConsumption, ref int waterConsumption, ref int sewageAccumulation, ref int garbageAccumulation, [Services](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Services) policies)
 
 ###### protected bool CanSufferFromFlood()
 
-###### protected void CalculateOwnVehicles(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, ref int count, ref int cargo, ref int capacity, ref int outside)
+###### protected void CalculateOwnVehicles(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, ref int count, ref int cargo, ref int capacity, ref int outside)
 
-###### protected void CalculateGuestVehicles(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, ref int count, ref int cargo, ref int capacity, ref int outside)
+###### protected void CalculateGuestVehicles(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, ref int count, ref int cargo, ref int capacity, ref int outside)
 
-###### protected void HandleDead(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int citizenCount)
+###### protected void HandleDead(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int citizenCount)
 
-###### protected void HandleSick(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int citizenCount)
+###### protected void HandleSick(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int citizenCount)
 
-###### protected void HandleCrime(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, int crimeAccumulation, int maxCrime, int citizenCount)
+###### protected void HandleCrime(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, int crimeAccumulation, int maxCrime, int citizenCount)
 
-###### protected void RemovePeople(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### protected void RemovePeople(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### protected void HandleFire(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, ref [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) frameData, [Services](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Services) policies)
+###### protected void HandleFire(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, ref [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) frameData, [Services](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Services) policies)
 
-###### private void HandleFireSpread(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, int damageAccumulation)
+###### private void HandleFireSpread(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, int damageAccumulation)
 
-###### private static void TrySpreadFire([Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad, float minY, float maxY, ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData)
+###### private static void TrySpreadFire([Quad2](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad, float minY, float maxY, ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData)
 
-###### protected void GetHomeBehaviour(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount, ref int homeCount, ref int aliveHomeCount, ref int emptyHomeCount)
+###### protected void GetHomeBehaviour(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount, ref int homeCount, ref int aliveHomeCount, ref int emptyHomeCount)
 
-###### protected void GetWorkBehaviour(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount)
+###### protected void GetWorkBehaviour(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount)
 
-###### protected void GetStudentBehaviour(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount)
+###### protected void GetStudentBehaviour(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount)
 
-###### protected void GetVisitBehaviour(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount)
+###### protected void GetVisitBehaviour(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveCount, ref int totalCount)
 
-###### protected void HandleWorkPlaces(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, int workPlaces0, int workPlaces1, int workPlaces2, int workPlaces3, ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int aliveWorkerCount, int totalWorkerCount)
+###### protected void HandleWorkPlaces(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, int workPlaces0, int workPlaces1, int workPlaces2, int workPlaces3, ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int aliveWorkerCount, int totalWorkerCount)
 
-###### protected static void ExportResource(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) resource, int amount)
+###### protected static void ExportResource(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) resource, int amount)
 
-###### public bool CalculateGroupData(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
+###### public bool CalculateGroupData(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
 
-###### public void PopulateGroupData(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, out float height, int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max, ref float maxRenderDistance, ref float maxInstanceDistance)
+###### public void PopulateGroupData(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, out float height, int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) groupPosition, [MeshData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max, ref float maxRenderDistance, ref float maxInstanceDistance)
 
 ###### public void GetDecorationDirections(out bool negX, out bool posX, out bool negZ, out bool posZ)
 

@@ -1,4 +1,4 @@
-# public class [WaterProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterProperties)
+# public class [WaterProperties](https://github.com/klparrot/Assembly-CSharp/wiki/WaterProperties)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Methods

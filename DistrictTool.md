@@ -1,28 +1,28 @@
-# public class [DistrictTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictTool)
-**Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
+# public class [DistrictTool](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictTool)
+**Base Class**: [ToolBase](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields
-###### public [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictTool.Mode) m_mode
+###### public [Mode](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictTool.Mode) m_mode
 
-###### public [Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) m_specialization
+###### public [Policies](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Policies) m_specialization
 
 ###### public float m_brushSize
 
 ###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_brush
 
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_paintCursor
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_paintCursor
 
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_eraseCursor
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_eraseCursor
 
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_oilSpecializationCursor
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_oilSpecializationCursor
 
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_oreSpecializationCursor
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_oreSpecializationCursor
 
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_farmingSpecializationCursor
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_farmingSpecializationCursor
 
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_forestSpecializationCursor
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_forestSpecializationCursor
 
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_genericSpecializationCursor
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_genericSpecializationCursor
 
 ###### private byte m_district
 
@@ -40,7 +40,7 @@
 
 ###### private bool m_mouseRayValid
 
-###### private [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) m_errors
+###### private [ToolErrors](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase.ToolErrors) m_errors
 
 ## Methods
 ###### protected void Awake()
@@ -55,7 +55,7 @@
 
 ###### protected void OnToolLateUpdate()
 
-###### private IEnumerator SetSpecialization(bool value, [Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
+###### private IEnumerator SetSpecialization(bool value, [Policies](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
 
 ###### private IEnumerator ResetSpecialization()
 
@@ -79,11 +79,11 @@
 
 ###### private bool SetDistrictAlpha(int x, int z, byte district, int min, int max)
 
-###### private void Normalize(ref [Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.Cell) cell, int ignoreIndex)
+###### private void Normalize(ref [Cell](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictManager.Cell) cell, int ignoreIndex)
 
 ###### private void CheckNeighbourCells(int x, int z, byte district, out int min, out int max)
 
-###### private int GetAlpha(ref [Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictManager.Cell) cell, byte district)
+###### private int GetAlpha(ref [Cell](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictManager.Cell) cell, byte district)
 
-###### public [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) GetErrors()
+###### public [ToolErrors](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase.ToolErrors) GetErrors()
 

@@ -1,4 +1,4 @@
-# public class [SMAA](https://github.com/cities-skylines/Assembly-CSharp/wiki/SMAA)
+# public class [SMAA](https://github.com/klparrot/Assembly-CSharp/wiki/SMAA)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
@@ -12,9 +12,9 @@
 
 ###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) mat
 
-###### private [AreaTexture](https://github.com/cities-skylines/Assembly-CSharp/wiki/AreaTexture) areaTexture
+###### private [AreaTexture](https://github.com/klparrot/Assembly-CSharp/wiki/AreaTexture) areaTexture
 
-###### private [SearchTexture](https://github.com/cities-skylines/Assembly-CSharp/wiki/SearchTexture) searchTexture
+###### private [SearchTexture](https://github.com/klparrot/Assembly-CSharp/wiki/SearchTexture) searchTexture
 
 ## Properties
 ###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) material { get; }

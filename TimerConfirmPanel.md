@@ -1,5 +1,5 @@
-# public class [TimerConfirmPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TimerConfirmPanel)
-**Base Class**: [ConfirmPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ConfirmPanel)  
+# public class [TimerConfirmPanel](https://github.com/klparrot/Assembly-CSharp/wiki/TimerConfirmPanel)
+**Base Class**: [ConfirmPanel](https://github.com/klparrot/Assembly-CSharp/wiki/ConfirmPanel)  
 
 ## Fields
 ###### public float m_TimeOut
@@ -21,7 +21,7 @@
 
 ###### public void SetMessage(string title, string message)
 
-###### protected void OnVisibilityChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
+###### protected void OnVisibilityChanged([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
 
 ###### private void Update()
 

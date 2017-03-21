@@ -1,13 +1,13 @@
-# public class [ThreadingWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadingWrapper)
-**Implements**: [IThreading](https://github.com/cities-skylines/ICities/wiki/ICities.IThreading)  
+# public class [ThreadingWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/ThreadingWrapper)
+**Implements**: [IThreading](https://github.com/klparrot/ICities/wiki/ICities.IThreading)  
 
 ## Fields
-###### private [SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager) m_simulationManager
+###### private [SimulationManager](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager) m_simulationManager
 
-###### private List\<[IThreadingExtension](https://github.com/cities-skylines/ICities/wiki/ICities.IThreadingExtension)\> m_ThreadingExtensions
+###### private List\<[IThreadingExtension](https://github.com/klparrot/ICities/wiki/ICities.IThreadingExtension)\> m_ThreadingExtensions
 
 ## Properties
-###### public [IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
+###### public [IManagers](https://github.com/klparrot/ICities/wiki/ICities.IManagers) managers { get; }
 
 ###### public DateTime renderTime { get; }
 
@@ -28,7 +28,7 @@
 ###### public TimeSpan timePerFrame { get; }
 
 ## Constructors
-###### public ThreadingWrapper([SimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager) simulationManager)
+###### public ThreadingWrapper([SimulationManager](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager) simulationManager)
 
 ## Methods
 ###### private void GetImplementations()

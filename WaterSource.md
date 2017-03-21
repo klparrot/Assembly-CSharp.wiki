@@ -1,4 +1,4 @@
-# public struct [WaterSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/WaterSource)
+# public struct [WaterSource](https://github.com/klparrot/Assembly-CSharp/wiki/WaterSource)
 **Base Class**: ValueType  
 
 ## Fields
@@ -27,7 +27,7 @@
 ###### public const ushort TYPE_FACILITY = 2
 
 ## Methods
-###### public void Serialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Serialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public void Deserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Deserialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 

@@ -1,5 +1,5 @@
-# public class [LoadingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager)
-**Base Class**: [Singleton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Singleton`1)\<[LoadingManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager)\>  
+# public class [LoadingManager](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingManager)
+**Base Class**: [Singleton](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Singleton`1)\<[LoadingManager](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingManager)\>  
 
 ## Fields
 ###### public bool m_currentlyLoading
@@ -18,11 +18,11 @@
 
 ###### public string m_loadedEnvironment
 
-###### public [LoadingProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingProfiler) m_loadingProfilerMain
+###### public [LoadingProfiler](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingProfiler) m_loadingProfilerMain
 
-###### public [LoadingProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingProfiler) m_loadingProfilerSimulation
+###### public [LoadingProfiler](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingProfiler) m_loadingProfilerSimulation
 
-###### public [LoadingProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingProfiler) m_loadingProfilerScenes
+###### public [LoadingProfiler](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingProfiler) m_loadingProfilerScenes
 
 ###### public string m_brokenAssets
 
@@ -44,24 +44,24 @@
 
 ###### private Stopwatch m_stopWatch
 
-###### private [LoadingAnimation](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingAnimation) m_loadingAnimation
+###### private [LoadingAnimation](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingAnimation) m_loadingAnimation
 
-###### public [LoadingProfilerUI](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingProfilerUI) m_loadingProfilerUI
+###### public [LoadingProfilerUI](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingProfilerUI) m_loadingProfilerUI
 
-###### public [LoadingWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingWrapper) m_LoadingWrapper
+###### public [LoadingWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingWrapper) m_LoadingWrapper
 
-###### private [IntroLoadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.IntroLoadedHandler) m_introLoaded
+###### private [IntroLoadedHandler](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingManager.IntroLoadedHandler) m_introLoaded
 
-###### private [LevelLoadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.LevelLoadedHandler) m_levelLoaded
+###### private [LevelLoadedHandler](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingManager.LevelLoadedHandler) m_levelLoaded
 
-###### private [LevelUnloadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.LevelUnloadedHandler) m_levelUnloaded
+###### private [LevelUnloadedHandler](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingManager.LevelUnloadedHandler) m_levelUnloaded
 
-###### private [LevelPreLoadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.LevelPreLoadedHandler) m_levelPreLoaded
+###### private [LevelPreLoadedHandler](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingManager.LevelPreLoadedHandler) m_levelPreLoaded
 
-###### private [LevelPreUnloadedHandler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingManager.LevelPreUnloadedHandler) m_levelPreUnloaded
+###### private [LevelPreUnloadedHandler](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingManager.LevelPreUnloadedHandler) m_levelPreUnloaded
 
 ## Properties
-###### public [LoadingAnimation](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingAnimation) LoadingAnimationComponent { get; }
+###### public [LoadingAnimation](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingAnimation) LoadingAnimationComponent { get; }
 
 ## Methods
 ###### private void Awake()
@@ -80,13 +80,13 @@
 
 ###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) LoadIntro()
 
-###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) LoadLevel([Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) asset, string playerScene, string uiScene)
+###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) LoadLevel([Asset](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) asset, string playerScene, string uiScene)
 
 ###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) LoadLevel(string filename, string playerScene, string uiScene)
 
-###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) LoadLevel(string filename, string playerScene, string uiScene, [SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData) ngs)
+###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) LoadLevel(string filename, string playerScene, string uiScene, [SimulationMetaData](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationMetaData) ngs)
 
-###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) LoadLevel([Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) asset, string playerScene, string uiScene, [SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData) ngs)
+###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) LoadLevel([Asset](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) asset, string playerScene, string uiScene, [SimulationMetaData](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationMetaData) ngs)
 
 ###### public [Coroutine](http://docs.unity3d.com/ScriptReference/Coroutine.html) SaveLevel(string filename)
 
@@ -96,7 +96,7 @@
 
 ###### private IEnumerator LoadIntroCoroutine()
 
-###### private IEnumerator LoadLevelCoroutine([Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) asset, string playerScene, string uiScene, [SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData) ngs)
+###### private IEnumerator LoadLevelCoroutine([Asset](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) asset, string playerScene, string uiScene, [SimulationMetaData](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationMetaData) ngs)
 
 ###### private bool DLC(uint id)
 
@@ -120,11 +120,11 @@
 
 ###### private void PreUnloadLevel()
 
-###### private IEnumerator LoadLevelComplete([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### private IEnumerator LoadLevelComplete([UpdateMode](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### private IEnumerator UnloadLevelComplete()
 
-###### private IEnumerator LoadSimulationData([Asset](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) asset, [SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData) ngs)
+###### private IEnumerator LoadSimulationData([Asset](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Packaging.Package.Asset) asset, [SimulationMetaData](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationMetaData) ngs)
 
 ###### private IEnumerator SaveSimulationData(string filename)
 

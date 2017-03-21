@@ -1,5 +1,5 @@
-# public abstract class [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)
-**Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
+# public abstract class [MenuPanel](https://github.com/klparrot/Assembly-CSharp/wiki/MenuPanel)
+**Base Class**: [UICustomControl](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Methods
 ###### protected void Awake()
@@ -10,9 +10,9 @@
 
 ###### public void OnClosed()
 
-###### public static void GoToMenu([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp)
+###### public static void GoToMenu([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp)
 
-###### protected [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) CreateMenuItem(string menuItemPrefab, string menuItemName, string localizedText)
+###### protected [UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) CreateMenuItem(string menuItemPrefab, string menuItemName, string localizedText)
 
-###### protected [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) CreateMenuItem(string menuItemPrefab, string menuItemName, string localizedText, [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) parent)
+###### protected [UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) CreateMenuItem(string menuItemPrefab, string menuItemName, string localizedText, [UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) parent)
 

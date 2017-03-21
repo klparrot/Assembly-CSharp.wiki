@@ -1,4 +1,4 @@
-# public class [ZoneProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneProperties)
+# public class [ZoneProperties](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneProperties)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
@@ -22,7 +22,7 @@
 
 ###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_activeColor
 
-###### public [EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo) m_fillEffect
+###### public [EffectInfo](https://github.com/klparrot/Assembly-CSharp/wiki/EffectInfo) m_fillEffect
 
 ## Methods
 ###### private void Awake()

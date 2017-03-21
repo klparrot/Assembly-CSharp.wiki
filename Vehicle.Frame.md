@@ -1,4 +1,4 @@
-# struct [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Frame)
+# struct [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle.Frame)
 **Base Class**: ValueType  
 
 ## Fields

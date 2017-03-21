@@ -1,47 +1,47 @@
-# public class [CargoShipAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CargoShipAI)
-**Base Class**: [ShipAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/ShipAI)  
+# public class [CargoShipAI](https://github.com/klparrot/Assembly-CSharp/wiki/CargoShipAI)
+**Base Class**: [ShipAI](https://github.com/klparrot/Assembly-CSharp/wiki/ShipAI)  
 
 ## Fields
 ###### public int m_cargoCapacity
 
 ## Methods
-###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetColor(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data, [InfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.InfoMode) infoMode)
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetColor(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data, [InfoMode](https://github.com/klparrot/Assembly-CSharp/wiki/InfoManager.InfoMode) infoMode)
 
-###### public string GetLocalizedStatus(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data, out [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) target)
+###### public string GetLocalizedStatus(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data, out [InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) target)
 
-###### public string GetLocalizedStatus(ushort parkedVehicleID, ref [VehicleParked](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleParked) data, out [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) target)
+###### public string GetLocalizedStatus(ushort parkedVehicleID, ref [VehicleParked](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleParked) data, out [InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) target)
 
-###### public void GetBufferStatus(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data, out string localeKey, out int current, out int max)
+###### public void GetBufferStatus(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data, out string localeKey, out int current, out int max)
 
-###### public void CreateVehicle(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data)
+###### public void CreateVehicle(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data)
 
-###### public void ReleaseVehicle(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data)
+###### public void ReleaseVehicle(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data)
 
-###### public void LoadVehicle(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data)
+###### public void LoadVehicle(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data)
 
-###### public void SetSource(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data, ushort sourceBuilding)
+###### public void SetSource(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data, ushort sourceBuilding)
 
-###### public void SetTarget(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data, ushort targetBuilding)
+###### public void SetTarget(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data, ushort targetBuilding)
 
-###### public void StartTransfer(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) reason, [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
+###### public void StartTransfer(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) reason, [TransferOffer](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
 
-###### public void BuildingRelocated(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data, ushort building)
+###### public void BuildingRelocated(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data, ushort building)
 
-###### private void RemoveSource(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data)
+###### private void RemoveSource(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data)
 
-###### private void RemoveTarget(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data)
+###### private void RemoveTarget(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data)
 
-###### public void GetSize(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data, out int size, out int max)
+###### public void GetSize(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data, out int size, out int max)
 
-###### public void SimulationStep(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) physicsLodRefPos)
+###### public void SimulationStep(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) physicsLodRefPos)
 
-###### private bool ArriveAtTarget(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data)
+###### private bool ArriveAtTarget(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data)
 
-###### private bool ArriveAtSource(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data)
+###### private bool ArriveAtSource(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data)
 
-###### public bool ArriveAtDestination(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) vehicleData)
+###### public bool ArriveAtDestination(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) vehicleData)
 
-###### public void UpdateBuildingTargetPositions(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) vehicleData, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) refPos, ushort leaderID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) leaderData, ref int index, float minSqrDistance)
+###### public void UpdateBuildingTargetPositions(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) vehicleData, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) refPos, ushort leaderID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) leaderData, ref int index, float minSqrDistance)
 
-###### protected bool StartPathFind(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) vehicleData)
+###### protected bool StartPathFind(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) vehicleData)
 

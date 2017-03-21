@@ -1,4 +1,4 @@
-# public class [CustomizablePropertyAttribute](https://github.com/cities-skylines/Assembly-CSharp/wiki/CustomizablePropertyAttribute)
+# public class [CustomizablePropertyAttribute](https://github.com/klparrot/Assembly-CSharp/wiki/CustomizablePropertyAttribute)
 **Base Class**: Attribute  
 **Implements**: _Attribute  
 

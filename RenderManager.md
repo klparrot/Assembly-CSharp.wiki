@@ -1,22 +1,22 @@
-# public class [RenderManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager)
-**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[RenderManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager), [RenderProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderProperties)\>  
-**Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
-**Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
+# public class [RenderManager](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager)
+**Base Class**: [SimulationManagerBase](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[RenderManager](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager), [RenderProperties](https://github.com/klparrot/Assembly-CSharp/wiki/RenderProperties)\>  
+**Implements**: [IRenderableManager](https://github.com/klparrot/Assembly-CSharp/wiki/IRenderableManager)  
+**Implements**: [ISimulationManager](https://github.com/klparrot/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
 ###### public ulong[] m_updatedGroups1
 
 ###### public bool m_groupsUpdated1
 
-###### public [Instance[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance) m_instances
+###### public [Instance[]](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.Instance) m_instances
 
 ###### public ushort[] m_indices
 
-###### public [RenderGroup[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup) m_groups
+###### public [RenderGroup[]](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup) m_groups
 
-###### public [MegaRenderGroup[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup) m_megaGroups
+###### public [MegaRenderGroup[]](https://github.com/klparrot/Assembly-CSharp/wiki/MegaRenderGroup) m_megaGroups
 
-###### public [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[RenderGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup)\> m_renderedGroups
+###### public [FastList](https://github.com/klparrot/Assembly-CSharp/wiki/FastList`1)\<[RenderGroup](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup)\> m_renderedGroups
 
 ###### public [Material[]](http://docs.unity3d.com/ScriptReference/Material.html) m_groupLayerMaterials
 
@@ -26,9 +26,9 @@
 
 ###### public [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_lightPoolRoot
 
-###### public [LightSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightSource) m_lightPool
+###### public [LightSource](https://github.com/klparrot/Assembly-CSharp/wiki/LightSource) m_lightPool
 
-###### public Dictionary\<[InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID), [LightSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightSource)\> m_tempLights
+###### public Dictionary\<[InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID), [LightSource](https://github.com/klparrot/Assembly-CSharp/wiki/LightSource)\> m_tempLights
 
 ###### public int m_lightSourcesCreated
 
@@ -52,11 +52,11 @@
 
 ###### private [Camera](http://docs.unity3d.com/ScriptReference/Camera.html) m_undergroundCamera
 
-###### private [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) m_cameraInfo
+###### private [CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) m_cameraInfo
 
-###### private [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[LightData](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightData)\> m_lightEvents
+###### private [FastList](https://github.com/klparrot/Assembly-CSharp/wiki/FastList`1)\<[LightData](https://github.com/klparrot/Assembly-CSharp/wiki/LightData)\> m_lightEvents
 
-###### private [OverlayEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/OverlayEffect) m_overlay
+###### private [OverlayEffect](https://github.com/klparrot/Assembly-CSharp/wiki/OverlayEffect) m_overlay
 
 ###### public static int OBJECT_COLORMAP_WIDTH
 
@@ -64,7 +64,7 @@
 
 ###### public static [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) DefaultColorLocation
 
-###### private static [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)\> m_renderables
+###### private static [FastList](https://github.com/klparrot/Assembly-CSharp/wiki/FastList`1)\<[IRenderableManager](https://github.com/klparrot/Assembly-CSharp/wiki/IRenderableManager)\> m_renderables
 
 ###### private static int m_levelOfDetail
 
@@ -85,9 +85,9 @@
 ###### public const int MAX_INSTANCE_HOLDERS = 98304
 
 ## Properties
-###### public [OverlayEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/OverlayEffect) OverlayEffect { get; }
+###### public [OverlayEffect](https://github.com/klparrot/Assembly-CSharp/wiki/OverlayEffect) OverlayEffect { get; }
 
-###### public [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) CurrentCameraInfo { get; }
+###### public [CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) CurrentCameraInfo { get; }
 
 ###### public float RequiredAspect { get; set; }
 
@@ -111,21 +111,21 @@
 
 ###### private void RefreshLevelOfDetail()
 
-###### public static void RegisterRenderableManager([IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager) manager)
+###### public static void RegisterRenderableManager([IRenderableManager](https://github.com/klparrot/Assembly-CSharp/wiki/IRenderableManager) manager)
 
-###### public static void GetManagers(out [IRenderableManager[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager) managers, out int count)
+###### public static void GetManagers(out [IRenderableManager[]](https://github.com/klparrot/Assembly-CSharp/wiki/IRenderableManager) managers, out int count)
 
-###### public void InitializeProperties([RenderProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderProperties) properties)
+###### public void InitializeProperties([RenderProperties](https://github.com/klparrot/Assembly-CSharp/wiki/RenderProperties) properties)
 
-###### public void DestroyProperties([RenderProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderProperties) properties)
+###### public void DestroyProperties([RenderProperties](https://github.com/klparrot/Assembly-CSharp/wiki/RenderProperties) properties)
 
-###### public void DrawLight([LightData](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightData) data)
+###### public void DrawLight([LightData](https://github.com/klparrot/Assembly-CSharp/wiki/LightData) data)
 
-###### public void KeepLight([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id)
+###### public void KeepLight([InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) id)
 
-###### public [LightSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightSource) ObtainLightSource()
+###### public [LightSource](https://github.com/klparrot/Assembly-CSharp/wiki/LightSource) ObtainLightSource()
 
-###### public void ReleaseLightSource([LightSource](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightSource) source)
+###### public void ReleaseLightSource([LightSource](https://github.com/klparrot/Assembly-CSharp/wiki/LightSource) source)
 
 ###### private static [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) GetLightPoolRoot()
 
@@ -135,11 +135,11 @@
 
 ###### public void UpdateCameraInfo()
 
-###### protected void EndRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void EndRenderingImpl([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public static void Managers_RenderOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public static void Managers_RenderOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public static void Managers_UndergroundOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public static void Managers_UndergroundOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### public static void Managers_InitRenderData()
 
@@ -153,7 +153,7 @@
 
 ###### private void OnDrawGizmosSelected()
 
-###### public void AddEvent([LightData](https://github.com/cities-skylines/Assembly-CSharp/wiki/LightData) data)
+###### public void AddEvent([LightData](https://github.com/klparrot/Assembly-CSharp/wiki/LightData) data)
 
 ###### public void UpdateInstance(uint holder)
 
@@ -161,13 +161,13 @@
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public void LateUpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void LateUpdateData([UpdateMode](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
-###### public static bool Managers_CalculateGroupData(int groupX, int groupZ, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
+###### public static bool Managers_CalculateGroupData(int groupX, int groupZ, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
 
-###### public static void Managers_PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
+###### public static void Managers_PopulateGroupData(int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) groupPosition, [MeshData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max, ref float maxRenderDistance, ref float maxInstanceDistance, ref bool requireSurfaceMaps)
 
 ###### public static [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) GetColorLocation(uint instanceHolder)
 
@@ -175,21 +175,21 @@
 
 ###### string ISimulationManager.GetName()
 
-###### [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
+###### [ThreadProfiler](https://github.com/klparrot/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
 
 ###### void ISimulationManager.SimulationStep(int subStep)
 
 ###### string IRenderableManager.GetName()
 
-###### [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
+###### [DrawCallData](https://github.com/klparrot/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
 
-###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

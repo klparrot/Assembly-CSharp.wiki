@@ -1,7 +1,7 @@
-# public static class [PrefabCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabCollection`1)\<T\>
+# public static class [PrefabCollection](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabCollection`1)\<T\>
 
 ## Fields
-###### private static [UShort](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.EncodedArray.UShort) m_encodedArray
+###### private static [UShort](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.EncodedArray.UShort) m_encodedArray
 
 ###### private static object m_prefabLock
 
@@ -39,17 +39,17 @@
 
 ###### public static string PrefabName(uint index)
 
-###### public static void BeginSerialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public static void BeginSerialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
 ###### public static void Serialize(uint index)
 
-###### public static void EndSerialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public static void EndSerialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public static void BeginDeserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public static void BeginDeserialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
 ###### public static uint Deserialize()
 
-###### public static void EndDeserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public static void EndDeserialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
 ###### public static void BindPrefabs()
 

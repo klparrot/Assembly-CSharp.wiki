@@ -1,4 +1,4 @@
-# public abstract class [AsyncTaskBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTaskBase)
+# public abstract class [AsyncTaskBase](https://github.com/klparrot/Assembly-CSharp/wiki/AsyncTaskBase)
 
 ## Fields
 ###### protected string m_Name

@@ -1,4 +1,4 @@
-# public class [VehicleInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfoGen)
+# public class [VehicleInfoGen](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleInfoGen)
 **Base Class**: [ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html)  
 
 ## Fields
@@ -14,5 +14,5 @@
 
 ###### public float m_uvmapArea
 
-###### public [VehicleInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfoBase) m_vehicleInfo
+###### public [VehicleInfoBase](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleInfoBase) m_vehicleInfo
 

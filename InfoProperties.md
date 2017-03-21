@@ -1,4 +1,4 @@
-# public class [InfoProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoProperties)
+# public class [InfoProperties](https://github.com/klparrot/Assembly-CSharp/wiki/InfoProperties)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
@@ -10,7 +10,7 @@
 
 ###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_neutralColor
 
-###### public [ModeProperties[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoProperties.ModeProperties) m_modeProperties
+###### public [ModeProperties[]](https://github.com/klparrot/Assembly-CSharp/wiki/InfoProperties.ModeProperties) m_modeProperties
 
 ## Methods
 ###### private void Awake()

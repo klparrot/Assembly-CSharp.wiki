@@ -1,4 +1,4 @@
-# public class [VehicleProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleProperties)
+# public class [VehicleProperties](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleProperties)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields

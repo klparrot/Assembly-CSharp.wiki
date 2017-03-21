@@ -1,28 +1,28 @@
-# public class [MeshSimplification](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification)
+# public class [MeshSimplification](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification)
 **Base Class**: [Object](http://docs.unity3d.com/ScriptReference/Object.html)  
 
 ## Methods
-###### public static [SimplificationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) SimplifyMesh([SimplificationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) sourceMesh)
+###### public static [SimplificationMesh](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) SimplifyMesh([SimplificationMesh](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) sourceMesh)
 
-###### public static [SimplificationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) SimplifyMesh([SimplificationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) sourceMesh, [SimplificationParameters](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationParameters) par)
+###### public static [SimplificationMesh](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) SimplifyMesh([SimplificationMesh](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) sourceMesh, [SimplificationParameters](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationParameters) par)
 
-###### public static void SimplificationPostProcess([SimplificationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) generatedMesh, [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) targetMesh)
+###### public static void SimplificationPostProcess([SimplificationMesh](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) generatedMesh, [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) targetMesh)
 
-###### public static void SimplificationPostProcess([SimplificationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) generatedMesh, [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) targetMesh, [SimplificationParameters](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationParameters) par)
+###### public static void SimplificationPostProcess([SimplificationMesh](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) generatedMesh, [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) targetMesh, [SimplificationParameters](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationParameters) par)
 
-###### private static bool ShootRay([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) from, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) to, List\<[Triangle3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Triangle3)\> tris, out float hitt)
+###### private static bool ShootRay([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) from, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) to, List\<[Triangle3](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Triangle3)\> tris, out float hitt)
 
 ###### public static [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) DropComponent([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) v, int i)
 
-###### protected static void VoxelizeModel([Grid3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.Grid3D) grid, [SimplificationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) mesh)
+###### protected static void VoxelizeModel([Grid3D](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.Grid3D) grid, [SimplificationMesh](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) mesh)
 
-###### protected static List\<[SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume)\> FitVolumes([Grid3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.Grid3D) grid, [SimplificationParameters](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationParameters) par)
+###### protected static List\<[SimplificationVolume](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume)\> FitVolumes([Grid3D](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.Grid3D) grid, [SimplificationParameters](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationParameters) par)
 
-###### protected static [SimplificationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) BuildMesh(List\<[SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume)\> volumes, [SimplificationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) mesh, [Grid3D](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.Grid3D) grid, [SimplificationParameters](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationParameters) par)
+###### protected static [SimplificationMesh](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) BuildMesh(List\<[SimplificationVolume](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume)\> volumes, [SimplificationMesh](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) mesh, [Grid3D](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.Grid3D) grid, [SimplificationParameters](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationParameters) par)
 
-###### protected static [SimplificationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) SimplifyBuildingInternal([SimplificationMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) mesh, [SimplificationParameters](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationParameters) par)
+###### protected static [SimplificationMesh](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) SimplifyBuildingInternal([SimplificationMesh](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationMesh) mesh, [SimplificationParameters](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationParameters) par)
 
-###### protected static void CreateUniqueUVs([Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) mesh, List\<[SimplificationVolume](https://github.com/cities-skylines/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume)\> volumes)
+###### protected static void CreateUniqueUVs([Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) mesh, List\<[SimplificationVolume](https://github.com/klparrot/Assembly-CSharp/wiki/MeshSimplification.SimplificationVolume)\> volumes)
 
 ###### public static void DownscaleImage([Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) src, [Color32[]](http://docs.unity3d.com/ScriptReference/Color32.html) dst, int srcW, int srcH, int dstW, int dstH)
 

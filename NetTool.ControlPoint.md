@@ -1,4 +1,4 @@
-# struct [ControlPoint](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTool.ControlPoint)
+# struct [ControlPoint](https://github.com/klparrot/Assembly-CSharp/wiki/NetTool.ControlPoint)
 **Base Class**: ValueType  
 
 ## Fields

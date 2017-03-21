@@ -1,5 +1,5 @@
-# public class [ZoningOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoningOptionPanel)
-**Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
+# public class [ZoningOptionPanel](https://github.com/klparrot/Assembly-CSharp/wiki/ZoningOptionPanel)
+**Base Class**: [ToolsModifierControl](https://github.com/klparrot/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Methods
 ###### private void Awake()

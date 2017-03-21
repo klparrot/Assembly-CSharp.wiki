@@ -1,12 +1,12 @@
-# public class [MedicalCenterAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/MedicalCenterAI)
-**Base Class**: [HospitalAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/HospitalAI)  
+# public class [MedicalCenterAI](https://github.com/klparrot/Assembly-CSharp/wiki/MedicalCenterAI)
+**Base Class**: [HospitalAI](https://github.com/klparrot/Assembly-CSharp/wiki/HospitalAI)  
 
 ## Methods
-###### protected void ManualActivation(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData)
+###### protected void ManualActivation(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData)
 
-###### protected void ManualDeactivation(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData)
+###### protected void ManualDeactivation(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData)
 
-###### protected void ProduceGoods(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) frameData, int productionRate, ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int aliveWorkerCount, int totalWorkerCount, int workPlaceCount, int aliveVisitorCount, int totalVisitorCount, int visitPlaceCount)
+###### protected void ProduceGoods(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) frameData, int productionRate, ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int aliveWorkerCount, int totalWorkerCount, int workPlaceCount, int aliveVisitorCount, int totalVisitorCount, int visitPlaceCount)
 
 ###### public bool EnableNotUsedGuide()
 

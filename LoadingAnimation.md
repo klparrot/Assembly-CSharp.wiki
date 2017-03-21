@@ -1,4 +1,4 @@
-# public class [LoadingAnimation](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingAnimation)
+# public class [LoadingAnimation](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingAnimation)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
@@ -52,7 +52,7 @@
 
 ###### private float m_totalAlpha
 
-###### private [UIFont](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIFont) m_font
+###### private [UIFont](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIFont) m_font
 
 ###### private [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_textColor
 
@@ -86,7 +86,7 @@
 
 ###### public void SetImage([Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) mesh, [Material](http://docs.unity3d.com/ScriptReference/Material.html) material, float scale, bool showAnimation)
 
-###### public void SetText([UIFont](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIFont) font, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, float size, string title, string text)
+###### public void SetText([UIFont](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIFont) font, [Color](http://docs.unity3d.com/ScriptReference/Color.html) color, float size, string title, string text)
 
 ###### public void FadeImage()
 

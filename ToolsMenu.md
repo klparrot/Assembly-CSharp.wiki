@@ -1,12 +1,12 @@
-# public class [ToolsMenu](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsMenu)
-**Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
+# public class [ToolsMenu](https://github.com/klparrot/Assembly-CSharp/wiki/ToolsMenu)
+**Base Class**: [MenuPanel](https://github.com/klparrot/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields
-###### private [UIPanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_MapEditorOptions
+###### private [UIPanel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_MapEditorOptions
 
-###### private [UIPanel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_AssetEditorOptions
+###### private [UIPanel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIPanel) m_AssetEditorOptions
 
-###### public static [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_ToolsMenu
+###### public static [UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_ToolsMenu
 
 ## Methods
 ###### protected void Awake()
@@ -39,5 +39,5 @@
 
 ###### public void Back()
 
-###### public void OnKeyDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
+###### public void OnKeyDown([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
 

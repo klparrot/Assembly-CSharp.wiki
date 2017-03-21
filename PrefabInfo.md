@@ -1,14 +1,14 @@
-# public class [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)
+# public class [PrefabInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabInfo)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 **Subclasses**: 
-* [BuildingInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoBase)
-* [CitizenInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInfo)
-* [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo)
-* [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo)
-* [TransportInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportInfo)
-* [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo)
-* [VehicleInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfoBase)
+* [BuildingInfoBase](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfoBase)
+* [CitizenInfo](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenInfo)
+* [NetInfo](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo)
+* [PropInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo)
+* [TransportInfo](https://github.com/klparrot/Assembly-CSharp/wiki/TransportInfo)
+* [TreeInfo](https://github.com/klparrot/Assembly-CSharp/wiki/TreeInfo)
+* [VehicleInfoBase](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleInfoBase)
 
 ## Fields
 ###### public int m_prefabDataIndex
@@ -21,15 +21,15 @@
 
 ###### public bool m_instanceChanged
 
-###### public [PrefabPool](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabPool) m_instancePool
+###### public [PrefabPool](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabPool) m_instancePool
 
-###### public [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) m_instanceID
+###### public [InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) m_instanceID
 
-###### public [UITextureAtlas](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureAtlas) m_Atlas
+###### public [UITextureAtlas](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UITextureAtlas) m_Atlas
 
 ###### public string m_Thumbnail
 
-###### public [UITextureAtlas](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureAtlas) m_InfoTooltipAtlas
+###### public [UITextureAtlas](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UITextureAtlas) m_InfoTooltipAtlas
 
 ###### public string m_InfoTooltipThumbnail
 
@@ -68,7 +68,7 @@
 
 ###### protected void LateUpdate()
 
-###### public T ObtainPrefabInstance([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) id, int maxCount)
+###### public T ObtainPrefabInstance([InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) id, int maxCount)
 
 ###### protected void ReleasePrefabInstance()
 
@@ -84,7 +84,7 @@
 
 ###### public void ReadMesh(out [Vector3[]](http://docs.unity3d.com/ScriptReference/Vector3.html) vertices, out int[] triangles)
 
-###### public void RenderMesh([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderMesh([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### public string GetLocalizedTitle()
 
@@ -100,11 +100,11 @@
 
 ###### public void RefreshLevelOfDetail()
 
-###### public void TerrainUpdated([TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) heightArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) surfaceArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) zoneArea)
+###### public void TerrainUpdated([TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) heightArea, [TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) surfaceArea, [TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) zoneArea)
 
 ###### public void EnsureCellSurface()
 
-###### public void SetCellSurface(int index, [Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) surface)
+###### public void SetCellSurface(int index, [Surface](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainModify.Surface) surface)
 
 ###### public int GetWidth()
 
@@ -122,13 +122,13 @@
 
 ###### public void GetDecorationDirections(out bool negX, out bool posX, out bool negZ, out bool posZ)
 
-###### public [PrefabAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabAI) GetAI()
+###### public [PrefabAI](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabAI) GetAI()
 
-###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
+###### public [Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) GetService()
 
-###### public [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
+###### public [SubService](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
 
-###### public [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) GetUnlockMilestone()
+###### public [MilestoneInfo](https://github.com/klparrot/Assembly-CSharp/wiki/MilestoneInfo) GetUnlockMilestone()
 
 ###### public bool CanBeBuilt()
 

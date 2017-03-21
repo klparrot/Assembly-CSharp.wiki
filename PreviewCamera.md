@@ -1,14 +1,14 @@
-# public class [PreviewCamera](https://github.com/cities-skylines/Assembly-CSharp/wiki/PreviewCamera)
+# public class [PreviewCamera](https://github.com/klparrot/Assembly-CSharp/wiki/PreviewCamera)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
-###### public [InfoRenderer](https://github.com/cities-skylines/Assembly-CSharp/wiki/PreviewCamera.InfoRenderer) m_InfoRenderer
+###### public [InfoRenderer](https://github.com/klparrot/Assembly-CSharp/wiki/PreviewCamera.InfoRenderer) m_InfoRenderer
 
 ###### private [Camera](http://docs.unity3d.com/ScriptReference/Camera.html) m_TargetCamera
 
 ###### private [RenderTexture](http://docs.unity3d.com/ScriptReference/RenderTexture.html) m_RenderTexture
 
-###### public [UITextureSprite](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) m_Preview
+###### public [UITextureSprite](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) m_Preview
 
 ###### private [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) m_PreviewDir
 
@@ -23,7 +23,7 @@
 
 ###### public bool alpha { set; }
 
-###### public [UITextureSprite](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) preview { set; }
+###### public [UITextureSprite](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) preview { set; }
 
 ###### public [RenderTexture](http://docs.unity3d.com/ScriptReference/RenderTexture.html) targetTexture { get; }
 
@@ -33,7 +33,7 @@
 ###### static PreviewCamera()
 
 ## Methods
-###### public void SetPreview([UITextureSprite](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) sprite, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) size)
+###### public void SetPreview([UITextureSprite](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) sprite, [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) size)
 
 ###### public void ResetDistance()
 
@@ -49,7 +49,7 @@
 
 ###### private void OnDisable()
 
-###### private void MovingMouse([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### private void MovingMouse([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
 ###### public void LateUpdate()
 

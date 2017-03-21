@@ -1,5 +1,5 @@
-# public class [CemeteryAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CemeteryAI)
-**Base Class**: [PlayerBuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PlayerBuildingAI)  
+# public class [CemeteryAI](https://github.com/klparrot/Assembly-CSharp/wiki/CemeteryAI)
+**Base Class**: [PlayerBuildingAI](https://github.com/klparrot/Assembly-CSharp/wiki/PlayerBuildingAI)  
 
 ## Fields
 ###### public int m_workPlaceCount0
@@ -22,70 +22,70 @@
 
 ###### public float m_deathCareRadius
 
-###### public [ManualMilestone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ManualMilestone) m_fullPassMilestone
+###### public [ManualMilestone](https://github.com/klparrot/Assembly-CSharp/wiki/ManualMilestone) m_fullPassMilestone
 
 ## Methods
-###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetColor(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [InfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.InfoMode) infoMode)
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetColor(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [InfoMode](https://github.com/klparrot/Assembly-CSharp/wiki/InfoManager.InfoMode) infoMode)
 
-###### public string GetDebugString(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public string GetDebugString(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public void GetPlacementInfoMode(out [InfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.InfoMode) mode, out [SubInfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.SubInfoMode) subMode)
+###### public void GetPlacementInfoMode(out [InfoMode](https://github.com/klparrot/Assembly-CSharp/wiki/InfoManager.InfoMode) mode, out [SubInfoMode](https://github.com/klparrot/Assembly-CSharp/wiki/InfoManager.SubInfoMode) subMode)
 
 ###### public void InitializePrefab()
 
-###### protected string GetLocalizedStatusActive(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### protected string GetLocalizedStatusActive(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public void CreateBuilding(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void CreateBuilding(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public void BuildingLoaded(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, uint version)
+###### public void BuildingLoaded(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, uint version)
 
-###### public void ReleaseBuilding(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void ReleaseBuilding(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### protected void ManualActivation(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData)
+###### protected void ManualActivation(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData)
 
-###### protected void ManualDeactivation(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData)
+###### protected void ManualDeactivation(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData)
 
-###### public void SimulationStep(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) frameData)
+###### public void SimulationStep(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) frameData)
 
-###### protected void SimulationStepActive(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) frameData)
+###### protected void SimulationStepActive(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) frameData)
 
-###### public [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) CheckBulldozing(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public [ToolErrors](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase.ToolErrors) CheckBulldozing(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public void StartTransfer(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
+###### public void StartTransfer(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
 
-###### public void ModifyMaterialBuffer(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, ref int amountDelta)
+###### public void ModifyMaterialBuffer(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, ref int amountDelta)
 
-###### public void GetMaterialAmount(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, out int amount, out int max)
+###### public void GetMaterialAmount(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, out int amount, out int max)
 
-###### public void BuildingDeactivated(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void BuildingDeactivated(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public float GetCurrentRange(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public float GetCurrentRange(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### private int GetDeadCount(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData)
+###### private int GetDeadCount(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData)
 
-###### protected void HandleWorkAndVisitPlaces(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveWorkerCount, ref int totalWorkerCount, ref int workPlaceCount, ref int aliveVisitorCount, ref int totalVisitorCount, ref int visitPlaceCount)
+###### protected void HandleWorkAndVisitPlaces(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, ref int aliveWorkerCount, ref int totalWorkerCount, ref int workPlaceCount, ref int aliveVisitorCount, ref int totalVisitorCount, ref int visitPlaceCount)
 
-###### protected void ProduceGoods(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) frameData, int productionRate, ref [BehaviourData](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int aliveWorkerCount, int totalWorkerCount, int workPlaceCount, int aliveVisitorCount, int totalVisitorCount, int visitPlaceCount)
+###### protected void ProduceGoods(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData, ref [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) frameData, int productionRate, ref [BehaviourData](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.BehaviourData) behaviour, int aliveWorkerCount, int totalWorkerCount, int workPlaceCount, int aliveVisitorCount, int totalVisitorCount, int visitPlaceCount)
 
-###### private void CheckCapacity(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) buildingData)
+###### private void CheckCapacity(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) buildingData)
 
-###### public void SetEmptying(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, bool emptying)
+###### public void SetEmptying(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, bool emptying)
 
 ###### public void PlacementSucceeded()
 
-###### public void UpdateGuide([GuideController](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideController) guideController)
+###### public void UpdateGuide([GuideController](https://github.com/klparrot/Assembly-CSharp/wiki/GuideController) guideController)
 
 ###### public bool EnableNotUsedGuide()
 
-###### public bool IsFull(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public bool IsFull(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public bool CanBeRelocated(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public bool CanBeRelocated(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
 ###### public bool CanBeEmptied()
 
-###### public bool CanBeEmptied(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public bool CanBeEmptied(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
 ###### public string GetLocalizedTooltip()
 
-###### public string GetLocalizedStats(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public string GetLocalizedStats(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 

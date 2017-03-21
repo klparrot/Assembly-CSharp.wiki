@@ -1,26 +1,26 @@
-# public class [PoliciesPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/PoliciesPanel)
-**Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
+# public class [PoliciesPanel](https://github.com/klparrot/Assembly-CSharp/wiki/PoliciesPanel)
+**Base Class**: [ToolsModifierControl](https://github.com/klparrot/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields
 ###### private bool m_Unset
 
 ###### private byte m_District
 
-###### private [UITabstrip](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITabstrip) m_Tabstrip
+###### private [UITabstrip](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UITabstrip) m_Tabstrip
 
 ###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_SwooshInSound
 
 ###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_SwooshOutSound
 
-###### public [DockingPosition](https://github.com/cities-skylines/Assembly-CSharp/wiki/PoliciesPanel.DockingPosition) m_DockingPosition
+###### public [DockingPosition](https://github.com/klparrot/Assembly-CSharp/wiki/PoliciesPanel.DockingPosition) m_DockingPosition
 
 ###### public float m_SafeMargin
 
 ###### public float m_ShowHideTime
 
-###### public [EasingType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.EasingType) m_ShowEasingType
+###### public [EasingType](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.EasingType) m_ShowEasingType
 
-###### public [EasingType](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.EasingType) m_HideEasingType
+###### public [EasingType](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.EasingType) m_HideEasingType
 
 ###### public float m_DistrictChangeBlinkingSpeed
 
@@ -32,11 +32,11 @@
 
 ###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_CityColor
 
-###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Caption
+###### private [UILabel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Caption
 
 ###### private bool m_Initialized
 
-###### private [UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_CloseButton
+###### private [UIButton](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_CloseButton
 
 ###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_SavePosition
 
@@ -44,16 +44,16 @@
 
 ###### private int m_ObjectIndex
 
-###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_DefaultTooltip
+###### private [UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_DefaultTooltip
 
-###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_PoliciesTooltip
+###### private [UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_PoliciesTooltip
 
 ###### private static string kPolicyTemplate
 
 ## Properties
-###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) defaultTooltip { get; }
+###### private [UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) defaultTooltip { get; }
 
-###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) policiesTooltip { get; }
+###### private [UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) policiesTooltip { get; }
 
 ###### public byte targetDistrict { get; }
 
@@ -71,11 +71,11 @@
 
 ###### private void OnDisable()
 
-###### private void OnLevelLoaded([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### private void OnLevelLoaded([UpdateMode](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### private void OnLevelUnloaded()
 
-###### public void SetParentButton([UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) button)
+###### public void SetParentButton([UIButton](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIButton) button)
 
 ###### private void RefreshPanel()
 
@@ -89,9 +89,9 @@
 
 ###### public void OnCloseButton()
 
-###### private string GetUnlockText([Types](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Types) policyType)
+###### private string GetUnlockText([Types](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Types) policyType)
 
-###### private string GetUnlockText([Policies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
+###### private string GetUnlockText([Policies](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies.Policies) policy)
 
-###### private void SpawnPolicyEntry([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) container, string name, string unlockText, bool isEnabled)
+###### private void SpawnPolicyEntry([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) container, string name, string unlockText, bool isEnabled)
 

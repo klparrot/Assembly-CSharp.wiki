@@ -1,4 +1,4 @@
-# struct [PulseUnit](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.PulseUnit)
+# struct [PulseUnit](https://github.com/klparrot/Assembly-CSharp/wiki/ElectricityManager.PulseUnit)
 **Base Class**: ValueType  
 
 ## Fields

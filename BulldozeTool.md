@@ -1,20 +1,20 @@
-# public class [BulldozeTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/BulldozeTool)
-**Base Class**: [DefaultTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/DefaultTool)  
+# public class [BulldozeTool](https://github.com/klparrot/Assembly-CSharp/wiki/BulldozeTool)
+**Base Class**: [DefaultTool](https://github.com/klparrot/Assembly-CSharp/wiki/DefaultTool)  
 
 ## Fields
-###### private [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/BulldozeTool.Mode) m_bulldozingMode
+###### private [Mode](https://github.com/klparrot/Assembly-CSharp/wiki/BulldozeTool.Mode) m_bulldozingMode
 
-###### private [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) m_bulldozingService
+###### private [Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) m_bulldozingService
 
-###### private [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) m_lastInstance
+###### private [InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) m_lastInstance
 
-###### private [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) m_lastInstance2
+###### private [InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) m_lastInstance2
 
 ###### private float m_deleteTimer
 
 ###### private int m_refundAmount
 
-###### public [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) m_lastNetInfo
+###### public [NetInfo](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo) m_lastNetInfo
 
 ###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_lastStartPos
 
@@ -69,25 +69,25 @@
 
 ###### public bool GetTerrainIgnore()
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) GetNodeIgnoreFlags()
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetNode.Flags) GetNodeIgnoreFlags()
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) GetSegmentIgnoreFlags()
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) GetSegmentIgnoreFlags()
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) GetBuildingIgnoreFlags()
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Flags) GetBuildingIgnoreFlags()
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInstance.Flags) GetTreeIgnoreFlags()
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/TreeInstance.Flags) GetTreeIgnoreFlags()
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInstance.Flags) GetPropIgnoreFlags()
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/PropInstance.Flags) GetPropIgnoreFlags()
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Flags) GetVehicleIgnoreFlags()
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle.Flags) GetVehicleIgnoreFlags()
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleParked.Flags) GetParkedVehicleIgnoreFlags()
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleParked.Flags) GetParkedVehicleIgnoreFlags()
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Flags) GetCitizenIgnoreFlags()
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenInstance.Flags) GetCitizenIgnoreFlags()
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportLine.Flags) GetTransportIgnoreFlags()
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/TransportLine.Flags) GetTransportIgnoreFlags()
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/District.Flags) GetDistrictIgnoreFlags()
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/District.Flags) GetDistrictIgnoreFlags()
 
 ###### public void SimulationStep()
 
@@ -95,5 +95,5 @@
 
 ###### private int GetSegmentRefundAmount(ushort segment)
 
-###### protected bool CheckBuilding(ushort building, ref [ToolErrors](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase.ToolErrors) errors)
+###### protected bool CheckBuilding(ushort building, ref [ToolErrors](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase.ToolErrors) errors)
 

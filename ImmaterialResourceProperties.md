@@ -1,4 +1,4 @@
-# public class [ImmaterialResourceProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ImmaterialResourceProperties)
+# public class [ImmaterialResourceProperties](https://github.com/klparrot/Assembly-CSharp/wiki/ImmaterialResourceProperties)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields

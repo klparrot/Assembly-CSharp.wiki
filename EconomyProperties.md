@@ -1,8 +1,8 @@
-# public class [EconomyProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyProperties)
+# public class [EconomyProperties](https://github.com/klparrot/Assembly-CSharp/wiki/EconomyProperties)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
-###### public [Bank[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/EconomyManager.Bank) m_banks
+###### public [Bank[]](https://github.com/klparrot/Assembly-CSharp/wiki/EconomyManager.Bank) m_banks
 
 ###### public int m_maxBailoutCount
 

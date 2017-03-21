@@ -1,4 +1,4 @@
-# public class [TreeInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfoGen)
+# public class [TreeInfoGen](https://github.com/klparrot/Assembly-CSharp/wiki/TreeInfoGen)
 **Base Class**: [ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html)  
 
 ## Fields
@@ -10,5 +10,5 @@
 
 ###### public float m_uvmapArea
 
-###### public [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) m_treeInfo
+###### public [TreeInfo](https://github.com/klparrot/Assembly-CSharp/wiki/TreeInfo) m_treeInfo
 

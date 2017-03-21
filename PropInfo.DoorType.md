@@ -1,13 +1,13 @@
-# enum [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.DoorType)
+# enum [DoorType](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo.DoorType)
 
 ## Fields
-###### public const [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.DoorType) None = 0
+###### public const [DoorType](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo.DoorType) None = 0
 
-###### public const [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.DoorType) Enter = 1
+###### public const [DoorType](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo.DoorType) Enter = 1
 
-###### public const [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.DoorType) Exit = 2
+###### public const [DoorType](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo.DoorType) Exit = 2
 
-###### public const [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.DoorType) Both = 3
+###### public const [DoorType](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo.DoorType) Both = 3
 
-###### public const [DoorType](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo.DoorType) HangAround = 17
+###### public const [DoorType](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo.DoorType) HangAround = 17
 

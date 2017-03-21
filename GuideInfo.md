@@ -1,4 +1,4 @@
-# public class [GuideInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo)
+# public class [GuideInfo](https://github.com/klparrot/Assembly-CSharp/wiki/GuideInfo)
 
 ## Fields
 ###### public string m_name
@@ -7,7 +7,7 @@
 
 ###### public string m_tag
 
-###### public [Delay](https://github.com/cities-skylines/Assembly-CSharp/wiki/GuideInfo.Delay) m_delayType
+###### public [Delay](https://github.com/klparrot/Assembly-CSharp/wiki/GuideInfo.Delay) m_delayType
 
 ###### public int m_displayDelay
 

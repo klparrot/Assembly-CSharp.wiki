@@ -1,8 +1,8 @@
-# public class [LandValueInfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LandValueInfoViewPanel)
-**Base Class**: [InfoViewPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoViewPanel)  
+# public class [LandValueInfoViewPanel](https://github.com/klparrot/Assembly-CSharp/wiki/LandValueInfoViewPanel)
+**Base Class**: [InfoViewPanel](https://github.com/klparrot/Assembly-CSharp/wiki/InfoViewPanel)  
 
 ## Fields
-###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_AvgLandValue
+###### private [UILabel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_AvgLandValue
 
 ###### private bool m_initialized
 

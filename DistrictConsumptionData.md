@@ -1,4 +1,4 @@
-# public struct [DistrictConsumptionData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictConsumptionData)
+# public struct [DistrictConsumptionData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictConsumptionData)
 **Base Class**: ValueType  
 
 ## Fields
@@ -51,13 +51,13 @@
 ###### public byte m_finalWaterPollution
 
 ## Methods
-###### public void Add(ref [DistrictConsumptionData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictConsumptionData) data)
+###### public void Add(ref [DistrictConsumptionData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictConsumptionData) data)
 
 ###### public void Update()
 
 ###### public void Reset()
 
-###### public void Serialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Serialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public void Deserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Deserialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 

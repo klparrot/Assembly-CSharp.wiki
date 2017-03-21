@@ -1,4 +1,4 @@
-# public static class [SteamHelper](https://github.com/cities-skylines/Assembly-CSharp/wiki/SteamHelper)
+# public static class [SteamHelper](https://github.com/klparrot/Assembly-CSharp/wiki/SteamHelper)
 
 ## Fields
 ###### public const string kSteamTagMap = Map
@@ -78,9 +78,9 @@
 ###### public const string kSteamTagColorCorrectionLUT = Color Correction LUT
 
 ## Methods
-###### private static string ServiceToTag([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [PrefabAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabAI) ai)
+###### private static string ServiceToTag([Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) service, [PrefabAI](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabAI) ai)
 
-###### private static string SubServiceToTag([SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) service)
+###### private static string SubServiceToTag([SubService](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.SubService) service)
 
-###### public static string[] GetSteamTags([PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) info)
+###### public static string[] GetSteamTags([PrefabInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabInfo) info)
 

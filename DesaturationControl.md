@@ -1,4 +1,4 @@
-# public class [DesaturationControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/DesaturationControl)
+# public class [DesaturationControl](https://github.com/klparrot/Assembly-CSharp/wiki/DesaturationControl)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
@@ -6,7 +6,7 @@
 
 ###### private int _DesaturateAmount
 
-###### private [UITextureSprite](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) m_Target
+###### private [UITextureSprite](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UITextureSprite) m_Target
 
 ## Methods
 ###### private void Awake()

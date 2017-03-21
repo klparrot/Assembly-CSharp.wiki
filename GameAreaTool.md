@@ -1,5 +1,5 @@
-# public class [GameAreaTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaTool)
-**Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
+# public class [GameAreaTool](https://github.com/klparrot/Assembly-CSharp/wiki/GameAreaTool)
+**Base Class**: [ToolBase](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields
 ###### private [Ray](http://docs.unity3d.com/ScriptReference/Ray.html) m_mouseRay

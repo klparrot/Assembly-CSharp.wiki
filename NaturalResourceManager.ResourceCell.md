@@ -1,4 +1,4 @@
-# struct [ResourceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.ResourceCell)
+# struct [ResourceCell](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceManager.ResourceCell)
 **Base Class**: ValueType  
 
 ## Fields

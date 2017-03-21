@@ -1,14 +1,14 @@
-# public class [ElectricityManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager)
-**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[ElectricityManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager), [ElectricityProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityProperties)\>  
-**Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
-**Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
+# public class [ElectricityManager](https://github.com/klparrot/Assembly-CSharp/wiki/ElectricityManager)
+**Base Class**: [SimulationManagerBase](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[ElectricityManager](https://github.com/klparrot/Assembly-CSharp/wiki/ElectricityManager), [ElectricityProperties](https://github.com/klparrot/Assembly-CSharp/wiki/ElectricityProperties)\>  
+**Implements**: [IRenderableManager](https://github.com/klparrot/Assembly-CSharp/wiki/IRenderableManager)  
+**Implements**: [ISimulationManager](https://github.com/klparrot/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
-###### private [Cell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.Cell) m_electricityGrid
+###### private [Cell[]](https://github.com/klparrot/Assembly-CSharp/wiki/ElectricityManager.Cell) m_electricityGrid
 
-###### private [PulseGroup[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.PulseGroup) m_pulseGroups
+###### private [PulseGroup[]](https://github.com/klparrot/Assembly-CSharp/wiki/ElectricityManager.PulseGroup) m_pulseGroups
 
-###### private [PulseUnit[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.PulseUnit) m_pulseUnits
+###### private [PulseUnit[]](https://github.com/klparrot/Assembly-CSharp/wiki/ElectricityManager.PulseUnit) m_pulseUnits
 
 ###### private ushort[] m_nodeGroups
 
@@ -56,7 +56,7 @@
 
 ###### private void UpdateElectricityMapping()
 
-###### protected void EndRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void EndRenderingImpl([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### private void UpdateTexture()
 
@@ -76,11 +76,11 @@
 
 ###### private void MergeGroups(ushort root, ushort merged)
 
-###### private void ConductToCell(ref [Cell](https://github.com/cities-skylines/Assembly-CSharp/wiki/ElectricityManager.Cell) cell, ushort group, int x, int z, int limit)
+###### private void ConductToCell(ref [Cell](https://github.com/klparrot/Assembly-CSharp/wiki/ElectricityManager.Cell) cell, ushort group, int x, int z, int limit)
 
 ###### private void ConductToCells(ushort group, float worldX, float worldZ)
 
-###### private void ConductToNode(ushort nodeIndex, ref [NetNode](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode) node, ushort group, float minX, float minZ, float maxX, float maxZ)
+###### private void ConductToNode(ushort nodeIndex, ref [NetNode](https://github.com/klparrot/Assembly-CSharp/wiki/NetNode) node, ushort group, float minX, float minZ, float maxX, float maxZ)
 
 ###### private void ConductToNodes(ushort group, int cellX, int cellZ)
 
@@ -90,27 +90,27 @@
 
 ###### public void UpdateGrid(float minX, float minZ, float maxX, float maxZ)
 
-###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/klparrot/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
-###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### string ISimulationManager.GetName()
 
-###### [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
+###### [ThreadProfiler](https://github.com/klparrot/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
 
 ###### void ISimulationManager.SimulationStep(int subStep)
 
 ###### string IRenderableManager.GetName()
 
-###### [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
+###### [DrawCallData](https://github.com/klparrot/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
 
-###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

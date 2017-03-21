@@ -1,4 +1,4 @@
-# class [MatInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationPropertiesPanel.MatInfo)
+# class [MatInfo](https://github.com/klparrot/Assembly-CSharp/wiki/DecorationPropertiesPanel.MatInfo)
 
 ## Fields
 ###### public string name

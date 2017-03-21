@@ -1,10 +1,10 @@
-# public sealed class [AnimalWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/AnimalWorldInfoPanel)
-**Base Class**: [LivingCreatureWorldInfoPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/LivingCreatureWorldInfoPanel)  
+# public sealed class [AnimalWorldInfoPanel](https://github.com/klparrot/Assembly-CSharp/wiki/AnimalWorldInfoPanel)
+**Base Class**: [LivingCreatureWorldInfoPanel](https://github.com/klparrot/Assembly-CSharp/wiki/LivingCreatureWorldInfoPanel)  
 
 ## Fields
-###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Type
+###### private [UILabel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Type
 
-###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Status
+###### private [UILabel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Status
 
 ## Methods
 ###### protected void Start()

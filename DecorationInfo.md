@@ -1,4 +1,4 @@
-# public class [DecorationInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/DecorationInfo)
+# public class [DecorationInfo](https://github.com/klparrot/Assembly-CSharp/wiki/DecorationInfo)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
@@ -9,7 +9,7 @@
 ###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_renderMaterial
 
 ## Methods
-###### public void Initialize([TerrainProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainProperties) properties)
+###### public void Initialize([TerrainProperties](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainProperties) properties)
 
 ###### private void OnDestroy()
 

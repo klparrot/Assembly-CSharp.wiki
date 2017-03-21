@@ -1,4 +1,4 @@
-# public class [AreaTexture](https://github.com/cities-skylines/Assembly-CSharp/wiki/AreaTexture)
+# public class [AreaTexture](https://github.com/klparrot/Assembly-CSharp/wiki/AreaTexture)
 
 ## Fields
 ###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) alphaTex

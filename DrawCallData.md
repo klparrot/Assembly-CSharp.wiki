@@ -1,4 +1,4 @@
-# public struct [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData)
+# public struct [DrawCallData](https://github.com/klparrot/Assembly-CSharp/wiki/DrawCallData)
 **Base Class**: ValueType  
 
 ## Fields
@@ -11,5 +11,5 @@
 ###### public int m_overlayCalls
 
 ## Methods
-###### public void Add([DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData) source)
+###### public void Add([DrawCallData](https://github.com/klparrot/Assembly-CSharp/wiki/DrawCallData) source)
 

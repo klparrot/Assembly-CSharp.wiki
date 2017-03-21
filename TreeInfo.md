@@ -1,14 +1,14 @@
-# public class [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo)
-**Base Class**: [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)  
+# public class [TreeInfo](https://github.com/klparrot/Assembly-CSharp/wiki/TreeInfo)
+**Base Class**: [PrefabInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabInfo)  
 
 ## Fields
-###### public [TreeInfoGen](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfoGen) m_generatedInfo
+###### public [TreeInfoGen](https://github.com/klparrot/Assembly-CSharp/wiki/TreeInfoGen) m_generatedInfo
 
-###### public [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass) m_class
+###### public [ItemClass](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass) m_class
 
-###### public [Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
+###### public [Placement](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
 
-###### public [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
+###### public [Availability](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
 
 ###### public float m_minScale
 
@@ -20,7 +20,7 @@
 
 ###### public bool m_createRuining
 
-###### public [Variation[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo.Variation) m_variations
+###### public [Variation[]](https://github.com/klparrot/Assembly-CSharp/wiki/TreeInfo.Variation) m_variations
 
 ###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_mesh
 
@@ -54,13 +54,13 @@
 
 ###### public float m_lodRenderDistance
 
-###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData1
+###### public [MeshData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData1
 
-###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData4
+###### public [MeshData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData4
 
-###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData8
+###### public [MeshData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData8
 
-###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData16
+###### public [MeshData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData16
 
 ###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_lodMesh1
 
@@ -91,13 +91,13 @@
 
 ###### public void CheckReferences()
 
-###### public [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) GetVariation(ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
+###### public [TreeInfo](https://github.com/klparrot/Assembly-CSharp/wiki/TreeInfo) GetVariation(ref [Randomizer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) r)
 
 ###### public void CalculateGeneratedInfo()
 
 ###### public void CalculateGeneratedInfo([MeshFilter[]](http://docs.unity3d.com/ScriptReference/MeshFilter.html) filters)
 
-###### public void RenderMesh([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderMesh([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### public string GetLocalizedTitle()
 
@@ -107,15 +107,15 @@
 
 ###### public string GetLocalizedDescriptionShort()
 
-###### public void TerrainUpdated([TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) heightArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) surfaceArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) zoneArea)
+###### public void TerrainUpdated([TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) heightArea, [TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) surfaceArea, [TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) zoneArea)
 
 ###### public void SetRenderParameters(int index, int tiles)
 
 ###### private void GenerateLodMesh()
 
-###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
+###### public [Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) GetService()
 
-###### public [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
+###### public [SubService](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
 
 ###### public int GetConstructionCost()
 

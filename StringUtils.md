@@ -1,4 +1,4 @@
-# public static class [StringUtils](https://github.com/cities-skylines/Assembly-CSharp/wiki/StringUtils)
+# public static class [StringUtils](https://github.com/klparrot/Assembly-CSharp/wiki/StringUtils)
 
 ## Methods
 ###### public static string RemoveLeadingAndTrailingChar(string str, string c)

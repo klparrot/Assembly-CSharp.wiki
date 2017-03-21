@@ -1,4 +1,4 @@
-# public abstract class [UIWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIWrapper`1)\<T\>
+# public abstract class [UIWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/UIWrapper`1)\<T\>
 
 ## Fields
 ###### protected T m_Value

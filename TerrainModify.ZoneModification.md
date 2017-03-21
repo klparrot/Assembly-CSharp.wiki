@@ -1,4 +1,4 @@
-# struct [ZoneModification](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.ZoneModification)
+# struct [ZoneModification](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainModify.ZoneModification)
 **Base Class**: ValueType  
 
 ## Fields

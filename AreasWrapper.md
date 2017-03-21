@@ -1,13 +1,13 @@
-# public class [AreasWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/AreasWrapper)
-**Implements**: [IAreas](https://github.com/cities-skylines/ICities/wiki/ICities.IAreas)  
+# public class [AreasWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/AreasWrapper)
+**Implements**: [IAreas](https://github.com/klparrot/ICities/wiki/ICities.IAreas)  
 
 ## Fields
-###### private [GameAreaManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaManager) m_gameAreaManager
+###### private [GameAreaManager](https://github.com/klparrot/Assembly-CSharp/wiki/GameAreaManager) m_gameAreaManager
 
-###### private List\<[IAreasExtension](https://github.com/cities-skylines/ICities/wiki/ICities.IAreasExtension)\> m_AreasExtensions
+###### private List\<[IAreasExtension](https://github.com/klparrot/ICities/wiki/ICities.IAreasExtension)\> m_AreasExtensions
 
 ## Properties
-###### public [IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
+###### public [IManagers](https://github.com/klparrot/ICities/wiki/ICities.IManagers) managers { get; }
 
 ###### public int startTileX { get; }
 
@@ -18,7 +18,7 @@
 ###### public int maxAreaCount { get; set; }
 
 ## Constructors
-###### public AreasWrapper([GameAreaManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/GameAreaManager) gameAreaManager)
+###### public AreasWrapper([GameAreaManager](https://github.com/klparrot/Assembly-CSharp/wiki/GameAreaManager) gameAreaManager)
 
 ## Methods
 ###### private void GetImplementations()

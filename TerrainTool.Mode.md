@@ -1,11 +1,11 @@
-# enum [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode)
+# enum [Mode](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainTool.Mode)
 
 ## Fields
-###### public const [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode) Shift = 0
+###### public const [Mode](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainTool.Mode) Shift = 0
 
-###### public const [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode) Level = 1
+###### public const [Mode](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainTool.Mode) Level = 1
 
-###### public const [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode) Soften = 2
+###### public const [Mode](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainTool.Mode) Soften = 2
 
-###### public const [Mode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.Mode) Slope = 3
+###### public const [Mode](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainTool.Mode) Slope = 3
 

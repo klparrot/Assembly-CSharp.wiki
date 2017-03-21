@@ -1,4 +1,4 @@
-# public class [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea)
+# public class [TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea)
 
 ## Fields
 ###### public int m_x
@@ -35,5 +35,5 @@
 
 ###### public void AddArea(int minX, int minZ, int maxX, int maxZ)
 
-###### public void AddArea([TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) area)
+###### public void AddArea([TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) area)
 

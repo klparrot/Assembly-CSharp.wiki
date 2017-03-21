@@ -1,4 +1,4 @@
-# class [ModeProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoProperties.ModeProperties)
+# class [ModeProperties](https://github.com/klparrot/Assembly-CSharp/wiki/InfoProperties.ModeProperties)
 
 ## Fields
 ###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_activeColor

@@ -1,14 +1,14 @@
-# public class [DemandWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/DemandWrapper)
-**Implements**: [IDemand](https://github.com/cities-skylines/ICities/wiki/ICities.IDemand)  
+# public class [DemandWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/DemandWrapper)
+**Implements**: [IDemand](https://github.com/klparrot/ICities/wiki/ICities.IDemand)  
 
 ## Fields
-###### private List\<[IDemandExtension](https://github.com/cities-skylines/ICities/wiki/ICities.IDemandExtension)\> m_DemandExtensions
+###### private List\<[IDemandExtension](https://github.com/klparrot/ICities/wiki/ICities.IDemandExtension)\> m_DemandExtensions
 
 ## Properties
-###### public [IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
+###### public [IManagers](https://github.com/klparrot/ICities/wiki/ICities.IManagers) managers { get; }
 
 ## Constructors
-###### public DemandWrapper([ZoneManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneManager) zoneManager)
+###### public DemandWrapper([ZoneManager](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneManager) zoneManager)
 
 ## Methods
 ###### private void GetImplementations()

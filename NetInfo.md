@@ -1,25 +1,25 @@
-# public class [NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo)
+# public class [NetInfo](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo)
 
 This class represents segments in the transport network of Cities Skylines. E.g. roads, rail, power lines, bus lines, water pipes.
 
-**Base Class**: [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)  
+**Base Class**: [PrefabInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabInfo)  
 
 ## Fields
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_placementCursor
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_placementCursor
 
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_upgradeCursor
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_upgradeCursor
 
-###### public [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass) m_class
+###### public [ItemClass](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass) m_class
 
-###### public [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_UnlockMilestone
+###### public [MilestoneInfo](https://github.com/klparrot/Assembly-CSharp/wiki/MilestoneInfo) m_UnlockMilestone
 
-###### public [Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
+###### public [Placement](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
 
-###### public [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
+###### public [Availability](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
 
-###### public [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass) m_connectionClass
+###### public [ItemClass](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass) m_connectionClass
 
-###### public [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass) m_intersectClass
+###### public [ItemClass](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass) m_intersectClass
 
 ###### public float m_halfWidth
 
@@ -89,13 +89,13 @@ This class represents segments in the transport network of Cities Skylines. E.g.
 
 ###### public bool m_canDisable
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle.Flags) m_setVehicleFlags
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle.Flags) m_setVehicleFlags
 
-###### public [Lane[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Lane) m_lanes
+###### public [Lane[]](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo.Lane) m_lanes
 
-###### public [Segment[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment) m_segments
+###### public [Segment[]](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo.Segment) m_segments
 
-###### public [Node[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) m_nodes
+###### public [Node[]](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo.Node) m_nodes
 
 ###### public int[] m_sortedLanes
 
@@ -109,7 +109,7 @@ This class represents segments in the transport network of Cities Skylines. E.g.
 
 ###### public float m_maxTurnAngleCos
 
-###### public [NetAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetAI) m_netAI
+###### public [NetAI](https://github.com/klparrot/Assembly-CSharp/wiki/NetAI) m_netAI
 
 ###### public bool m_hasForwardVehicleLanes
 
@@ -117,7 +117,7 @@ This class represents segments in the transport network of Cities Skylines. E.g.
 
 ###### public float m_averageVehicleLaneSpeed
 
-###### public [NetTypeGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetTypeGuide) m_notUsedGuide
+###### public [NetTypeGuide](https://github.com/klparrot/Assembly-CSharp/wiki/NetTypeGuide) m_notUsedGuide
 
 ###### public bool m_hasParkingSpaces
 
@@ -134,13 +134,13 @@ This class represents segments in the transport network of Cities Skylines. E.g.
 ###### private static [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_propDecalSceneMaterial
 
 ## Methods
-###### public static [Direction](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Direction) InvertDirection([Direction](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Direction) direction)
+###### public static [Direction](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo.Direction) InvertDirection([Direction](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo.Direction) direction)
 
 ###### public float GetMinNodeDistance()
 
-###### public [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass) GetConnectionClass()
+###### public [ItemClass](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass) GetConnectionClass()
 
-###### public bool IsCombatible([NetInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) with)
+###### public bool IsCombatible([NetInfo](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo) with)
 
 ###### public void InitializePrefab()
 
@@ -154,19 +154,19 @@ This class represents segments in the transport network of Cities Skylines. E.g.
 
 ###### protected void LateUpdate()
 
-###### private bool InitSegmentInfo([Segment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment) info, ref bool requireSurfaceMaps)
+###### private bool InitSegmentInfo([Segment](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo.Segment) info, ref bool requireSurfaceMaps)
 
-###### private static void DestroySegmentInfo([Segment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment) info)
+###### private static void DestroySegmentInfo([Segment](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo.Segment) info)
 
-###### private bool InitNodeInfo([Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) info, ref bool requireSurfaceMaps, ref bool requireSegmentRenderers, ref bool requireDirectRenderers)
+###### private bool InitNodeInfo([Node](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo.Node) info, ref bool requireSurfaceMaps, ref bool requireSegmentRenderers, ref bool requireDirectRenderers)
 
-###### private static void DestroyNodeInfo([Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) info)
+###### private static void DestroyNodeInfo([Node](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo.Node) info)
 
-###### public static void InitMeshData([Segment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment) info, [Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) rgbAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) xysAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) aprAtlas)
+###### public static void InitMeshData([Segment](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo.Segment) info, [Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) rgbAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) xysAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) aprAtlas)
 
-###### public static void InitMeshData([Node](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Node) info, [Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) rgbAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) xysAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) aprAtlas)
+###### public static void InitMeshData([Node](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo.Node) info, [Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) rgbAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) xysAtlas, [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) aprAtlas)
 
-###### private static [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) GenerateCombinedLodMesh([Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) srcMesh, [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) destMesh, [Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, bool preserveUVs, bool generateTangents)
+###### private static [MeshData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.MeshData) GenerateCombinedLodMesh([Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) srcMesh, [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) destMesh, [Rect](http://docs.unity3d.com/ScriptReference/Rect.html) atlasRect, bool preserveUVs, bool generateTangents)
 
 ###### public string GetLocalizedTitle()
 
@@ -176,13 +176,13 @@ This class represents segments in the transport network of Cities Skylines. E.g.
 
 ###### public string GetLocalizedDescriptionShort()
 
-###### public [PrefabAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabAI) GetAI()
+###### public [PrefabAI](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabAI) GetAI()
 
-###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
+###### public [Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) GetService()
 
-###### public [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
+###### public [SubService](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
 
-###### public [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) GetUnlockMilestone()
+###### public [MilestoneInfo](https://github.com/klparrot/Assembly-CSharp/wiki/MilestoneInfo) GetUnlockMilestone()
 
 ###### public int GetConstructionCost()
 

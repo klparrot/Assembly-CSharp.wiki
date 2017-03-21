@@ -1,4 +1,4 @@
-# struct [HeightModification](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.HeightModification)
+# struct [HeightModification](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainModify.HeightModification)
 **Base Class**: ValueType  
 
 ## Fields

@@ -1,18 +1,18 @@
-# public class [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo)
-**Base Class**: [BuildingInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoBase)  
+# public class [BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo)
+**Base Class**: [BuildingInfoBase](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfoBase)  
 
 ## Fields
-###### public [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass) m_class
+###### public [ItemClass](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass) m_class
 
-###### public [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) m_UnlockMilestone
+###### public [MilestoneInfo](https://github.com/klparrot/Assembly-CSharp/wiki/MilestoneInfo) m_UnlockMilestone
 
-###### public [Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
+###### public [Placement](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
 
-###### public [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
+###### public [Availability](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
 
 ###### public bool m_AssetEditorTemplate
 
-###### public [PlacementMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.PlacementMode) m_placementMode
+###### public [PlacementMode](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo.PlacementMode) m_placementMode
 
 ###### public int m_cellWidth
 
@@ -36,17 +36,17 @@
 
 ###### public [Vector2[]](http://docs.unity3d.com/ScriptReference/Vector2.html) m_pavementAreas
 
-###### public [Surface[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) m_cellSurfaces
+###### public [Surface[]](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainModify.Surface) m_cellSurfaces
 
-###### public [Prop[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.Prop) m_props
+###### public [Prop[]](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo.Prop) m_props
 
-###### public [MeshInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.MeshInfo) m_subMeshes
+###### public [MeshInfo[]](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo.MeshInfo) m_subMeshes
 
-###### public [PathInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.PathInfo) m_paths
+###### public [PathInfo[]](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo.PathInfo) m_paths
 
-###### public [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) m_customLoopSound
+###### public [AudioInfo](https://github.com/klparrot/Assembly-CSharp/wiki/AudioInfo) m_customLoopSound
 
-###### public [BuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI) m_buildingAI
+###### public [BuildingAI](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingAI) m_buildingAI
 
 ###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color0
 
@@ -56,7 +56,7 @@
 
 ###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_color3
 
-###### public [BuildingTypeGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingTypeGuide) m_notUsedGuide
+###### public [BuildingTypeGuide](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingTypeGuide) m_notUsedGuide
 
 ###### public float m_renderSize
 
@@ -68,11 +68,11 @@
 
 ###### public int m_treeLayers
 
-###### public [Prop[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.Prop) m_enterDoors
+###### public [Prop[]](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo.Prop) m_enterDoors
 
-###### public [Prop[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.Prop) m_exitDoors
+###### public [Prop[]](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo.Prop) m_exitDoors
 
-###### public [Prop[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo.Prop) m_specialPlaces
+###### public [Prop[]](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo.Prop) m_specialPlaces
 
 ###### public float m_maxPropDistance
 
@@ -82,7 +82,7 @@
 
 ###### public bool m_hasPedestrianPaths
 
-###### public [SavedBool](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.SavedBool) m_unlocked
+###### public [SavedBool](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.SavedBool) m_unlocked
 
 ###### public bool m_alreadyUnlocked
 
@@ -135,7 +135,7 @@
 
 ###### public void ReadMesh(out [Vector3[]](http://docs.unity3d.com/ScriptReference/Vector3.html) vertices, out int[] triangles)
 
-###### public void RenderMesh([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderMesh([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### public string GetLocalizedTitle()
 
@@ -145,11 +145,11 @@
 
 ###### public string GetLocalizedDescriptionShort()
 
-###### public void TerrainUpdated([TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) heightArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) surfaceArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) zoneArea)
+###### public void TerrainUpdated([TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) heightArea, [TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) surfaceArea, [TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) zoneArea)
 
 ###### public void EnsureCellSurface()
 
-###### public void SetCellSurface(int index, [Surface](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainModify.Surface) surface)
+###### public void SetCellSurface(int index, [Surface](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainModify.Surface) surface)
 
 ###### public int GetWidth()
 
@@ -167,13 +167,13 @@
 
 ###### public void GetDecorationDirections(out bool negX, out bool posX, out bool negZ, out bool posZ)
 
-###### public [PrefabAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabAI) GetAI()
+###### public [PrefabAI](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabAI) GetAI()
 
-###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
+###### public [Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) GetService()
 
-###### public [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
+###### public [SubService](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
 
-###### public [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) GetUnlockMilestone()
+###### public [MilestoneInfo](https://github.com/klparrot/Assembly-CSharp/wiki/MilestoneInfo) GetUnlockMilestone()
 
 ###### public bool CanBeBuilt()
 

@@ -1,9 +1,9 @@
-# class [PlayerData](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup.PlayerData)
+# class [PlayerData](https://github.com/klparrot/Assembly-CSharp/wiki/AudioGroup.PlayerData)
 
 ## Fields
 ###### public int m_id
 
-###### public [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) m_info
+###### public [AudioInfo](https://github.com/klparrot/Assembly-CSharp/wiki/AudioInfo) m_info
 
 ###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_clip
 

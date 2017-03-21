@@ -1,5 +1,5 @@
-# public class [AssetEditorMainToolbar](https://github.com/cities-skylines/Assembly-CSharp/wiki/AssetEditorMainToolbar)
-**Base Class**: [MainToolbar](https://github.com/cities-skylines/Assembly-CSharp/wiki/MainToolbar)  
+# public class [AssetEditorMainToolbar](https://github.com/klparrot/Assembly-CSharp/wiki/AssetEditorMainToolbar)
+**Base Class**: [MainToolbar](https://github.com/klparrot/Assembly-CSharp/wiki/MainToolbar)  
 
 ## Properties
 ###### public string decorationWidth { get; set; }
@@ -11,11 +11,11 @@
 
 ###### protected void OnDisable()
 
-###### private void RefreshTarget([PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) info)
+###### private void RefreshTarget([PrefabInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabInfo) info)
 
 ###### private void RefreshForIntersection()
 
 ###### private void RefreshForPropping()
 
-###### private void AddMainToolbarProps([UITabstrip](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITabstrip) strip)
+###### private void AddMainToolbarProps([UITabstrip](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UITabstrip) strip)
 

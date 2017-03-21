@@ -1,4 +1,4 @@
-# public class [MegaRenderGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup)
+# public class [MegaRenderGroup](https://github.com/klparrot/Assembly-CSharp/wiki/MegaRenderGroup)
 
 ## Fields
 ###### public int m_x
@@ -17,7 +17,7 @@
 
 ###### public [Matrix4x4](http://docs.unity3d.com/ScriptReference/Matrix4x4.html) m_matrix
 
-###### public [MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer) m_layers
+###### public [MeshLayer](https://github.com/klparrot/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer) m_layers
 
 ## Constructors
 ###### public MegaRenderGroup(int x, int z)
@@ -33,7 +33,7 @@
 
 ###### public void SetLayerDirty(int layerIndex)
 
-###### private void UpdateMesh([MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer) layer)
+###### private void UpdateMesh([MeshLayer](https://github.com/klparrot/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer) layer)
 
-###### private void RenderMesh([MeshLayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer) layer)
+###### private void RenderMesh([MeshLayer](https://github.com/klparrot/Assembly-CSharp/wiki/MegaRenderGroup.MeshLayer) layer)
 

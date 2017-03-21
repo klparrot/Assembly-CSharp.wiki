@@ -1,11 +1,11 @@
-# public struct [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID)
+# public struct [InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID)
 **Base Class**: ValueType  
-**Implements**: IEquatable\<[InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID)\>  
+**Implements**: IEquatable\<[InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID)\>  
 
 ## Fields
 ###### private uint m_id
 
-###### public static [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) Empty
+###### public static [InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) Empty
 
 ###### private const uint OBJECT_TYPE = 4278190080
 
@@ -36,7 +36,7 @@
 ## Properties
 ###### public bool IsEmpty { get; }
 
-###### public [InstanceType](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceType) Type { get; set; }
+###### public [InstanceType](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceType) Type { get; set; }
 
 ###### public uint RawData { get; set; }
 
@@ -70,13 +70,13 @@
 ## Methods
 ###### public bool Equals(object obj)
 
-###### public bool Equals([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) obj)
+###### public bool Equals([InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) obj)
 
 ###### public int GetHashCode()
 
 ###### public string ToString()
 
-###### public void Serialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Serialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public void Deserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Deserialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 

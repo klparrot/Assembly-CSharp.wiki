@@ -1,14 +1,14 @@
-# public class [NaturalResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager)
-**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[NaturalResourceManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager), [NaturalResourceProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceProperties)\>  
-**Implements**: [IRenderableManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/IRenderableManager)  
-**Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
+# public class [NaturalResourceManager](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceManager)
+**Base Class**: [SimulationManagerBase](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[NaturalResourceManager](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceManager), [NaturalResourceProperties](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceProperties)\>  
+**Implements**: [IRenderableManager](https://github.com/klparrot/Assembly-CSharp/wiki/IRenderableManager)  
+**Implements**: [ISimulationManager](https://github.com/klparrot/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
-###### public [ResourceCell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.ResourceCell) m_naturalResources
+###### public [ResourceCell[]](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceManager.ResourceCell) m_naturalResources
 
-###### public [AreaCell[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.AreaCell) m_areaResources
+###### public [AreaCell[]](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceManager.AreaCell) m_areaResources
 
-###### public [AreaCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.AreaCell) m_usedResources
+###### public [AreaCell](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceManager.AreaCell) m_usedResources
 
 ###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_resourceTexture
 
@@ -31,7 +31,7 @@
 
 ###### private void OnDestroy()
 
-###### protected void EndRenderingImpl([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### protected void EndRenderingImpl([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
 ###### private void UpdateTexture()
 
@@ -47,13 +47,13 @@
 
 ###### private static int CountAndKeep(ref byte data, ref int deltaBuffer, ref int resultDelta, int cellDelta)
 
-###### public int CountResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius)
+###### public int CountResource([Resource](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius)
 
-###### private int CountResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius, int cellDelta, out int numCells, out int totalCells, out int resultDelta)
+###### private int CountResource([Resource](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius, int cellDelta, out int numCells, out int totalCells, out int resultDelta)
 
-###### public int TryFetchResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, int rate, int max, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius)
+###### public int TryFetchResource([Resource](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, int rate, int max, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius)
 
-###### public int TryDumpResource([Resource](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, int rate, int max, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius)
+###### public int TryDumpResource([Resource](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceManager.Resource) resource, int rate, int max, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float radius)
 
 ###### public void CheckPollution([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, out byte groundPollution)
 
@@ -63,15 +63,15 @@
 
 ###### private void SimulationStepImpl2(uint simulationFrame)
 
-###### private static void AddAreaResources(ref [AreaCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.AreaCell) areaCell, ref [ResourceCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.ResourceCell) resourceCell, int water)
+###### private static void AddAreaResources(ref [AreaCell](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceManager.AreaCell) areaCell, ref [ResourceCell](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceManager.ResourceCell) resourceCell, int water)
 
-###### private static void ApplyAreaResources(ref [AreaCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.AreaCell) areaCell)
+###### private static void ApplyAreaResources(ref [AreaCell](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceManager.AreaCell) areaCell)
 
 ###### public void GetTileResources(int x, int z, out uint ore, out uint oil, out uint forest, out uint fertility, out uint water)
 
 ###### private void GetTileResourcesImpl(int x, int z, ref uint ore, ref uint oil, ref uint forest, ref uint fertility, ref uint water)
 
-###### private void GetTileResourcesImpl(ref [AreaCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/NaturalResourceManager.AreaCell) cell, ref uint ore, ref uint oil, ref uint forest, ref uint fertility, ref uint water)
+###### private void GetTileResourcesImpl(ref [AreaCell](https://github.com/klparrot/Assembly-CSharp/wiki/NaturalResourceManager.AreaCell) cell, ref uint ore, ref uint oil, ref uint forest, ref uint fertility, ref uint water)
 
 ###### public void CalculateUnlockedResources(out uint ore, out uint oil, out uint forest, out uint fertility, out uint water)
 
@@ -81,25 +81,25 @@
 
 ###### public void CalculateUsedResources(out uint ore, out uint oil, out uint forest, out uint fertility)
 
-###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/klparrot/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### string ISimulationManager.GetName()
 
-###### [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
+###### [ThreadProfiler](https://github.com/klparrot/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
 
 ###### void ISimulationManager.SimulationStep(int subStep)
 
 ###### string IRenderableManager.GetName()
 
-###### [DrawCallData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
+###### [DrawCallData](https://github.com/klparrot/Assembly-CSharp/wiki/DrawCallData) IRenderableManager.GetDrawCallData()
 
-###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginRendering([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndRendering([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.BeginOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.EndOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### void IRenderableManager.UndergroundOverlay([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 

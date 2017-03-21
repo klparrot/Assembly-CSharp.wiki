@@ -1,7 +1,7 @@
-# public class [LoadingProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingProfiler)
+# public class [LoadingProfiler](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingProfiler)
 
 ## Fields
-###### private [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[Event](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingProfiler.Event)\> m_events
+###### private [FastList](https://github.com/klparrot/Assembly-CSharp/wiki/FastList`1)\<[Event](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingProfiler.Event)\> m_events
 
 ###### private Stopwatch m_stopwatch
 
@@ -28,17 +28,17 @@
 
 ###### public void EndLoading()
 
-###### public void BeginSerialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, string name)
+###### public void BeginSerialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, string name)
 
-###### public void EndSerialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, string name)
+###### public void EndSerialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, string name)
 
-###### public void BeginDeserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, string name)
+###### public void BeginDeserialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, string name)
 
-###### public void EndDeserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, string name)
+###### public void EndDeserialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, string name)
 
-###### public void BeginAfterDeserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, string name)
+###### public void BeginAfterDeserialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, string name)
 
-###### public void EndAfterDeserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, string name)
+###### public void EndAfterDeserialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s, string name)
 
 ###### public long GetMaxTime()
 

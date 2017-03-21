@@ -1,18 +1,18 @@
-# public struct [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building)
+# public struct [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building)
 **Base Class**: ValueType  
 
 ## Fields
-###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) m_frame0
+###### public [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) m_frame0
 
-###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) m_frame1
+###### public [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) m_frame1
 
-###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) m_frame2
+###### public [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) m_frame2
 
-###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) m_frame3
+###### public [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) m_frame3
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Flags) m_flags
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Flags) m_flags
 
-###### public [Problem](https://github.com/cities-skylines/Assembly-CSharp/wiki/Notification.Problem) m_problems
+###### public [Problem](https://github.com/klparrot/Assembly-CSharp/wiki/Notification.Problem) m_problems
 
 ###### public uint m_buildIndex
 
@@ -123,7 +123,7 @@
 ###### private static ushort[] TempMask
 
 ## Properties
-###### public [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) Info { get; set; }
+###### public [BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo) Info { get; set; }
 
 ###### public int Width { get; set; }
 
@@ -133,25 +133,25 @@
 ###### static Building()
 
 ## Methods
-###### public void RenderInstance([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort buildingID, int layerMask)
+###### public void RenderInstance([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort buildingID, int layerMask)
 
-###### private void RenderInstance([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort buildingID, int layerMask, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, ref [Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance) data)
+###### private void RenderInstance([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort buildingID, int layerMask, [BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo) info, ref [Instance](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.Instance) data)
 
-###### public static void RenderLod([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [BuildingInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoBase) info)
+###### public static void RenderLod([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [BuildingInfoBase](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfoBase) info)
 
-###### public void PlayAudio([ListenerInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, ushort buildingID)
+###### public void PlayAudio([ListenerInfo](https://github.com/klparrot/Assembly-CSharp/wiki/AudioManager.ListenerInfo) listenerInfo, ushort buildingID)
 
-###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) GetLastFrameData()
+###### public [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) GetLastFrameData()
 
-###### public [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) GetFrameData(uint simulationFrame)
+###### public [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) GetFrameData(uint simulationFrame)
 
-###### public void SetFrameData(uint simulationFrame, [Frame](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building.Frame) data)
+###### public void SetFrameData(uint simulationFrame, [Frame](https://github.com/klparrot/Assembly-CSharp/wiki/Building.Frame) data)
 
-###### public void GetInfoWidthLength(out [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, out int width, out int length)
+###### public void GetInfoWidthLength(out [BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo) info, out int width, out int length)
 
-###### public static float CalculateLocalMeshOffset([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, int length)
+###### public static float CalculateLocalMeshOffset([BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo) info, int length)
 
-###### public static [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) CalculateMeshPosition([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int length)
+###### public static [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) CalculateMeshPosition([BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int length)
 
 ###### public static [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) CalculateMeshRotation(float angle)
 
@@ -169,9 +169,9 @@
 
 ###### public static [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) CalculatePosition([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) offset)
 
-###### private static void SampleHeight([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, ref float minY, ref float maxY)
+###### private static void SampleHeight([BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) pos, ref float minY, ref float maxY)
 
-###### public static void SampleBuildingHeight([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, float angle, int width, int length, [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, out float minY, out float maxY, out float buildingY)
+###### public static void SampleBuildingHeight([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, float angle, int width, int length, [BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo) info, out float minY, out float maxY, out float buildingY)
 
 ###### public void CalculateBuilding(ushort buildingID)
 
@@ -181,37 +181,37 @@
 
 ###### public void AfterTerrainUpdated(ushort buildingID, float minX, float minZ, float maxX, float maxZ)
 
-###### public static void TerrainUpdated([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, ushort buildingID, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int width, int length, float minX, float minZ, float maxX, float maxZ)
+###### public static void TerrainUpdated([BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo) info, ushort buildingID, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int width, int length, float minX, float minZ, float maxX, float maxZ)
 
-###### public bool OverlapQuad(ushort buildingID, [Quad2](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad, float minY, float maxY)
+###### public bool OverlapQuad(ushort buildingID, [Quad2](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Quad2) quad, float minY, float maxY)
 
-###### public bool RayCast([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, out float t)
+###### public bool RayCast([Segment3](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, out float t)
 
-###### public void AddOwnVehicle(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data)
+###### public void AddOwnVehicle(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data)
 
-###### public void RemoveOwnVehicle(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data)
+###### public void RemoveOwnVehicle(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data)
 
-###### public void AddGuestVehicle(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data)
+###### public void AddGuestVehicle(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data)
 
-###### public void RemoveGuestVehicle(ushort vehicleID, ref [Vehicle](https://github.com/cities-skylines/Assembly-CSharp/wiki/Vehicle) data)
+###### public void RemoveGuestVehicle(ushort vehicleID, ref [Vehicle](https://github.com/klparrot/Assembly-CSharp/wiki/Vehicle) data)
 
-###### public void AddSourceCitizen(ushort instanceID, ref [CitizenInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance) data)
+###### public void AddSourceCitizen(ushort instanceID, ref [CitizenInstance](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenInstance) data)
 
-###### public void AddTargetCitizen(ushort instanceID, ref [CitizenInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance) data)
+###### public void AddTargetCitizen(ushort instanceID, ref [CitizenInstance](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenInstance) data)
 
-###### public void RemoveSourceCitizen(ushort instanceID, ref [CitizenInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance) data)
+###### public void RemoveSourceCitizen(ushort instanceID, ref [CitizenInstance](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenInstance) data)
 
-###### public void RemoveTargetCitizen(ushort instanceID, ref [CitizenInstance](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance) data)
+###### public void RemoveTargetCitizen(ushort instanceID, ref [CitizenInstance](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenInstance) data)
 
-###### public uint GetEmptyCitizenUnit([Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenUnit.Flags) flag)
+###### public uint GetEmptyCitizenUnit([Flags](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenUnit.Flags) flag)
 
-###### public uint GetNotFullCitizenUnit([Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenUnit.Flags) flag)
+###### public uint GetNotFullCitizenUnit([Flags](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenUnit.Flags) flag)
 
-###### public uint FindCitizenUnit([Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenUnit.Flags) flag, uint citizen)
+###### public uint FindCitizenUnit([Flags](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenUnit.Flags) flag, uint citizen)
 
-###### public ushort FindSegment([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) itemLayers)
+###### public ushort FindSegment([Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Layer](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Layer) itemLayers)
 
-###### public ushort FindNode([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Layer](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Layer) itemLayers)
+###### public ushort FindNode([Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Layer](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Layer) itemLayers)
 
 ###### public bool ContainsSegment(ushort segment)
 
@@ -219,13 +219,13 @@
 
 ###### public ushort FindParentNode(ushort buildingID)
 
-###### public bool CheckZoning([Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) zone)
+###### public bool CheckZoning([Zone](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Zone) zone)
 
-###### private void CheckZoning([Zone](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Zone) zone, ref uint validCells, ref [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock) block)
+###### private void CheckZoning([Zone](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Zone) zone, ref uint validCells, ref [ZoneBlock](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneBlock) block)
 
 ###### public float SampleWalkingHeight([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) worldPos, float terrainHeight)
 
-###### public bool CalculateGroupData(ushort buildingID, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
+###### public bool CalculateGroupData(ushort buildingID, int layer, ref int vertexCount, ref int triangleCount, ref int objectCount, ref [VertexArrays](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.VertexArrays) vertexArrays)
 
-###### public void PopulateGroupData(ushort buildingID, int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) groupPosition, [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max, ref float maxRenderDistance, ref float maxInstanceDistance)
+###### public void PopulateGroupData(ushort buildingID, int groupX, int groupZ, int layer, ref int vertexIndex, ref int triangleIndex, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) groupPosition, [MeshData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.MeshData) data, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) min, ref [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) max, ref float maxRenderDistance, ref float maxInstanceDistance)
 

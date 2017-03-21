@@ -1,10 +1,10 @@
-# public class [UndoTerrainOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/UndoTerrainOptionPanel)
-**Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
+# public class [UndoTerrainOptionPanel](https://github.com/klparrot/Assembly-CSharp/wiki/UndoTerrainOptionPanel)
+**Base Class**: [ToolsModifierControl](https://github.com/klparrot/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields
-###### private [TerrainTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool) m_TerrainTool
+###### private [TerrainTool](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainTool) m_TerrainTool
 
-###### private [UIButton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_ApplyButton
+###### private [UIButton](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIButton) m_ApplyButton
 
 ## Methods
 ###### private void Awake()

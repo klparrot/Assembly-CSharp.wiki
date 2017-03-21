@@ -1,4 +1,4 @@
-# public struct [DistrictProductionData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictProductionData)
+# public struct [DistrictProductionData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictProductionData)
 **Base Class**: ValueType  
 
 ## Fields
@@ -55,13 +55,13 @@
 ###### public uint m_finalEducation3Capacity
 
 ## Methods
-###### public void Add(ref [DistrictProductionData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictProductionData) data)
+###### public void Add(ref [DistrictProductionData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictProductionData) data)
 
 ###### public void Update()
 
 ###### public void Reset()
 
-###### public void Serialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Serialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public void Deserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Deserialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 

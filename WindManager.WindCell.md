@@ -1,4 +1,4 @@
-# struct [WindCell](https://github.com/cities-skylines/Assembly-CSharp/wiki/WindManager.WindCell)
+# struct [WindCell](https://github.com/klparrot/Assembly-CSharp/wiki/WindManager.WindCell)
 **Base Class**: ValueType  
 
 ## Fields

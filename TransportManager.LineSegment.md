@@ -1,4 +1,4 @@
-# struct [LineSegment](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransportManager.LineSegment)
+# struct [LineSegment](https://github.com/klparrot/Assembly-CSharp/wiki/TransportManager.LineSegment)
 **Base Class**: ValueType  
 
 ## Fields

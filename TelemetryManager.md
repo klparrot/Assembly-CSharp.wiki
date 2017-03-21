@@ -1,5 +1,5 @@
-# public class [TelemetryManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TelemetryManager)
-**Base Class**: [Singleton](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Singleton`1)\<[TelemetryManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TelemetryManager)\>  
+# public class [TelemetryManager](https://github.com/klparrot/Assembly-CSharp/wiki/TelemetryManager)
+**Base Class**: [Singleton](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Singleton`1)\<[TelemetryManager](https://github.com/klparrot/Assembly-CSharp/wiki/TelemetryManager)\>  
 
 ## Methods
 ###### private void Awake()
@@ -8,9 +8,9 @@
 
 ###### public void SessionLoaded(long mainTime, long scenesTime, long simulationTime)
 
-###### public void StartSession(string mapName, string playerMap, [UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, [SimulationMetaData](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationMetaData) ngs)
+###### public void StartSession(string mapName, string playerMap, [UpdateMode](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode, [SimulationMetaData](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationMetaData) ngs)
 
-###### public void EndSession([Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) availability)
+###### public void EndSession([Availability](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Availability) availability)
 
 ###### public void CustomContentInfo(int buildingsCount, int propsCount, int treeCount)
 
@@ -20,7 +20,7 @@
 
 ###### private void OnApplicationQuit()
 
-###### public void MilestoneUnlocked([MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo) info)
+###### public void MilestoneUnlocked([MilestoneInfo](https://github.com/klparrot/Assembly-CSharp/wiki/MilestoneInfo) info)
 
 ###### public void OnStoreClicked()
 

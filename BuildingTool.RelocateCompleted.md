@@ -1,4 +1,4 @@
-# sealed class [RelocateCompleted](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingTool.RelocateCompleted)
+# sealed class [RelocateCompleted](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingTool.RelocateCompleted)
 **Base Class**: MulticastDelegate  
 **Implements**: ICloneable  
 **Implements**: ISerializable  
@@ -7,9 +7,9 @@
 ###### public RelocateCompleted(object object, IntPtr method)
 
 ## Methods
-###### public void Invoke([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) newID)
+###### public void Invoke([InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) newID)
 
-###### public IAsyncResult BeginInvoke([InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) newID, AsyncCallback callback, object object)
+###### public IAsyncResult BeginInvoke([InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) newID, AsyncCallback callback, object object)
 
 ###### public void EndInvoke(IAsyncResult result)
 

@@ -1,4 +1,4 @@
-# public static class [MathUtils](https://github.com/cities-skylines/Assembly-CSharp/wiki/MathUtils)
+# public static class [MathUtils](https://github.com/klparrot/Assembly-CSharp/wiki/MathUtils)
 
 ## Methods
 ###### public static [Rect](http://docs.unity3d.com/ScriptReference/Rect.html) LerpRect([Rect](http://docs.unity3d.com/ScriptReference/Rect.html) src, [Rect](http://docs.unity3d.com/ScriptReference/Rect.html) dst, float lerp)

@@ -1,4 +1,4 @@
-# class [Segment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Segment)
+# class [Segment](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo.Segment)
 
 ## Fields
 ###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_mesh
@@ -9,13 +9,13 @@
 
 ###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_lodMaterial
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) m_forwardRequired
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) m_forwardRequired
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) m_forwardForbidden
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) m_forwardForbidden
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) m_backwardRequired
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) m_backwardRequired
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) m_backwardForbidden
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) m_backwardForbidden
 
 ###### public bool m_emptyTransparent
 
@@ -23,7 +23,7 @@
 
 ###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_segmentMaterial
 
-###### public [MeshData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData
+###### public [MeshData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderGroup.MeshData) m_lodMeshData
 
 ###### public [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_combinedMesh
 
@@ -62,5 +62,5 @@
 ###### public int m_layer
 
 ## Methods
-###### public bool CheckFlags([Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment.Flags) flags, out bool turnAround)
+###### public bool CheckFlags([Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment.Flags) flags, out bool turnAround)
 

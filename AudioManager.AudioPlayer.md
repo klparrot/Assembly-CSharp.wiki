@@ -1,13 +1,13 @@
-# class [AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer)
+# class [AudioPlayer](https://github.com/klparrot/Assembly-CSharp/wiki/AudioManager.AudioPlayer)
 
 ## Fields
 ###### public [AudioSource](http://docs.unity3d.com/ScriptReference/AudioSource.html) m_source
 
 ###### public [Transform](http://docs.unity3d.com/ScriptReference/Transform.html) m_transform
 
-###### public [AudioInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) m_info
+###### public [AudioInfo](https://github.com/klparrot/Assembly-CSharp/wiki/AudioInfo) m_info
 
-###### public [AudioPlayer](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioManager.AudioPlayer) m_nextPlayer
+###### public [AudioPlayer](https://github.com/klparrot/Assembly-CSharp/wiki/AudioManager.AudioPlayer) m_nextPlayer
 
 ###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_velocity
 

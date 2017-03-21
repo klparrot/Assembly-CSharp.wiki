@@ -1,17 +1,17 @@
-# public class [ZoneManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneManager)
-**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[ZoneManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneManager), [ZoneProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneProperties)\>  
-**Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
-**Implements**: [ITerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ITerrainManager)  
+# public class [ZoneManager](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneManager)
+**Base Class**: [SimulationManagerBase](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[ZoneManager](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneManager), [ZoneProperties](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneProperties)\>  
+**Implements**: [ISimulationManager](https://github.com/klparrot/Assembly-CSharp/wiki/ISimulationManager)  
+**Implements**: [ITerrainManager](https://github.com/klparrot/Assembly-CSharp/wiki/ITerrainManager)  
 
 ## Fields
 ###### public int m_blockCount
 
 ###### public bool m_fullDemand
 
-###### public [Array16](https://github.com/cities-skylines/Assembly-CSharp/wiki/Array16`1)\<[ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock)\> m_blocks
+###### public [Array16](https://github.com/klparrot/Assembly-CSharp/wiki/Array16`1)\<[ZoneBlock](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneBlock)\> m_blocks
 All actual zone blocks.
 
-###### public [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock)\> m_cachedBlocks
+###### public [FastList](https://github.com/klparrot/Assembly-CSharp/wiki/FastList`1)\<[ZoneBlock](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneBlock)\> m_cachedBlocks
 
 ###### public ulong[] m_updatedBlocks
 Bitmask of updated zone blocks. The size of this array is ```MAX_BLOCK_COUNT / 64```.
@@ -44,20 +44,20 @@ Global industrial/office demand.
 
 ###### public uint m_lastBuildIndex
 
-###### public [ZoneTypeGuide[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTypeGuide) m_zoneNotUsed
+###### public [ZoneTypeGuide[]](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneTypeGuide) m_zoneNotUsed
 
-###### public [ZoneTypeGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTypeGuide) m_zoneDemandResidential
+###### public [ZoneTypeGuide](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneTypeGuide) m_zoneDemandResidential
 
-###### public [ZoneTypeGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTypeGuide) m_zoneDemandCommercial
+###### public [ZoneTypeGuide](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneTypeGuide) m_zoneDemandCommercial
 
-###### public [ZoneTypeGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneTypeGuide) m_zoneDemandWorkplace
+###### public [ZoneTypeGuide](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneTypeGuide) m_zoneDemandWorkplace
 
-###### public [GenericGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericGuide) m_optionsNotUsed
+###### public [GenericGuide](https://github.com/klparrot/Assembly-CSharp/wiki/GenericGuide) m_optionsNotUsed
 
-###### public [GenericGuide](https://github.com/cities-skylines/Assembly-CSharp/wiki/GenericGuide) m_zonesNotUsed
+###### public [GenericGuide](https://github.com/klparrot/Assembly-CSharp/wiki/GenericGuide) m_zonesNotUsed
 
-###### public [DemandWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/DemandWrapper) m_DemandWrapper
-Wrapper for demand calculation in a zone, allows mods to implement [IDemandExtension](https://github.com/cities-skylines/ICities/wiki/ICities.IDemandExtension) to manage custom demands.
+###### public [DemandWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/DemandWrapper) m_DemandWrapper
+Wrapper for demand calculation in a zone, allows mods to implement [IDemandExtension](https://github.com/klparrot/ICities/wiki/ICities.IDemandExtension) to manage custom demands.
 
 ###### public const int MAX_BLOCK_COUNT = 32768
 The maximum amount of zones that can be created at any single time.
@@ -97,25 +97,25 @@ while(cellId != 0)
 ###### private void OnDestroy()
 
 ###### private void CreateRelay()
-Creates an instance of [DemandWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/DemandWrapper) if none exists.
+Creates an instance of [DemandWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/DemandWrapper) if none exists.
 
 ###### private void ReleaseRelay()
-Destroys the instance of [DemandWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/DemandWrapper) if any exists.
+Destroys the instance of [DemandWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/DemandWrapper) if any exists.
 
-###### public void InitializeProperties([ZoneProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneProperties) properties)
+###### public void InitializeProperties([ZoneProperties](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneProperties) properties)
 
-###### public void DestroyProperties([ZoneProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneProperties) properties)
+###### public void DestroyProperties([ZoneProperties](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneProperties) properties)
 
 ###### public bool CheckLimits()
 Returns ```true``` if the amount of zone blocks is under the maximum amount for the respective game type (either ```MAX_BLOCK_COUNT```, ```MAX_MAP_BLOCKS``` or ```MAX_ASSET_BLOCKS```).
 
-###### public bool CreateBlock(out ushort block, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int rows, uint buildIndex)
+###### public bool CreateBlock(out ushort block, ref [Randomizer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, int rows, uint buildIndex)
 
-###### private void InitializeBlock(ushort block, ref [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock) data)
+###### private void InitializeBlock(ushort block, ref [ZoneBlock](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneBlock) data)
 
 ###### public void ReleaseBlock(ushort block)
 
-###### private void ReleaseBlockImplementation(ushort block, ref [ZoneBlock](https://github.com/cities-skylines/Assembly-CSharp/wiki/ZoneBlock) data)
+###### private void ReleaseBlockImplementation(ushort block, ref [ZoneBlock](https://github.com/klparrot/Assembly-CSharp/wiki/ZoneBlock) data)
 
 ###### public void UpdateBlock(ushort block)
 
@@ -127,28 +127,28 @@ Returns ```true``` if the amount of zone blocks is under the maximum amount for 
 
 ###### public int GetIncomingResidentDemand()
 
-###### private int CalculateIncomingResidentDemand(ref [District](https://github.com/cities-skylines/Assembly-CSharp/wiki/District) districtData)
+###### private int CalculateIncomingResidentDemand(ref [District](https://github.com/klparrot/Assembly-CSharp/wiki/District) districtData)
 
-###### private int CalculateResidentialDemand(ref [District](https://github.com/cities-skylines/Assembly-CSharp/wiki/District) districtData)
+###### private int CalculateResidentialDemand(ref [District](https://github.com/klparrot/Assembly-CSharp/wiki/District) districtData)
 
-###### private int CalculateCommercialDemand(ref [District](https://github.com/cities-skylines/Assembly-CSharp/wiki/District) districtData)
+###### private int CalculateCommercialDemand(ref [District](https://github.com/klparrot/Assembly-CSharp/wiki/District) districtData)
 
-###### private int CalculateWorkplaceDemand(ref [District](https://github.com/cities-skylines/Assembly-CSharp/wiki/District) districtData)
+###### private int CalculateWorkplaceDemand(ref [District](https://github.com/klparrot/Assembly-CSharp/wiki/District) districtData)
 
 ###### private void UpdateDemand(ref int demand, int target)
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### public void TerrainUpdated([TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) heightArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) surfaceArea, [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) zoneArea)
+###### public void TerrainUpdated([TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) heightArea, [TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) surfaceArea, [TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) zoneArea)
 
-###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/klparrot/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
-###### public void UpdateData([UpdateMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
+###### public void UpdateData([UpdateMode](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManager.UpdateMode) mode)
 
 ###### string ISimulationManager.GetName()
 Returns the name of the ```GameObject``` associated with this instance.
 
-###### [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
+###### [ThreadProfiler](https://github.com/klparrot/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
 
 ###### void ISimulationManager.SimulationStep(int subStep)
 

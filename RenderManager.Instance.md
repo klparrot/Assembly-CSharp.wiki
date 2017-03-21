@@ -1,4 +1,4 @@
-# struct [Instance](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.Instance)
+# struct [Instance](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.Instance)
 **Base Class**: ValueType  
 
 ## Fields
@@ -6,7 +6,7 @@
 
 ###### public [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) m_rotation
 
-###### public [RenderInstanceData](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderInstanceData) m_extraData
+###### public [RenderInstanceData](https://github.com/klparrot/Assembly-CSharp/wiki/RenderInstanceData) m_extraData
 
 ###### public [Texture](http://docs.unity3d.com/ScriptReference/Texture.html) m_dataTexture0
 

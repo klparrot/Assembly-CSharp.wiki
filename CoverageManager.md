@@ -1,6 +1,6 @@
-# public class [CoverageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/CoverageManager)
-**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[CoverageManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/CoverageManager), [CoverageProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/CoverageProperties)\>  
-**Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
+# public class [CoverageManager](https://github.com/klparrot/Assembly-CSharp/wiki/CoverageManager)
+**Base Class**: [SimulationManagerBase](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[CoverageManager](https://github.com/klparrot/Assembly-CSharp/wiki/CoverageManager), [CoverageProperties](https://github.com/klparrot/Assembly-CSharp/wiki/CoverageProperties)\>  
+**Implements**: [ISimulationManager](https://github.com/klparrot/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
 ###### private ushort[] m_nodes
@@ -19,17 +19,17 @@
 
 ###### private bool m_pending
 
-###### private [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) m_service
+###### private [Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) m_service
 
-###### private [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) m_subService
+###### private [SubService](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.SubService) m_subService
 
-###### private [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) m_level
+###### private [Level](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Level) m_level
 
 ###### private float m_fadeLength
 
 ###### private bool m_invertDirection
 
-###### private [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) m_buildingInfo
+###### private [BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo) m_buildingInfo
 
 ###### private [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_buildingPosition
 
@@ -44,9 +44,9 @@
 
 ###### public bool WaitingForIt()
 
-###### public void SetMode([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level, float fadeLength, bool invertDirection)
+###### public void SetMode([Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Level](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Level) level, float fadeLength, bool invertDirection)
 
-###### public void SetBuilding([BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, ushort ignoreBuilding)
+###### public void SetBuilding([BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo) info, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float angle, ushort ignoreBuilding)
 
 ###### public byte FindFireCoverage([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
@@ -56,11 +56,11 @@
 
 ###### private void AddNode(ushort nodeID, float distance)
 
-###### public void CoverageUpdated([Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Level](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Level) level)
+###### public void CoverageUpdated([Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) service, [SubService](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.SubService) subService, [Level](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Level) level)
 
 ###### string ISimulationManager.GetName()
 
-###### [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
+###### [ThreadProfiler](https://github.com/klparrot/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
 
 ###### void ISimulationManager.SimulationStep(int subStep)
 

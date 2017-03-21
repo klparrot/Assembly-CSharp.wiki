@@ -1,10 +1,10 @@
-# public class [RoadBridgeAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/RoadBridgeAI)
-**Base Class**: [RoadBaseAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/RoadBaseAI)  
+# public class [RoadBridgeAI](https://github.com/klparrot/Assembly-CSharp/wiki/RoadBridgeAI)
+**Base Class**: [RoadBaseAI](https://github.com/klparrot/Assembly-CSharp/wiki/RoadBaseAI)  
 
 ## Fields
-###### public [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) m_bridgePillarInfo
+###### public [BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo) m_bridgePillarInfo
 
-###### public [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) m_middlePillarInfo
+###### public [BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo) m_middlePillarInfo
 
 ###### public int m_elevationCost
 
@@ -17,13 +17,13 @@
 ###### public bool m_canModify
 
 ## Methods
-###### public bool ColorizeProps([InfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.InfoMode) infoMode)
+###### public bool ColorizeProps([InfoMode](https://github.com/klparrot/Assembly-CSharp/wiki/InfoManager.InfoMode) infoMode)
 
 ###### public int GetConstructionCost([Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) startPos, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) endPos, float startHeight, float endHeight)
 
-###### public void GetNodeBuilding(ushort nodeID, ref [NetNode](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode) data, out [BuildingInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfo) building, out float heightOffset)
+###### public void GetNodeBuilding(ushort nodeID, ref [NetNode](https://github.com/klparrot/Assembly-CSharp/wiki/NetNode) data, out [BuildingInfo](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfo) building, out float heightOffset)
 
-###### public float GetNodeInfoPriority(ushort segmentID, ref [NetSegment](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetSegment) data)
+###### public float GetNodeInfoPriority(ushort segmentID, ref [NetSegment](https://github.com/klparrot/Assembly-CSharp/wiki/NetSegment) data)
 
 ###### public bool RequireDoubleSegments()
 

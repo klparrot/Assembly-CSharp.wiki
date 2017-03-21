@@ -1,5 +1,5 @@
-# public class [OutsideConnectionAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/OutsideConnectionAI)
-**Base Class**: [BuildingAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI)  
+# public class [OutsideConnectionAI](https://github.com/klparrot/Assembly-CSharp/wiki/OutsideConnectionAI)
+**Base Class**: [BuildingAI](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingAI)  
 
 ## Fields
 ###### public int m_cargoCapacity
@@ -18,58 +18,58 @@
 
 ###### public bool m_useFarNames
 
-###### public [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) m_dummyTrafficReason
+###### public [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) m_dummyTrafficReason
 
 ###### public int m_dummyTrafficFactor
 
 ## Methods
-###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetColor(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [InfoMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/InfoManager.InfoMode) infoMode)
+###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) GetColor(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [InfoMode](https://github.com/klparrot/Assembly-CSharp/wiki/InfoManager.InfoMode) infoMode)
 
-###### public void CreateBuilding(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void CreateBuilding(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public void BuildingLoaded(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, uint version)
+###### public void BuildingLoaded(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, uint version)
 
-###### public void ReleaseBuilding(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void ReleaseBuilding(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public static void RemoveConnectionOffers(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) dummyTrafficReason)
+###### public static void RemoveConnectionOffers(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) dummyTrafficReason)
 
-###### public void PathfindSuccess(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [PathFindType](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI.PathFindType) type)
+###### public void PathfindSuccess(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [PathFindType](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingAI.PathFindType) type)
 
-###### public void PathfindFailure(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [PathFindType](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI.PathFindType) type)
+###### public void PathfindFailure(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [PathFindType](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingAI.PathFindType) type)
 
-###### public static void PathfindSuccessImpl(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [PathFindType](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI.PathFindType) type)
+###### public static void PathfindSuccessImpl(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [PathFindType](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingAI.PathFindType) type)
 
-###### public static void PathfindFailureImpl(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [PathFindType](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI.PathFindType) type)
+###### public static void PathfindFailureImpl(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [PathFindType](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingAI.PathFindType) type)
 
-###### private static int TickPathfindStatus(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [PathFindType](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingAI.PathFindType) type)
+###### private static int TickPathfindStatus(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [PathFindType](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingAI.PathFindType) type)
 
 ###### private static int TickPathfindStatus(ref byte success, ref byte failure)
 
-###### public void StartTransfer(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
+###### public void StartTransfer(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
 
-###### public static bool StartConnectionTransfer(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer, int touristFactor0, int touristFactor1, int touristFactor2)
+###### public static bool StartConnectionTransfer(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer, int touristFactor0, int touristFactor1, int touristFactor2)
 
-###### private static void GetRandomLanePos(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [LaneType](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.LaneType) laneType, [Direction](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo.Direction) direction, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) target)
+###### private static void GetRandomLanePos(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, ref [Randomizer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [LaneType](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo.LaneType) laneType, [Direction](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo.Direction) direction, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) target)
 
-###### public void CalculateSpawnPosition(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [CitizenInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInfo) info, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) target)
+###### public void CalculateSpawnPosition(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, ref [Randomizer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [CitizenInfo](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenInfo) info, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) target)
 
-###### public void CalculateSpawnPosition(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [VehicleInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo) info, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) target)
+###### public void CalculateSpawnPosition(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, ref [Randomizer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [VehicleInfo](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleInfo) info, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) target)
 
-###### public void CalculateUnspawnPosition(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [CitizenInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInfo) info, ushort ignoreInstance, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) target, out [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) direction, out [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInstance.Flags) specialFlags)
+###### public void CalculateUnspawnPosition(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, ref [Randomizer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [CitizenInfo](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenInfo) info, ushort ignoreInstance, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) target, out [Vector2](http://docs.unity3d.com/ScriptReference/Vector2.html) direction, out [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenInstance.Flags) specialFlags)
 
-###### public void CalculateUnspawnPosition(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, ref [Randomizer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [VehicleInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/VehicleInfo) info, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) target)
+###### public void CalculateUnspawnPosition(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, ref [Randomizer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Randomizer) randomizer, [VehicleInfo](https://github.com/klparrot/Assembly-CSharp/wiki/VehicleInfo) info, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) target)
 
-###### public void ModifyMaterialBuffer(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, ref int amountDelta)
+###### public void ModifyMaterialBuffer(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, ref int amountDelta)
 
-###### public void SimulationStep(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data)
+###### public void SimulationStep(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data)
 
-###### public static void AddConnectionOffers(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, int productionRate, int cargoCapacity, int residentCapacity, int touristFactor0, int touristFactor1, int touristFactor2, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) dummyTrafficReason, int dummyTrafficFactor)
+###### public static void AddConnectionOffers(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, int productionRate, int cargoCapacity, int residentCapacity, int touristFactor0, int touristFactor1, int touristFactor2, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) dummyTrafficReason, int dummyTrafficFactor)
 
 ###### private static int DummyTrafficProbability()
 
-###### protected static void ImportResource(ushort buildingID, ref [Building](https://github.com/cities-skylines/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) resource, int amount)
+###### protected static void ImportResource(ushort buildingID, ref [Building](https://github.com/klparrot/Assembly-CSharp/wiki/Building) data, [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) resource, int amount)
 
 ###### public static int GetProductionRate(int productionRate, int budget)
 
-###### public string GenerateName(ushort buildingID, [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) caller)
+###### public string GenerateName(ushort buildingID, [InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) caller)
 

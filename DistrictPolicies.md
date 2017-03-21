@@ -1,4 +1,4 @@
-# public static class [DistrictPolicies](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictPolicies)
+# public static class [DistrictPolicies](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictPolicies)
 
 ## Fields
 ###### public const int INDUSTRY_POLICY_COUNT = 4

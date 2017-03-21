@@ -1,15 +1,15 @@
-# class [TagInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagInfo)
+# class [TagInfo](https://github.com/klparrot/Assembly-CSharp/wiki/CreditsScroller.TagInfo)
 
 ## Fields
 ###### public string tagName
 
-###### public [TagType](https://github.com/cities-skylines/Assembly-CSharp/wiki/CreditsScroller.TagType) m_TagType
+###### public [TagType](https://github.com/klparrot/Assembly-CSharp/wiki/CreditsScroller.TagType) m_TagType
 
-###### public [UIFont](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIFont) m_Font
+###### public [UIFont](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIFont) m_Font
 
 ###### public int m_FontSize
 
-###### public [UIHorizontalAlignment](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIHorizontalAlignment) m_TextAlign
+###### public [UIHorizontalAlignment](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIHorizontalAlignment) m_TextAlign
 
 ###### public [Color32](http://docs.unity3d.com/ScriptReference/Color32.html) m_TextColor
 
@@ -27,5 +27,5 @@
 
 ###### public int m_Height
 
-###### public [UITextureAtlas](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UITextureAtlas) m_Atlas
+###### public [UITextureAtlas](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UITextureAtlas) m_Atlas
 

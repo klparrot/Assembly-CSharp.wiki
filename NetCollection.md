@@ -1,8 +1,8 @@
-# public class [NetCollection](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetCollection)
+# public class [NetCollection](https://github.com/klparrot/Assembly-CSharp/wiki/NetCollection)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
-###### public [NetInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) m_prefabs
+###### public [NetInfo[]](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo) m_prefabs
 
 ###### public string[] m_replacedNames
 
@@ -11,5 +11,5 @@
 
 ###### private void OnDestroy()
 
-###### private static IEnumerator InitializePrefabs(string name, [NetInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetInfo) prefabs, string[] replaces)
+###### private static IEnumerator InitializePrefabs(string name, [NetInfo[]](https://github.com/klparrot/Assembly-CSharp/wiki/NetInfo) prefabs, string[] replaces)
 

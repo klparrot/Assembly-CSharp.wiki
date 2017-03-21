@@ -1,5 +1,5 @@
-# public class [TutorialPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialPanel)
-**Base Class**: [UICustomControl](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
+# public class [TutorialPanel](https://github.com/klparrot/Assembly-CSharp/wiki/TutorialPanel)
+**Base Class**: [UICustomControl](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UICustomControl)  
 
 ## Fields
 ###### public [AudioClip](http://docs.unity3d.com/ScriptReference/AudioClip.html) m_NotificationSound
@@ -8,7 +8,7 @@
 
 ###### public float m_BottomMargin
 
-###### private [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag) m_Tag
+###### private [IUITag](https://github.com/klparrot/Assembly-CSharp/wiki/IUITag) m_Tag
 
 ###### private float m_LastShown
 
@@ -22,39 +22,39 @@
 
 ###### private bool m_IsBlinking
 
-###### private [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_HighLight
+###### private [UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) m_HighLight
 
-###### private [UISlicedSprite](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UISlicedSprite) m_BackgroundSprite
+###### private [UISlicedSprite](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UISlicedSprite) m_BackgroundSprite
 
-###### private [UILabel](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Text
+###### private [UILabel](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UILabel) m_Text
 
-###### private static [TutorialPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialPanel) sInstance
+###### private static [TutorialPanel](https://github.com/klparrot/Assembly-CSharp/wiki/TutorialPanel) sInstance
 
 ## Properties
-###### public static [TutorialPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/TutorialPanel) instance { get; }
+###### public static [TutorialPanel](https://github.com/klparrot/Assembly-CSharp/wiki/TutorialPanel) instance { get; }
 
 ###### public bool isVisible { get; }
 
 ## Methods
 ###### private void Awake()
 
-###### public static [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) Show([IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag) tag, string info)
+###### public static [UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) Show([IUITag](https://github.com/klparrot/Assembly-CSharp/wiki/IUITag) tag, string info)
 
 ###### private void OnDestroy()
 
 ###### private void AdjustPosition(bool locationLess, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position)
 
-###### public static [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) Show([IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag) tag, string info, float timeout)
+###### public static [UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) Show([IUITag](https://github.com/klparrot/Assembly-CSharp/wiki/IUITag) tag, string info, float timeout)
 
 ###### private void AdjustHeight()
 
-###### public static [UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) Hide()
+###### public static [UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) Hide()
 
-###### public void OnMouseHover([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
+###### public void OnMouseHover([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIMouseEventParameter](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIMouseEventParameter) p)
 
 ###### private void BlinkHighLight()
 
-###### private void ShowHighLight([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) target)
+###### private void ShowHighLight([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) target)
 
 ###### private void HideHighLight()
 

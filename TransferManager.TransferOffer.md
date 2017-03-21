@@ -1,10 +1,10 @@
-# struct [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer)
+# struct [TransferOffer](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer)
 **Base Class**: ValueType  
 
 ## Fields
 ###### public uint m_flags
 
-###### public [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) m_object
+###### public [InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) m_object
 
 ###### public const uint FLAG_ACTIVE = 1
 

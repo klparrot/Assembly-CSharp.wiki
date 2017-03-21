@@ -1,5 +1,5 @@
-# public class [NetNodeTutorialTag](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNodeTutorialTag)
-**Implements**: [IUITag](https://github.com/cities-skylines/Assembly-CSharp/wiki/IUITag)  
+# public class [NetNodeTutorialTag](https://github.com/klparrot/Assembly-CSharp/wiki/NetNodeTutorialTag)
+**Implements**: [IUITag](https://github.com/klparrot/Assembly-CSharp/wiki/IUITag)  
 
 ## Fields
 ###### private ushort m_ID

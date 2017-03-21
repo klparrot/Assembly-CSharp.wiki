@@ -1,10 +1,10 @@
-# public class [ToolController](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolController)
+# public class [ToolController](https://github.com/klparrot/Assembly-CSharp/wiki/ToolController)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
-###### public [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_mode
+###### public [Availability](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Availability) m_mode
 
-###### public [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) m_editPrefabInfo
+###### public [PrefabInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabInfo) m_editPrefabInfo
 
 ###### public [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_brushMaterial
 
@@ -24,17 +24,17 @@
 
 ###### public bool m_enableDevUI
 
-###### public [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo) m_prevPrefabInfo
+###### public [PrefabInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabInfo) m_prevPrefabInfo
 
 ###### public [Vector3[]](http://docs.unity3d.com/ScriptReference/Vector3.html) m_prefabVertices
 
 ###### public int[] m_prefabTriangles
 
-###### public [DeveloperUI](https://github.com/cities-skylines/Assembly-CSharp/wiki/DeveloperUI) m_developerUI
+###### public [DeveloperUI](https://github.com/klparrot/Assembly-CSharp/wiki/DeveloperUI) m_developerUI
 
-###### private [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase) m_currentTool
+###### private [ToolBase](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase) m_currentTool
 
-###### private [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase) m_nextTool
+###### private [ToolBase](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase) m_nextTool
 
 ###### private [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_brush
 
@@ -44,7 +44,7 @@
 
 ###### private float[] m_brushData
 
-###### private [ToolBase[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase) m_tools
+###### private [ToolBase[]](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase) m_tools
 
 ###### private [Material](http://docs.unity3d.com/ScriptReference/Material.html) m_brushMaterial2
 
@@ -66,24 +66,24 @@
 
 ###### private int m_collidingDepth
 
-###### private [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_toolCursor
+###### private [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_toolCursor
 
-###### private [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_wasToolCursor
+###### private [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_wasToolCursor
 
-###### private [EditPrefabChanged](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolController.EditPrefabChanged) eventEditPrefabChanged
+###### private [EditPrefabChanged](https://github.com/klparrot/Assembly-CSharp/wiki/ToolController.EditPrefabChanged) eventEditPrefabChanged
 
 ## Properties
-###### public [ToolBase[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase) Tools { get; }
+###### public [ToolBase[]](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase) Tools { get; }
 
-###### public [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase) CurrentTool { get; set; }
+###### public [ToolBase](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase) CurrentTool { get; set; }
 
-###### public [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase) NextTool { get; }
+###### public [ToolBase](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase) NextTool { get; }
 
 ###### public bool IsInsideUI { get; }
 
 ###### public bool HasInputFocus { get; }
 
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) ToolCursor { get; set; }
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) ToolCursor { get; set; }
 
 ###### public float[] BrushData { get; }
 
@@ -98,13 +98,13 @@
 
 ###### public void SetBrush([Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) brush, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) brushPosition, float brushSize)
 
-###### public void RenderBrush([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderBrush([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### private void SetTool([ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase) tool)
+###### private void SetTool([ToolBase](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase) tool)
 
-###### public void RenderCollidingNotifications([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort ignoreSegment, ushort ignoreBuilding)
+###### public void RenderCollidingNotifications([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, ushort ignoreSegment, ushort ignoreBuilding)
 
-###### public void RenderColliding([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Color](http://docs.unity3d.com/ScriptReference/Color.html) importantSegmentColor, [Color](http://docs.unity3d.com/ScriptReference/Color.html) nonImportantSegmentColor, [Color](http://docs.unity3d.com/ScriptReference/Color.html) importantBuildingColor, [Color](http://docs.unity3d.com/ScriptReference/Color.html) nonImportantBuildingColor, ushort ignoreSegment, ushort ignoreBuilding)
+###### public void RenderColliding([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Color](http://docs.unity3d.com/ScriptReference/Color.html) importantSegmentColor, [Color](http://docs.unity3d.com/ScriptReference/Color.html) nonImportantSegmentColor, [Color](http://docs.unity3d.com/ScriptReference/Color.html) importantBuildingColor, [Color](http://docs.unity3d.com/ScriptReference/Color.html) nonImportantBuildingColor, ushort ignoreSegment, ushort ignoreBuilding)
 
 ###### public void ReadPrefabMesh()
 
@@ -122,5 +122,5 @@
 
 ###### public void ClearColliding()
 
-###### public bool RaycastEditObject([Segment3](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hitPos)
+###### public bool RaycastEditObject([Segment3](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Math.Segment3) ray, out [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) hitPos)
 

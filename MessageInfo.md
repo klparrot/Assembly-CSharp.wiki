@@ -1,4 +1,4 @@
-# public class [MessageInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MessageInfo)
+# public class [MessageInfo](https://github.com/klparrot/Assembly-CSharp/wiki/MessageInfo)
 
 ## Fields
 ###### public string m_firstID1

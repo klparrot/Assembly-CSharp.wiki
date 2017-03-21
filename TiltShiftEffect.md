@@ -1,10 +1,10 @@
-# public class [TiltShiftEffect](https://github.com/cities-skylines/Assembly-CSharp/wiki/TiltShiftEffect)
-**Base Class**: [PostProcessEffect](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.PostProcessEffect)  
+# public class [TiltShiftEffect](https://github.com/klparrot/Assembly-CSharp/wiki/TiltShiftEffect)
+**Base Class**: [PostProcessEffect](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.PostProcessEffect)  
 
 ## Fields
-###### public [TiltShiftMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/TiltShiftEffect.TiltShiftMode) m_Mode
+###### public [TiltShiftMode](https://github.com/klparrot/Assembly-CSharp/wiki/TiltShiftEffect.TiltShiftMode) m_Mode
 
-###### public [TiltShiftQuality](https://github.com/cities-skylines/Assembly-CSharp/wiki/TiltShiftEffect.TiltShiftQuality) m_Quality
+###### public [TiltShiftQuality](https://github.com/klparrot/Assembly-CSharp/wiki/TiltShiftEffect.TiltShiftQuality) m_Quality
 
 ###### public float m_BlurArea
 

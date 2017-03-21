@@ -1,5 +1,5 @@
-# public class [UIPopulationDeltaWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIPopulationDeltaWrapper)
-**Base Class**: [UIWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/UIWrapper`1)\<int\>  
+# public class [UIPopulationDeltaWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/UIPopulationDeltaWrapper)
+**Base Class**: [UIWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/UIWrapper`1)\<int\>  
 
 ## Fields
 ###### private const string kPosPrefix = <color #006400>+

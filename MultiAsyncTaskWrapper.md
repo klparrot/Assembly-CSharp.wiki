@@ -1,8 +1,8 @@
-# public class [MultiAsyncTaskWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/MultiAsyncTaskWrapper)
-**Base Class**: [AsyncTaskBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/AsyncTaskBase)  
+# public class [MultiAsyncTaskWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/MultiAsyncTaskWrapper)
+**Base Class**: [AsyncTaskBase](https://github.com/klparrot/Assembly-CSharp/wiki/AsyncTaskBase)  
 
 ## Fields
-###### private List\<[Task[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task)\> m_Tasks
+###### private List\<[Task[]](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Threading.Task)\> m_Tasks
 
 ###### private List\<string\> m_TaskNames
 
@@ -14,10 +14,10 @@
 ###### public bool isExecuting { get; }
 
 ## Constructors
-###### public MultiAsyncTaskWrapper(List\<string\> taskNames, List\<[Task[]](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task)\> tasks)
+###### public MultiAsyncTaskWrapper(List\<string\> taskNames, List\<[Task[]](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Threading.Task)\> tasks)
 
 ## Methods
-###### public void SetTask(int index1, int index2, [Task](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Threading.Task) task)
+###### public void SetTask(int index1, int index2, [Task](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Threading.Task) task)
 
 ###### public void Execute()
 

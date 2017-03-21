@@ -1,5 +1,5 @@
-# public class [StatisticsPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticsPanel)
-**Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
+# public class [StatisticsPanel](https://github.com/klparrot/Assembly-CSharp/wiki/StatisticsPanel)
+**Base Class**: [MenuPanel](https://github.com/klparrot/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields
 ###### public float CheckboxSpacing
@@ -8,16 +8,16 @@
 
 ###### private string[] StatisticsNames
 
-###### private [UIGraph](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIGraph) m_Graph
+###### private [UIGraph](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIGraph) m_Graph
 
 ## Methods
 ###### protected void Awake()
 
-###### private void OnVisibilityChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
+###### private void OnVisibilityChanged([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
 
-###### public void OnKeyDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
+###### public void OnKeyDown([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
 
-###### private void OnCheckboxChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool check)
+###### private void OnCheckboxChanged([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool check)
 
 ###### private static void ScaleBuffers(double[] buffer1, double[] buffer2, ref int count1, ref int count2)
 

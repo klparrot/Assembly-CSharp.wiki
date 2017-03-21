@@ -1,4 +1,4 @@
-# public static class [TerrainMesh](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainMesh)
+# public static class [TerrainMesh](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainMesh)
 
 ## Fields
 ###### private static [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) m_mesh4
@@ -18,7 +18,7 @@
 
 ###### public static void DestroyMeshes()
 
-###### public static void GetLodMesh([Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainMesh.Flags) lod, out [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) mesh, out [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation)
+###### public static void GetLodMesh([Flags](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainMesh.Flags) lod, out [Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) mesh, out [Quaternion](http://docs.unity3d.com/ScriptReference/Quaternion.html) rotation)
 
 ###### private static void DegenerateHalfOfTriangles([Mesh](http://docs.unity3d.com/ScriptReference/Mesh.html) mesh)
 

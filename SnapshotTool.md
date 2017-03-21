@@ -1,10 +1,10 @@
-# public class [SnapshotTool](https://github.com/cities-skylines/Assembly-CSharp/wiki/SnapshotTool)
-**Base Class**: [ToolBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolBase)  
+# public class [SnapshotTool](https://github.com/klparrot/Assembly-CSharp/wiki/SnapshotTool)
+**Base Class**: [ToolBase](https://github.com/klparrot/Assembly-CSharp/wiki/ToolBase)  
 
 ## Fields
 ###### private string m_Path
 
-###### public [CursorInfo](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_cursor
+###### public [CursorInfo](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.CursorInfo) m_cursor
 
 ###### private bool[] m_UICache
 

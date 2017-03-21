@@ -1,4 +1,4 @@
-# struct [UndoStroke](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainTool.UndoStroke)
+# struct [UndoStroke](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainTool.UndoStroke)
 **Base Class**: ValueType  
 
 ## Fields

@@ -1,4 +1,4 @@
-# public struct [DistrictEducationData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictEducationData)
+# public struct [DistrictEducationData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictEducationData)
 **Base Class**: ValueType  
 
 ## Fields
@@ -19,13 +19,13 @@
 ###### public uint m_finalHomeless
 
 ## Methods
-###### public void Add(ref [DistrictEducationData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictEducationData) data)
+###### public void Add(ref [DistrictEducationData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictEducationData) data)
 
 ###### public void Update()
 
 ###### public void Reset()
 
-###### public void Serialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Serialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public void Deserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Deserialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 

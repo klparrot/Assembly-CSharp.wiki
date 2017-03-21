@@ -1,12 +1,12 @@
-# struct [SimulationEvent](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectManager.SimulationEvent)
+# struct [SimulationEvent](https://github.com/klparrot/Assembly-CSharp/wiki/EffectManager.SimulationEvent)
 **Base Class**: ValueType  
 
 ## Fields
-###### public [EffectInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo) m_effectInfo
+###### public [EffectInfo](https://github.com/klparrot/Assembly-CSharp/wiki/EffectInfo) m_effectInfo
 
-###### public [InstanceID](https://github.com/cities-skylines/Assembly-CSharp/wiki/InstanceID) m_instance
+###### public [InstanceID](https://github.com/klparrot/Assembly-CSharp/wiki/InstanceID) m_instance
 
-###### public [SpawnArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/EffectInfo.SpawnArea) m_spawnArea
+###### public [SpawnArea](https://github.com/klparrot/Assembly-CSharp/wiki/EffectInfo.SpawnArea) m_spawnArea
 
 ###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_velocity
 
@@ -14,5 +14,5 @@
 
 ###### public float m_magnitude
 
-###### public [AudioGroup](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioGroup) m_audioGroup
+###### public [AudioGroup](https://github.com/klparrot/Assembly-CSharp/wiki/AudioGroup) m_audioGroup
 

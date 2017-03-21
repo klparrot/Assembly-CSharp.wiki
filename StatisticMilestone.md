@@ -1,12 +1,12 @@
-# public class [StatisticMilestone](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticMilestone)
-**Base Class**: [MilestoneInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo)  
+# public class [StatisticMilestone](https://github.com/klparrot/Assembly-CSharp/wiki/StatisticMilestone)
+**Base Class**: [MilestoneInfo](https://github.com/klparrot/Assembly-CSharp/wiki/MilestoneInfo)  
 
 ## Fields
-###### public [StatisticType](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticType) m_value
+###### public [StatisticType](https://github.com/klparrot/Assembly-CSharp/wiki/StatisticType) m_value
 
-###### public [StatisticType](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticType) m_divider
+###### public [StatisticType](https://github.com/klparrot/Assembly-CSharp/wiki/StatisticType) m_divider
 
-###### public [StatisticType](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticType) m_subtract
+###### public [StatisticType](https://github.com/klparrot/Assembly-CSharp/wiki/StatisticType) m_subtract
 
 ###### public int m_arrayIndex
 
@@ -32,17 +32,17 @@
 ###### static StatisticMilestone()
 
 ## Methods
-###### public void GetLocalizedProgressImpl(int targetCount, ref [ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) totalProgress, [FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo)\> subProgress)
+###### public void GetLocalizedProgressImpl(int targetCount, ref [ProgressInfo](https://github.com/klparrot/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) totalProgress, [FastList](https://github.com/klparrot/Assembly-CSharp/wiki/FastList`1)\<[ProgressInfo](https://github.com/klparrot/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo)\> subProgress)
 
-###### private void GetProgressInfo(ref [ProgressInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) info)
+###### private void GetProgressInfo(ref [ProgressInfo](https://github.com/klparrot/Assembly-CSharp/wiki/MilestoneInfo.ProgressInfo) info)
 
-###### private void ModifyValueName(ref string name, [StatisticType](https://github.com/cities-skylines/Assembly-CSharp/wiki/StatisticType) type, int arrayIndex)
+###### private void ModifyValueName(ref string name, [StatisticType](https://github.com/klparrot/Assembly-CSharp/wiki/StatisticType) type, int arrayIndex)
 
 ###### private void ModifyValue(ref long value)
 
 ###### private void ModifyValue(ref float value)
 
-###### public [Data](https://github.com/cities-skylines/Assembly-CSharp/wiki/MilestoneInfo.Data) CheckPassed(bool forceUnlock, bool forceRelock)
+###### public [Data](https://github.com/klparrot/Assembly-CSharp/wiki/MilestoneInfo.Data) CheckPassed(bool forceUnlock, bool forceRelock)
 
 ###### public float GetProgress()
 

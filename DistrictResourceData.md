@@ -1,4 +1,4 @@
-# public struct [DistrictResourceData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictResourceData)
+# public struct [DistrictResourceData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictResourceData)
 **Base Class**: ValueType  
 
 ## Fields
@@ -33,13 +33,13 @@
 ###### public uint m_averageGoods
 
 ## Methods
-###### public void Add(ref [DistrictResourceData](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictResourceData) data)
+###### public void Add(ref [DistrictResourceData](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictResourceData) data)
 
 ###### public void Update()
 
 ###### public void Reset()
 
-###### public void Serialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Serialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 
-###### public void Deserialize([DataSerializer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
+###### public void Deserialize([DataSerializer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.DataSerializer) s)
 

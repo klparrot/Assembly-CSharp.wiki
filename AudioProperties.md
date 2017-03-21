@@ -1,8 +1,8 @@
-# public class [AudioProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioProperties)
+# public class [AudioProperties](https://github.com/klparrot/Assembly-CSharp/wiki/AudioProperties)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
-###### public [AudioInfo[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/AudioInfo) m_ambients
+###### public [AudioInfo[]](https://github.com/klparrot/Assembly-CSharp/wiki/AudioInfo) m_ambients
 
 ###### public string[] m_musicFiles
 

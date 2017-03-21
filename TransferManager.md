@@ -1,13 +1,13 @@
-# public class [TransferManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager)
-**Base Class**: [SimulationManagerBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[TransferManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager), [TransferProperties](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferProperties)\>  
-**Implements**: [ISimulationManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/ISimulationManager)  
+# public class [TransferManager](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager)
+**Base Class**: [SimulationManagerBase](https://github.com/klparrot/Assembly-CSharp/wiki/SimulationManagerBase`2)\<[TransferManager](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager), [TransferProperties](https://github.com/klparrot/Assembly-CSharp/wiki/TransferProperties)\>  
+**Implements**: [ISimulationManager](https://github.com/klparrot/Assembly-CSharp/wiki/ISimulationManager)  
 
 ## Fields
 ###### public int m_unitCount
 
-###### private [TransferOffer[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) m_outgoingOffers
+###### private [TransferOffer[]](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer) m_outgoingOffers
 
-###### private [TransferOffer[]](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) m_incomingOffers
+###### private [TransferOffer[]](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer) m_incomingOffers
 
 ###### private ushort[] m_outgoingCount
 
@@ -32,31 +32,31 @@
 ## Methods
 ###### protected void Awake()
 
-###### private static float GetDistanceMultiplier([TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material)
+###### private static float GetDistanceMultiplier([TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material)
 
-###### private static [TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) GetFrameReason(int frameIndex)
+###### private static [TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) GetFrameReason(int frameIndex)
 
-###### private void MatchOffers([TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material)
+###### private void MatchOffers([TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material)
 
-###### private void StartTransfer([TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) offerOut, [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) offerIn)
+###### private void StartTransfer([TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer) offerOut, [TransferOffer](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer) offerIn)
 
-###### public void AddOutgoingOffer([TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
+###### public void AddOutgoingOffer([TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
 
-###### public void AddIncomingOffer([TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
+###### public void AddIncomingOffer([TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
 
-###### public void RemoveOutgoingOffer([TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
+###### public void RemoveOutgoingOffer([TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
 
-###### public void RemoveIncomingOffer([TransferReason](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
+###### public void RemoveIncomingOffer([TransferReason](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferReason) material, [TransferOffer](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
 
-###### public void RemoveAllOffers([TransferOffer](https://github.com/cities-skylines/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
+###### public void RemoveAllOffers([TransferOffer](https://github.com/klparrot/Assembly-CSharp/wiki/TransferManager.TransferOffer) offer)
 
 ###### protected void SimulationStepImpl(int subStep)
 
-###### public void GetData([FastList](https://github.com/cities-skylines/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
+###### public void GetData([FastList](https://github.com/klparrot/Assembly-CSharp/wiki/FastList`1)\<[IDataContainer](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.IO.IDataContainer)\> data)
 
 ###### string ISimulationManager.GetName()
 
-###### [ThreadProfiler](https://github.com/cities-skylines/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
+###### [ThreadProfiler](https://github.com/klparrot/Assembly-CSharp/wiki/ThreadProfiler) ISimulationManager.GetSimulationProfiler()
 
 ###### void ISimulationManager.SimulationStep(int subStep)
 

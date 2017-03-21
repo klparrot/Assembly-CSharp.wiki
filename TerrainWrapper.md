@@ -1,20 +1,20 @@
-# public class [TerrainWrapper](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainWrapper)
-**Implements**: [ITerrain](https://github.com/cities-skylines/ICities/wiki/ICities.ITerrain)  
+# public class [TerrainWrapper](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainWrapper)
+**Implements**: [ITerrain](https://github.com/klparrot/ICities/wiki/ICities.ITerrain)  
 
 ## Fields
-###### private [TerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager) m_terrainManager
+###### private [TerrainManager](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainManager) m_terrainManager
 
-###### private List\<[ITerrainExtension](https://github.com/cities-skylines/ICities/wiki/ICities.ITerrainExtension)\> m_TerrainExtensions
+###### private List\<[ITerrainExtension](https://github.com/klparrot/ICities/wiki/ICities.ITerrainExtension)\> m_TerrainExtensions
 
 ## Properties
-###### public [IManagers](https://github.com/cities-skylines/ICities/wiki/ICities.IManagers) managers { get; }
+###### public [IManagers](https://github.com/klparrot/ICities/wiki/ICities.IManagers) managers { get; }
 
 ###### public int heightMapResolution { get; }
 
 ###### public float cellSize { get; }
 
 ## Constructors
-###### public TerrainWrapper([TerrainManager](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainManager) terrainManager)
+###### public TerrainWrapper([TerrainManager](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainManager) terrainManager)
 
 ## Methods
 ###### private void GetImplementations()

@@ -1,5 +1,5 @@
-# public class [CustomContentPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/CustomContentPanel)
-**Base Class**: [MenuPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/MenuPanel)  
+# public class [CustomContentPanel](https://github.com/klparrot/Assembly-CSharp/wiki/CustomContentPanel)
+**Base Class**: [MenuPanel](https://github.com/klparrot/Assembly-CSharp/wiki/MenuPanel)  
 
 ## Fields
 ###### private static string kEntryTemplate
@@ -36,9 +36,9 @@
 
 ###### private void RefreshWorkshopItems()
 
-###### private void OnVisibilityChanged([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
+###### private void OnVisibilityChanged([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, bool visible)
 
-###### public void OnKeyDown([UIComponent](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
+###### public void OnKeyDown([UIComponent](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIComponent) comp, [UIKeyEventParameter](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIKeyEventParameter) p)
 
-###### private void OnWorkshopSubscriptionChanged([PublishedFileId](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.Steamworks.PublishedFileId) fileID, bool subscribed)
+###### private void OnWorkshopSubscriptionChanged([PublishedFileId](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.Steamworks.PublishedFileId) fileID, bool subscribed)
 

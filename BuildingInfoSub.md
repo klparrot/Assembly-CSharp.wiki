@@ -1,5 +1,5 @@
-# public class [BuildingInfoSub](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoSub)
-**Base Class**: [BuildingInfoBase](https://github.com/cities-skylines/Assembly-CSharp/wiki/BuildingInfoBase)  
+# public class [BuildingInfoSub](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfoSub)
+**Base Class**: [BuildingInfoBase](https://github.com/klparrot/Assembly-CSharp/wiki/BuildingInfoBase)  
 
 ## Fields
 ###### private int m_referenceCount

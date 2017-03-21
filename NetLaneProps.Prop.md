@@ -1,23 +1,23 @@
-# class [Prop](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetLaneProps.Prop)
+# class [Prop](https://github.com/klparrot/Assembly-CSharp/wiki/NetLaneProps.Prop)
 
 ## Fields
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetLane.Flags) m_flagsRequired
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetLane.Flags) m_flagsRequired
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetLane.Flags) m_flagsForbidden
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetLane.Flags) m_flagsForbidden
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) m_startFlagsRequired
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetNode.Flags) m_startFlagsRequired
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) m_startFlagsForbidden
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetNode.Flags) m_startFlagsForbidden
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) m_endFlagsRequired
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetNode.Flags) m_endFlagsRequired
 
-###### public [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) m_endFlagsForbidden
+###### public [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetNode.Flags) m_endFlagsForbidden
 
-###### public [ColorMode](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetLaneProps.ColorMode) m_colorMode
+###### public [ColorMode](https://github.com/klparrot/Assembly-CSharp/wiki/NetLaneProps.ColorMode) m_colorMode
 
-###### public [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) m_prop
+###### public [PropInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo) m_prop
 
-###### public [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) m_tree
+###### public [TreeInfo](https://github.com/klparrot/Assembly-CSharp/wiki/TreeInfo) m_tree
 
 ###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_position
 
@@ -33,10 +33,10 @@
 
 ###### public int m_probability
 
-###### public [PropInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PropInfo) m_finalProp
+###### public [PropInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PropInfo) m_finalProp
 
-###### public [TreeInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/TreeInfo) m_finalTree
+###### public [TreeInfo](https://github.com/klparrot/Assembly-CSharp/wiki/TreeInfo) m_finalTree
 
 ## Methods
-###### public bool CheckFlags([Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetLane.Flags) laneFlags, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) startFlags, [Flags](https://github.com/cities-skylines/Assembly-CSharp/wiki/NetNode.Flags) endFlags)
+###### public bool CheckFlags([Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetLane.Flags) laneFlags, [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetNode.Flags) startFlags, [Flags](https://github.com/klparrot/Assembly-CSharp/wiki/NetNode.Flags) endFlags)
 

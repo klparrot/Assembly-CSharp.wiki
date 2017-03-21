@@ -1,4 +1,4 @@
-# public class [LoadingImage](https://github.com/cities-skylines/Assembly-CSharp/wiki/LoadingImage)
+# public class [LoadingImage](https://github.com/klparrot/Assembly-CSharp/wiki/LoadingImage)
 **Base Class**: [MonoBehaviour](http://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## Fields
@@ -10,7 +10,7 @@
 
 ###### public bool m_showAnimation
 
-###### public [UIFont](https://github.com/cities-skylines/ColossalManaged/wiki/ColossalFramework.UI.UIFont) m_font
+###### public [UIFont](https://github.com/klparrot/ColossalManaged/wiki/ColossalFramework.UI.UIFont) m_font
 
 ###### public [Color](http://docs.unity3d.com/ScriptReference/Color.html) m_textColor
 

@@ -1,5 +1,5 @@
-# public class [FusionPowerPlantAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/FusionPowerPlantAI)
-**Base Class**: [PowerPlantAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PowerPlantAI)  
+# public class [FusionPowerPlantAI](https://github.com/klparrot/Assembly-CSharp/wiki/FusionPowerPlantAI)
+**Base Class**: [PowerPlantAI](https://github.com/klparrot/Assembly-CSharp/wiki/PowerPlantAI)  
 
 ## Methods
 ###### public bool IsWonder()

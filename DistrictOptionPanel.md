@@ -1,5 +1,5 @@
-# public class [DistrictOptionPanel](https://github.com/cities-skylines/Assembly-CSharp/wiki/DistrictOptionPanel)
-**Base Class**: [ToolsModifierControl](https://github.com/cities-skylines/Assembly-CSharp/wiki/ToolsModifierControl)  
+# public class [DistrictOptionPanel](https://github.com/klparrot/Assembly-CSharp/wiki/DistrictOptionPanel)
+**Base Class**: [ToolsModifierControl](https://github.com/klparrot/Assembly-CSharp/wiki/ToolsModifierControl)  
 
 ## Fields
 ###### public int m_SmallBrushSize

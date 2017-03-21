@@ -1,4 +1,4 @@
-# public class [TerrainPatch](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainPatch)
+# public class [TerrainPatch](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainPatch)
 
 ## Fields
 ###### public [Texture2D](http://docs.unity3d.com/ScriptReference/Texture2D.html) m_heightMap
@@ -23,9 +23,9 @@
 
 ###### public [Vector4](http://docs.unity3d.com/ScriptReference/Vector4.html) m_surfaceMappingDetail
 
-###### public [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) m_surfaceModified
+###### public [TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) m_surfaceModified
 
-###### public [TerrainArea](https://github.com/cities-skylines/Assembly-CSharp/wiki/TerrainArea) m_zonesModified
+###### public [TerrainArea](https://github.com/klparrot/Assembly-CSharp/wiki/TerrainArea) m_zonesModified
 
 ###### public [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) m_terrainPosition
 
@@ -61,13 +61,13 @@
 
 ###### public void Refresh(bool updateWater, uint waterFrame)
 
-###### public void Render([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void Render([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### public void RenderZones([CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
+###### public void RenderZones([CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo)
 
-###### private void RenderSubPatch(int level, [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float patchSize, int minX, int maxX, int minZ, int maxZ)
+###### private void RenderSubPatch(int level, [CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float patchSize, int minX, int maxX, int minZ, int maxZ)
 
-###### private void RenderSubPatchZones(int level, [CameraInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float patchSize, int minX, int maxX, int minZ, int maxZ)
+###### private void RenderSubPatchZones(int level, [CameraInfo](https://github.com/klparrot/Assembly-CSharp/wiki/RenderManager.CameraInfo) cameraInfo, [Vector3](http://docs.unity3d.com/ScriptReference/Vector3.html) position, float patchSize, int minX, int maxX, int minZ, int maxZ)
 
 ###### public void SetTerrainMaterialProperties([MaterialPropertyBlock](http://docs.unity3d.com/ScriptReference/MaterialPropertyBlock.html) materialBlock)
 

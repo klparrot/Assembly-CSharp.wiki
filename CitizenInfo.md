@@ -1,16 +1,16 @@
-# public class [CitizenInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenInfo)
-**Base Class**: [PrefabInfo](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabInfo)  
+# public class [CitizenInfo](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenInfo)
+**Base Class**: [PrefabInfo](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabInfo)  
 
 ## Fields
-###### public [Gender](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.Gender) m_gender
+###### public [Gender](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.Gender) m_gender
 
-###### public [AgePhase](https://github.com/cities-skylines/Assembly-CSharp/wiki/Citizen.AgePhase) m_agePhase
+###### public [AgePhase](https://github.com/klparrot/Assembly-CSharp/wiki/Citizen.AgePhase) m_agePhase
 
-###### public [ItemClass](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass) m_class
+###### public [ItemClass](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass) m_class
 
-###### public [Placement](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
+###### public [Placement](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Placement) m_placementStyle
 
-###### public [Availability](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
+###### public [Availability](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Availability) m_availableIn
 
 ###### public [SkinnedMeshRenderer](http://docs.unity3d.com/ScriptReference/SkinnedMeshRenderer.html) m_skinRenderer
 
@@ -38,7 +38,7 @@
 
 ###### public float m_lodRenderDistance
 
-###### public [CitizenAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/CitizenAI) m_citizenAI
+###### public [CitizenAI](https://github.com/klparrot/Assembly-CSharp/wiki/CitizenAI) m_citizenAI
 
 ###### private bool m_undergroundMode
 
@@ -99,9 +99,9 @@
 
 ###### private void GenerateCombinedLodMesh()
 
-###### public [PrefabAI](https://github.com/cities-skylines/Assembly-CSharp/wiki/PrefabAI) GetAI()
+###### public [PrefabAI](https://github.com/klparrot/Assembly-CSharp/wiki/PrefabAI) GetAI()
 
-###### public [Service](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.Service) GetService()
+###### public [Service](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.Service) GetService()
 
-###### public [SubService](https://github.com/cities-skylines/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
+###### public [SubService](https://github.com/klparrot/Assembly-CSharp/wiki/ItemClass.SubService) GetSubService()
 
